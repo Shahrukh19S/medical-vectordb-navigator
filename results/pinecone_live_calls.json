@@ -1,0 +1,445 @@
+{
+  "dimension": 768,
+  "fit_table": [
+    {
+      "chunks": 12500,
+      "dimensions": 384,
+      "record_bytes": 4076,
+      "storage_gb": 0.05095,
+      "storage_share_of_starter": 0.025475,
+      "write_share_of_month": 0.025475,
+      "write_units_full_ingest": 50950,
+      "write_units_reingest": 101900
+    },
+    {
+      "chunks": 12500,
+      "dimensions": 768,
+      "record_bytes": 5612,
+      "storage_gb": 0.07015,
+      "storage_share_of_starter": 0.035075,
+      "write_share_of_month": 0.035075,
+      "write_units_full_ingest": 70150,
+      "write_units_reingest": 140300
+    },
+    {
+      "chunks": 12500,
+      "dimensions": 1024,
+      "record_bytes": 6636,
+      "storage_gb": 0.08295,
+      "storage_share_of_starter": 0.041475,
+      "write_share_of_month": 0.041475,
+      "write_units_full_ingest": 82950,
+      "write_units_reingest": 165900
+    }
+  ],
+  "indexes_left_after": [],
+  "region": "aws us-east-1",
+  "run_utc": "2026-11-03T05:03:19Z",
+  "schema_version": 1,
+  "sdk_version": "10.2.0",
+  "status": "complete",
+  "steps": [
+    {
+      "call": "pc.Index(name) [older handle]",
+      "detail": "",
+      "elapsed_s": 0.293,
+      "index": "A",
+      "outcome": "ok",
+      "step": "a"
+    },
+    {
+      "call": "upsert(vectors)",
+      "detail": "ApiError: [400] This index has a document schema, so writes must go through the documents API. Use POST /namespaces/{namespace}/documents/upsert, /update or /delete with the X-Pinecone-API-Version header set to 2026-07 or later. The vectors and records write endpoints do not support document schemas. If you a",
+      "elapsed_s": 1.674,
+      "index": "A",
+      "outcome": "fail",
+      "step": "a"
+    },
+    {
+      "finding": "seconds until a vector upsert was queryable",
+      "index": "A",
+      "step": "a",
+      "value": "skipped: upsert failed"
+    },
+    {
+      "call": "query(include_metadata=False)",
+      "detail": "ApiError: [400] This index has a document schema, so reads must go through the documents API. Use POST /namespaces/{namespace}/documents/search, /fetch or /list with the X-Pinecone-API-Version header set to 2026-07 or later. The vectors and records read endpoints do not support document schemas. If you are us",
+      "elapsed_s": 0.252,
+      "index": "A",
+      "outcome": "fail",
+      "step": "b"
+    },
+    {
+      "call": "query(include_metadata=True)",
+      "detail": "ApiError: [400] This index has a document schema, so reads must go through the documents API. Use POST /namespaces/{namespace}/documents/search, /fetch or /list with the X-Pinecone-API-Version header set to 2026-07 or later. The vectors and records read endpoints do not support document schemas. If you are us",
+      "elapsed_s": 0.278,
+      "index": "A",
+      "outcome": "fail",
+      "step": "b"
+    },
+    {
+      "finding": "metadata present without include_metadata",
+      "index": "A",
+      "step": "b",
+      "value": false
+    },
+    {
+      "finding": "metadata present with include_metadata",
+      "index": "A",
+      "step": "b",
+      "value": false
+    },
+    {
+      "call": "fetch(ids)",
+      "detail": "ApiError: [400] This index has a document schema, so reads must go through the documents API. Use POST /namespaces/{namespace}/documents/search, /fetch or /list with the X-Pinecone-API-Version header set to 2026-07 or later. The vectors and records read endpoints do not support document schemas. If you are us",
+      "elapsed_s": 0.246,
+      "index": "A",
+      "outcome": "fail",
+      "step": "a"
+    },
+    {
+      "call": "delete(ids)",
+      "detail": "ApiError: [400] This index has a document schema, so writes must go through the documents API. Use POST /namespaces/{namespace}/documents/upsert, /update or /delete with the X-Pinecone-API-Version header set to 2026-07 or later. The vectors and records write endpoints do not support document schemas. If you a",
+      "elapsed_s": 0.231,
+      "index": "A",
+      "outcome": "fail",
+      "step": "a"
+    },
+    {
+      "call": "describe_index_stats()",
+      "detail": "",
+      "elapsed_s": 0.252,
+      "index": "A",
+      "outcome": "ok",
+      "step": "a"
+    },
+    {
+      "call": "create_index(dimension, metric, spec) [older create]",
+      "detail": "",
+      "elapsed_s": 9.029,
+      "index": "A2",
+      "outcome": "ok",
+      "step": "a"
+    },
+    {
+      "call": "pc.Index(name) [older handle]",
+      "detail": "",
+      "elapsed_s": 0.321,
+      "index": "A2",
+      "outcome": "ok",
+      "step": "a"
+    },
+    {
+      "call": "upsert(vectors)",
+      "detail": "",
+      "elapsed_s": 1.87,
+      "index": "A2",
+      "outcome": "ok",
+      "step": "a"
+    },
+    {
+      "finding": "seconds until a vector upsert was queryable",
+      "index": "A2",
+      "step": "a",
+      "value": 0.3
+    },
+    {
+      "call": "query(include_metadata=False)",
+      "detail": "",
+      "elapsed_s": 0.254,
+      "index": "A2",
+      "outcome": "ok",
+      "step": "b"
+    },
+    {
+      "call": "query(include_metadata=True)",
+      "detail": "",
+      "elapsed_s": 0.251,
+      "index": "A2",
+      "outcome": "ok",
+      "step": "b"
+    },
+    {
+      "finding": "metadata present without include_metadata",
+      "index": "A2",
+      "step": "b",
+      "value": false
+    },
+    {
+      "finding": "metadata present with include_metadata",
+      "index": "A2",
+      "step": "b",
+      "value": true
+    },
+    {
+      "call": "fetch(ids)",
+      "detail": "",
+      "elapsed_s": 0.48,
+      "index": "A2",
+      "outcome": "ok",
+      "step": "a"
+    },
+    {
+      "call": "delete(ids)",
+      "detail": "",
+      "elapsed_s": 0.368,
+      "index": "A2",
+      "outcome": "ok",
+      "step": "a"
+    },
+    {
+      "call": "describe_index_stats()",
+      "detail": "",
+      "elapsed_s": 0.216,
+      "index": "A2",
+      "outcome": "ok",
+      "step": "a"
+    },
+    {
+      "call": "pc.index(name=...)",
+      "detail": "",
+      "elapsed_s": 0.269,
+      "index": "B",
+      "outcome": "ok",
+      "step": "c"
+    },
+    {
+      "call": "documents.upsert [smoke-topic-a]",
+      "detail": "",
+      "elapsed_s": 1.951,
+      "index": "B",
+      "outcome": "ok",
+      "step": "c"
+    },
+    {
+      "call": "documents.upsert [smoke-topic-b]",
+      "detail": "",
+      "elapsed_s": 0.72,
+      "index": "B",
+      "outcome": "ok",
+      "step": "c"
+    },
+    {
+      "finding": "seconds until a document upsert was searchable (None = not within cap)",
+      "index": "B",
+      "step": "c",
+      "value": 0.3
+    },
+    {
+      "call": "documents.search filter $eq",
+      "detail": "",
+      "elapsed_s": 0.26,
+      "index": "B",
+      "outcome": "ok",
+      "step": "d"
+    },
+    {
+      "finding": "$eq filter returned only matching records",
+      "index": "B",
+      "step": "d",
+      "value": true
+    },
+    {
+      "call": "documents.search filter $in",
+      "detail": "",
+      "elapsed_s": 0.267,
+      "index": "B",
+      "outcome": "ok",
+      "step": "d"
+    },
+    {
+      "finding": "$in filter result count",
+      "index": "B",
+      "step": "d",
+      "value": 10
+    },
+    {
+      "call": "documents.search filter numeric range",
+      "detail": "",
+      "elapsed_s": 0.263,
+      "index": "B",
+      "outcome": "ok",
+      "step": "d"
+    },
+    {
+      "finding": "range filter returned only years 2018 to 2020",
+      "index": "B",
+      "step": "d",
+      "value": true
+    },
+    {
+      "call": "documents.search other namespace",
+      "detail": "",
+      "elapsed_s": 0.296,
+      "index": "B",
+      "outcome": "ok",
+      "step": "d"
+    },
+    {
+      "finding": "namespace isolation held (no ids from the other namespace)",
+      "index": "B",
+      "step": "d",
+      "value": true
+    },
+    {
+      "call": "documents.upsert overwrite (fields dropped)",
+      "detail": "",
+      "elapsed_s": 0.376,
+      "index": "B",
+      "outcome": "ok",
+      "step": "e"
+    },
+    {
+      "call": "documents.update one field",
+      "detail": "",
+      "elapsed_s": 0.411,
+      "index": "B",
+      "outcome": "ok",
+      "step": "e"
+    },
+    {
+      "finding": "overwrite removed fields not re-sent (pub_type gone)",
+      "index": "B",
+      "step": "e",
+      "value": true
+    },
+    {
+      "finding": "update merged (untouched pub_type kept)",
+      "index": "B",
+      "step": "e",
+      "value": true
+    },
+    {
+      "call": "indexes.describe",
+      "detail": "",
+      "elapsed_s": 0.801,
+      "index": "B",
+      "outcome": "ok",
+      "step": "f"
+    },
+    {
+      "finding": "deletion_protection default",
+      "index": "B",
+      "step": "f",
+      "value": "disabled"
+    },
+    {
+      "call": "describe_index_stats (before delete)",
+      "detail": "",
+      "elapsed_s": 0.261,
+      "index": "B",
+      "outcome": "ok",
+      "step": "f"
+    },
+    {
+      "call": "documents.delete by id",
+      "detail": "",
+      "elapsed_s": 0.351,
+      "index": "B",
+      "outcome": "ok",
+      "step": "f"
+    },
+    {
+      "finding": "seconds until a deleted document stopped being fetchable",
+      "index": "B",
+      "step": "f",
+      "value": 0.3
+    },
+    {
+      "call": "describe_index_stats (after delete)",
+      "detail": "",
+      "elapsed_s": 0.262,
+      "index": "B",
+      "outcome": "ok",
+      "step": "f"
+    },
+    {
+      "finding": "record count before / after delete",
+      "index": "B",
+      "step": "f",
+      "value": [
+        20,
+        19
+      ]
+    },
+    {
+      "call": "documents.search by dense vector",
+      "detail": "",
+      "elapsed_s": 0.267,
+      "index": "B",
+      "outcome": "ok",
+      "step": "g"
+    },
+    {
+      "call": "documents.search by sparse vector",
+      "detail": "",
+      "elapsed_s": 0.287,
+      "index": "B",
+      "outcome": "ok",
+      "step": "g"
+    },
+    {
+      "call": "documents.search by text (BM25)",
+      "detail": "",
+      "elapsed_s": 0.3,
+      "index": "B",
+      "outcome": "ok",
+      "step": "g"
+    },
+    {
+      "finding": "text search returned matches",
+      "index": "B",
+      "step": "g",
+      "value": true
+    },
+    {
+      "call": "documents.search dense + text in one call (expected refusal)",
+      "detail": "PineconeValueError: 'score_by' clauses of type 'text' and 'query_string' may be combined, but 'dense_vector', 'sparse_vector', 'embed', and 'sparse_embed' clauses must appear alone in 'score_by'",
+      "elapsed_s": 0.0,
+      "index": "B",
+      "outcome": "fail",
+      "step": "g"
+    },
+    {
+      "finding": "dense + text fused in one call was refused",
+      "index": "B",
+      "step": "g",
+      "value": true
+    },
+    {
+      "call": "documents.search default include_fields",
+      "detail": "",
+      "elapsed_s": 0.317,
+      "index": "B",
+      "outcome": "ok",
+      "step": "h"
+    },
+    {
+      "call": "documents.search include_fields=['pub_type']",
+      "detail": "",
+      "elapsed_s": 0.251,
+      "index": "B",
+      "outcome": "ok",
+      "step": "h"
+    },
+    {
+      "finding": "probe document was the top match",
+      "index": "B",
+      "step": "h",
+      "value": true
+    },
+    {
+      "finding": "default returns only id and score (no pub_type)",
+      "index": "B",
+      "step": "h",
+      "value": true
+    },
+    {
+      "finding": "named field returned when asked",
+      "index": "B",
+      "step": "h",
+      "value": true
+    }
+  ],
+  "timing_note": "home connection to us-east-1, not a benchmark"
+}
