@@ -1,0 +1,32 @@
+[project]
+name = "medical-vectordb-navigator"
+version = "0.1.0"
+description = "Cited, filterable hybrid search over open-licensed biomedical literature on Pinecone."
+requires-python = ">=3.13"
+dependencies = [
+    "pinecone>=10.2.0",
+    "python-dotenv>=1.2.4",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.3",
+]
+
+[build-system]
+requires = ["uv_build>=0.11,<0.12"]
+build-backend = "uv_build"
+
+# Flat layout: the import package `navigator/` sits at the repo root, not under src/.
+# The import name is deliberately decoupled from the project/repo name, so a later rename
+# of the repo or folder touches only `name` above and the README, never an import line.
+[tool.uv.build-backend]
+module-name = "navigator"
+module-root = ""
+
+[tool.ruff]
+line-length = 120
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

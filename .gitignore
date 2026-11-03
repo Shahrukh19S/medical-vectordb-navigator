@@ -1,0 +1,36 @@
+# --- Secrets / env (NEVER commit real keys) ---
+.env
+.env.*
+!.env.example
+.session_secret
+
+# --- Python ---
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# --- Scratch / local working files ---
+scratch/
+tmp/
+*.log
+
+# --- Private handoff docs (internal; never in the public repo) ---
+# Every handoff doc lives in this one folder, so nothing in it can be committed by accident.
+_handoff/
+
+# --- Screenshots / demo media (decide per project whether to track a live-demo/ folder) ---
+*.png
+*.gif
+# (commit the hero demo GIF anyway: un-ignore it with a `!` line, e.g. `!docs/demo.gif`; `tech-gotchas.md`, Publishing)
+live-demo/
+
+# --- Downloaded data and model caches (large, licence-bearing; fetched by a documented step, never committed) ---
+data/raw/
+data/cache/
+.hf_cache/
