@@ -1,0 +1,47 @@
+{
+  "_note": "Trimmed from PMC13718993, open-access article under https://creativecommons.org/licenses/by/4.0/.",
+  "core": {
+    "authorString": "Disha D, Bhurgri AR, Verma D, Amirtharaj S, Perico JR, Chaudhari SS, Mallick H, Ali N.",
+    "doi": "10.7759/cureus.117112",
+    "journalInfo": {
+      "dateOfPublication": "2026 Sep",
+      "issue": "9",
+      "journal": {
+        "essn": "2168-8184",
+        "isoabbreviation": "Cureus",
+        "issn": "2168-8184",
+        "medlineAbbreviation": "Cureus",
+        "nlmid": "101596737",
+        "title": "Cureus"
+      },
+      "journalIssueId": 4253180,
+      "monthOfPublication": 9,
+      "printPublicationDate": "2026-09-01",
+      "volume": "18",
+      "yearOfPublication": 2026
+    },
+    "language": "eng",
+    "license": "cc by",
+    "pmcid": "PMC13718993",
+    "pmid": "42959990",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "pubYear": "2026",
+    "title": "Non-alcoholic Fatty Liver Disease/Metabolic Dysfunction-Associated Steatotic Liver Disease and the Risk of Incident Atrial Fibrillation: An Updated Systematic Review and Meta-Analysis of Cohort Studies."
+  },
+  "ncbi": {
+    "is_historical_ocr": false,
+    "is_manuscript": false,
+    "is_retracted": false,
+    "license_code": "CC BY",
+    "pmcid": "PMC13718993",
+    "pmid": 42959990,
+    "version": 1,
+    "xml_url": "s3://pmc-oa-opendata/PMC13718993.1/PMC13718993.1.xml?md5=0a7c09a6c28d1a879cdc0d4622ce8a03"
+  }
+}

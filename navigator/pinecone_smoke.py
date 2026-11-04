@@ -35,16 +35,13 @@ All data is synthetic: seeded random unit vectors and dummy fields. No article t
 # argparse: the command-line flags (--fresh, --keep, --overwrite)
 import argparse
 
-# json: write the run record
-import json
-
 # os: read the API key from the environment (loaded from .env by the `navigator` package)
 import os
 
 # random: seeded synthetic vectors, so every run sends the same test data
 import random
 
-# re: the sanitiser and the leak scan (patterns for keys, hosts, URLs, local paths)
+# re: the sanitiser (patterns for keys, hosts, URLs, local paths)
 import re
 
 # sys: exit codes and stderr messages
@@ -70,6 +67,9 @@ from typing import Any
 
 # navigator: PROJECT_ROOT (and importing it loads .env before anything reads the key)
 import navigator
+
+# navigator.records: the shared leak scan and no-overwrite record writer (the corpus pipeline uses them too)
+from navigator import records
 
 # navigator.sizing: the fit table, computed in code and stored with the run
 from navigator.sizing import fit_table
@@ -110,14 +110,6 @@ _SANITISE_RULES = [
     (re.compile(r"(?:/[a-z])?/(?:Users|home)/[^\s'\"]*"), "<path>"),
 ]
 
-# Patterns that must NOT appear in the finished record. Checked before writing; any hit aborts the write.
-_LEAK_PATTERNS = {
-    "api key": re.compile(r"pcsk_"),
-    "pinecone host": re.compile(r"pinecone\.io"),
-    "service host": re.compile(r"\bsvc\."),
-    "local path": re.compile(r"[A-Za-z]:[\\/]|/(?:Users|home)/"),
-}
-
 # Words that would appear in synthetic body text, so the keyword search has something to match.
 _VOCAB = ("insulin", "glucose", "liver", "fibrosis", "metformin", "trial", "review", "cohort", "dose", "outcome")
 
@@ -134,8 +126,8 @@ def sanitise(text: str) -> str:
 
 
 def scan_for_leaks(serialised: str) -> list[str]:
-    """Return the names of every leak pattern found in a serialised record (empty list = clean)."""
-    return [name for name, pattern in _LEAK_PATTERNS.items() if pattern.search(serialised)]
+    """Return the names of every leak pattern found in a serialised record (rules shared: `navigator.records`)."""
+    return records.scan_for_leaks(serialised)
 
 
 def require_smoke_name(name: str) -> str:
@@ -146,15 +138,8 @@ def require_smoke_name(name: str) -> str:
 
 
 def write_record(record: dict, path: Path, overwrite: bool) -> None:
-    """Write the run record as JSON, refusing to replace an existing one unless `overwrite` is set."""
-    if path.exists() and not overwrite:
-        raise SmokeError(f"{path.name} already exists; pass --overwrite to replace this measurement")
-    serialised = json.dumps(record, indent=2, sort_keys=True)
-    leaks = scan_for_leaks(serialised)
-    if leaks:
-        raise SmokeError(f"run record not written: it contains {', '.join(leaks)}")
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(serialised + "\n", encoding="utf-8")
+    """Write the run record as JSON via `navigator.records` (leak scan + overwrite refusal), raising `SmokeError`."""
+    records.write_record(record, path, overwrite, error_cls=SmokeError)
 
 
 class Recorder:

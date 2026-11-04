@@ -1,0 +1,46 @@
+{
+  "_note": "Trimmed from PMC13656764, open-access article under https://creativecommons.org/licenses/by/4.0/.",
+  "core": {
+    "authorString": "Zhang Y, Chang Z, Zhang S, Guo Y, Guo Q, Zhang F, Chen Y, Luo F, Dou K, Guo C.",
+    "doi": null,
+    "journalInfo": {
+      "dateOfPublication": "2026 Oct",
+      "issue": "7",
+      "journal": {
+        "essn": "1520-7560",
+        "isoabbreviation": "Diabetes Metab Res Rev",
+        "issn": "1520-7552",
+        "medlineAbbreviation": "Diabetes Metab Res Rev",
+        "nlmid": "100883450",
+        "title": "Diabetes/metabolism research and reviews"
+      },
+      "journalIssueId": 4276428,
+      "monthOfPublication": 10,
+      "printPublicationDate": "2026-10-01",
+      "volume": "42",
+      "yearOfPublication": 2026
+    },
+    "language": "eng",
+    "license": "cc by",
+    "pmcid": "PMC13656764",
+    "pmid": null,
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "pubYear": "2026",
+    "title": "Longitudinal Sleep Patterns and Risk of Type 2 Diabetes Mellitus"
+  },
+  "ncbi": {
+    "is_historical_ocr": false,
+    "is_manuscript": false,
+    "is_retracted": false,
+    "license_code": "CC BY",
+    "pmcid": "PMC13656764",
+    "pmid": 42861867,
+    "version": 1,
+    "xml_url": "s3://pmc-oa-opendata/PMC13656764.1/PMC13656764.1.xml?md5=f5dc44a123bb9aaa2487e5b9d949c885"
+  }
+}

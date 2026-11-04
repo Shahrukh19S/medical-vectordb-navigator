@@ -20,17 +20,19 @@ scratch/
 tmp/
 *.log
 
-# --- Private handoff docs (internal; never in the public repo) ---
-# Every handoff doc lives in this one folder, so nothing in it can be committed by accident.
+# --- Local working notes (not part of the project) ---
 _handoff/
 
 # --- Screenshots / demo media (decide per project whether to track a live-demo/ folder) ---
 *.png
 *.gif
-# (commit the hero demo GIF anyway: un-ignore it with a `!` line, e.g. `!docs/demo.gif`; `tech-gotchas.md`, Publishing)
+# (commit the hero demo GIF anyway: un-ignore it with a `!` line, e.g. `!docs/demo.gif`)
 live-demo/
 
 # --- Downloaded data and model caches (large, licence-bearing; fetched by a documented step, never committed) ---
 data/raw/
 data/cache/
+# the frozen candidate pool (full search results, dated); only its SHA-256 and counts are committed
+data/pool/
+data/runs/
 .hf_cache/

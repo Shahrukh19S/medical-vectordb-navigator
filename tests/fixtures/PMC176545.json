@@ -1,0 +1,49 @@
+{
+  "_note": "Trimmed from PMC176545, open-access article under https://creativecommons.org/licenses/by/4.0/.",
+  "core": {
+    "authorString": "Bozdech Z, Llinás M, Pulliam BL, Wong ED, Zhu J, DeRisi JL.",
+    "doi": "10.1371/journal.pbio.0000005",
+    "journalInfo": {
+      "dateOfPublication": "2003 Oct",
+      "issue": "1",
+      "journal": {
+        "essn": "1545-7885",
+        "isoabbreviation": "PLoS Biol",
+        "issn": "1544-9173",
+        "medlineAbbreviation": "PLoS Biol",
+        "nlmid": "101183755",
+        "title": "PLoS biology"
+      },
+      "journalIssueId": 1197178,
+      "monthOfPublication": 10,
+      "printPublicationDate": "2003-10-01",
+      "volume": "1",
+      "yearOfPublication": 2003
+    },
+    "language": "eng",
+    "license": "cc by",
+    "pmcid": "PMC176545",
+    "pmid": "12929205",
+    "pubTypeList": {
+      "pubType": [
+        "Research Support, U.S. Gov't, P.H.S.",
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    },
+    "pubYear": "2003",
+    "title": "The transcriptome of the intraerythrocytic developmental cycle of Plasmodium falciparum."
+  },
+  "ncbi": {
+    "is_historical_ocr": false,
+    "is_manuscript": false,
+    "is_retracted": false,
+    "license_code": "CC BY",
+    "pmcid": "PMC176545",
+    "pmid": 12929205,
+    "version": 1,
+    "xml_url": "s3://pmc-oa-opendata/PMC176545.1/PMC176545.1.xml?md5=2053e693b83f72c6aa109538c4c8ae29"
+  }
+}

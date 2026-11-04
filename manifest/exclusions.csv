@@ -1,0 +1,49 @@
+pmcid,topic,bucket,reason,detail
+PMC1184228,type-2-diabetes,unspecified,manual_exclusion,"journal synopsis, not an article (PLoS Medicine 2005, heading Synopsis, no authors); excluded on manual review"
+PMC1775029,fatty-liver-disease,unspecified,licence_missing,no license_code in the NCBI record
+PMC2925212,fatty-liver-disease,unspecified,licence_missing,no license_code in the NCBI record
+PMC2925435,fatty-liver-disease,unspecified,licence_missing,no license_code in the NCBI record
+PMC3094248,type-2-diabetes,randomized-controlled-trial,study_protocol,heading 'Study Protocol'
+PMC3113355,fatty-liver-disease,unspecified,off_topic,topic not in title; body mentions: 1
+PMC3260091,type-2-diabetes,randomized-controlled-trial,study_protocol,heading 'Study Protocol'
+PMC3747856,type-2-diabetes,randomized-controlled-trial,study_protocol,heading 'Study Protocol'
+PMC3810787,fatty-liver-disease,unspecified,licence_missing,no license_code in the NCBI record
+PMC3835282,fatty-liver-disease,unspecified,licence_missing,no license_code in the NCBI record
+PMC3840688,type-2-diabetes,other-research-article,study_protocol,heading 'Study Protocol'
+PMC3922792,type-2-diabetes,randomized-controlled-trial,study_protocol,heading 'Study Protocol'
+PMC3928878,type-2-diabetes,randomized-controlled-trial,study_protocol,heading 'Study Protocol'
+PMC4143560,type-2-diabetes,review,not_an_article,journal heading 'Opinion'
+PMC4358711,type-2-diabetes,randomized-controlled-trial,study_protocol,heading 'Study Protocol'
+PMC5644077,type-2-diabetes,randomized-controlled-trial,off_topic,topic not in title; body mentions: 2
+PMC5671482,type-2-diabetes,unspecified,off_topic,topic not in title; body mentions: 1
+PMC6192326,type-2-diabetes,randomized-controlled-trial,study_protocol,heading 'Study Protocol'
+PMC6283081,type-2-diabetes,review,study_protocol,heading 'Study Protocol Systematic Review'
+PMC6732461,fatty-liver-disease,other-research-article,off_topic,topic not in title; body mentions: 1
+PMC6930139,fatty-liver-disease,unspecified,not_an_article,journal heading 'Perspectives'
+PMC7337581,fatty-liver-disease,review,study_protocol,heading 'Study Protocol Systematic Review'
+PMC7434282,type-2-diabetes,other-research-article,off_topic,topic not in title; body mentions: 1
+PMC7477989,type-2-diabetes,other-research-article,study_protocol,title
+PMC7752189,type-2-diabetes,other-research-article,off_topic,topic not in title; body mentions: 2
+PMC7781624,fatty-liver-disease,randomized-controlled-trial,off_topic,topic not in title; body mentions: 2
+PMC7995543,type-2-diabetes,other-research-article,off_topic,topic not in title; body mentions: 0
+PMC8879143,type-2-diabetes,unspecified,not_an_article,journal heading 'Hypothesis'
+PMC8985283,type-2-diabetes,review,off_topic,topic not in title; body mentions: 1
+PMC9010209,fatty-liver-disease,other-research-article,off_topic,topic not in title; body mentions: 0
+PMC9282119,fatty-liver-disease,review,study_protocol,heading 'Study Protocol Systematic Review'
+PMC9583064,type-2-diabetes,other-research-article,off_topic,topic not in title; body mentions: 1
+PMC10290296,type-2-diabetes,randomized-controlled-trial,off_topic,topic not in title; body mentions: 2
+PMC10301191,type-2-diabetes,unspecified,not_an_article,journal heading 'Opinion'
+PMC10532949,fatty-liver-disease,unspecified,not_an_article,journal heading 'Opinion'
+PMC10638210,type-2-diabetes,other-research-article,study_protocol,heading 'Study Protocol'
+PMC11263124,fatty-liver-disease,review,not_an_article,journal heading 'Perspective'
+PMC11313889,type-2-diabetes,other-research-article,off_topic,topic not in title; body mentions: 2
+PMC11372891,type-2-diabetes,other-research-article,off_topic,topic not in title; body mentions: 2
+PMC11522196,type-2-diabetes,meta-analysis-or-systematic-review,off_topic,topic not in title; body mentions: 1
+PMC11911726,fatty-liver-disease,unspecified,not_an_article,journal heading 'Guidelines'
+PMC12112759,fatty-liver-disease,unspecified,not_an_article,journal heading 'Perspective'
+PMC12292160,type-2-diabetes,unspecified,not_an_article,journal heading 'Perspective'
+PMC12292612,fatty-liver-disease,unspecified,not_an_article,journal heading 'Viewpoint'
+PMC12342874,type-2-diabetes,other-research-article,off_topic,topic not in title; body mentions: 1
+PMC12591132,fatty-liver-disease,unspecified,not_an_article,journal heading 'Comment'
+PMC12719252,fatty-liver-disease,unspecified,not_an_article,journal heading 'Policy and Practice Reviews'
+PMC12866783,fatty-liver-disease,unspecified,not_an_article,journal heading 'Comment'

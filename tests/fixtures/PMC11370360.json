@@ -1,0 +1,45 @@
+{
+  "_note": "Trimmed from PMC11370360, open-access article under https://creativecommons.org/licenses/by-nc-nd/4.0/.",
+  "core": {
+    "authorString": "Wairagkar M, Card NS, Singer-Clark T, Hou X, Iacobacci C, Hochberg LR, Brandman DM, Stavisky SD.",
+    "doi": "10.1101/2024.08.14.607690",
+    "journalInfo": {
+      "dateOfPublication": "2024 Sep",
+      "journal": {
+        "essn": "2692-8205",
+        "isoabbreviation": "bioRxiv",
+        "issn": "2692-8205",
+        "medlineAbbreviation": "bioRxiv",
+        "nlmid": "101680187",
+        "title": "bioRxiv : the preprint server for biology"
+      },
+      "journalIssueId": 3823386,
+      "monthOfPublication": 9,
+      "printPublicationDate": "2024-09-01",
+      "yearOfPublication": 2024
+    },
+    "language": "eng",
+    "license": "cc by-nc-nd",
+    "pmcid": "PMC11370360",
+    "pmid": "39229047",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Preprint",
+        "Journal Article"
+      ]
+    },
+    "pubYear": "2024",
+    "title": "An instantaneous voice synthesis neuroprosthesis."
+  },
+  "ncbi": {
+    "is_historical_ocr": false,
+    "is_manuscript": false,
+    "is_retracted": false,
+    "license_code": "CC BY-NC-ND",
+    "pmcid": "PMC11370360",
+    "pmid": 39229047,
+    "version": 2,
+    "xml_url": "s3://pmc-oa-opendata/PMC11370360.2/PMC11370360.2.xml?md5=4730db9b41af90175a1123e6b4c4e369"
+  }
+}

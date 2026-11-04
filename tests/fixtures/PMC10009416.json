@@ -1,0 +1,46 @@
+{
+  "_note": "Trimmed from PMC10009416, open-access article under https://creativecommons.org/licenses/by/4.0/.",
+  "core": {
+    "authorString": "Masataka Y, Sugiyama T, Akahoshi Y, Matsumoto T.",
+    "doi": "10.1002/npr2.12307",
+    "journalInfo": {
+      "dateOfPublication": "2023 Mar",
+      "issue": "1",
+      "journal": {
+        "essn": "2574-173X",
+        "isoabbreviation": "Neuropsychopharmacol Rep",
+        "issn": "2574-173X",
+        "medlineAbbreviation": "Neuropsychopharmacol Rep",
+        "nlmid": "101719700",
+        "title": "Neuropsychopharmacology reports"
+      },
+      "journalIssueId": 3523954,
+      "monthOfPublication": 3,
+      "printPublicationDate": "2023-03-01",
+      "volume": "43",
+      "yearOfPublication": 2023
+    },
+    "language": "eng",
+    "license": "cc by",
+    "pmcid": "PMC10009416",
+    "pmid": "36537061",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "pubYear": "2023",
+    "title": "Risk factors for cannabis use disorders and cannabis psychosis in Japan: Second report of a survey on cannabis-related health problems among community cannabis users using social networking services."
+  },
+  "ncbi": {
+    "is_historical_ocr": false,
+    "is_manuscript": false,
+    "is_retracted": false,
+    "license_code": "CC BY",
+    "pmcid": "PMC10009416",
+    "pmid": 36537061,
+    "version": 1,
+    "xml_url": "s3://pmc-oa-opendata/PMC10009416.1/PMC10009416.1.xml?md5=cd0487dd0e133dcb079a0b0807ea745a"
+  }
+}
