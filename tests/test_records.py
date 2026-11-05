@@ -76,7 +76,16 @@ def test_custom_error_class_is_raised(tmp_path):
 
 
 @pytest.mark.parametrize(
-    "path", ["data/pool/x.json", "data/raw/PMC1.xml", "data/cache/host/a.bin", "data/runs/gate_run1.json"]
+    "path",
+    [
+        "data/pool/x.json",
+        "data/raw/PMC1.xml",
+        "data/cache/host/a.bin",
+        "data/runs/gate_run1.json",
+        # article text and chunks carry full article text, so they must never be committable
+        "data/text/articles.jsonl",
+        "data/chunks/chunks.jsonl",
+    ],
 )
 def test_corpus_data_folders_are_git_ignored(path):
     # check=False: exit code 0 means "ignored", 1 means "not ignored"; we assert on it ourselves.

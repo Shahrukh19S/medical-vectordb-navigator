@@ -35,4 +35,7 @@ data/cache/
 # the frozen candidate pool (full search results, dated); only its SHA-256 and counts are committed
 data/pool/
 data/runs/
+# clean article text and frozen chunks: full article text, so it stays out of git; only reports are committed
+data/text/
+data/chunks/
 .hf_cache/

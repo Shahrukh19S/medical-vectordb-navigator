@@ -1,0 +1,4 @@
+# Line endings: store and check out every text file with LF, on every OS.
+# Why: committed records (manifest/, results/) are promised to be byte-identical to a fresh run.
+# With Windows' core.autocrlf=true, git would check them out as CRLF and a byte comparison would fail.
+* text=auto eol=lf

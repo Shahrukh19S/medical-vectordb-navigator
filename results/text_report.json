@@ -1,0 +1,7172 @@
+{
+  "articles": 500,
+  "blocks": 19227,
+  "boxes": [
+    {
+      "dropped": true,
+      "label": "Highlights Complications were more in the",
+      "path": "Introduction",
+      "pmcid": "PMC10651291",
+      "words": 39
+    },
+    {
+      "dropped": true,
+      "label": "Clinical Perspective",
+      "path": "Body",
+      "pmcid": "PMC11115458",
+      "words": 114
+    },
+    {
+      "dropped": true,
+      "label": "RESEARCH IN CONTEXT Systematic review :",
+      "path": "METHODS > Outcome",
+      "pmcid": "PMC11247710",
+      "words": 206
+    },
+    {
+      "dropped": true,
+      "label": "What's new?",
+      "path": "Body",
+      "pmcid": "PMC11929562",
+      "words": 101
+    },
+    {
+      "dropped": true,
+      "label": "What is New? Increasing heart failure",
+      "path": "Body",
+      "pmcid": "PMC12986030",
+      "words": 100
+    },
+    {
+      "dropped": false,
+      "label": "Inclusion and exclusion criteria.",
+      "path": "Methods > Eligibility Criteria",
+      "pmcid": "PMC13085990",
+      "words": 226
+    },
+    {
+      "dropped": true,
+      "label": "Main Points Pregnancy-specific liver disorders include",
+      "path": "Body",
+      "pmcid": "PMC13247859",
+      "words": 126
+    },
+    {
+      "dropped": true,
+      "label": "STRENGTHS AND LIMITATIONS OF THIS STUDY",
+      "path": "Body",
+      "pmcid": "PMC13288867",
+      "words": 77
+    },
+    {
+      "dropped": true,
+      "label": "RESEARCH IN CONTEXT Systematic review :",
+      "path": "METHODS",
+      "pmcid": "PMC13351321",
+      "words": 141
+    },
+    {
+      "dropped": true,
+      "label": "What’s known Premixed insulins provide a",
+      "path": "Body",
+      "pmcid": "PMC2705824",
+      "words": 83
+    },
+    {
+      "dropped": false,
+      "label": "Evidence indicates that the putative functional",
+      "path": "Genetic Polymorphisms of the AdipoQ Gene and Clinically Associated with Diseases",
+      "pmcid": "PMC2796863",
+      "words": 49
+    },
+    {
+      "dropped": false,
+      "label": "Promoter polymorphism −11377C/G resides one of",
+      "path": "Genetic Polymorphisms of the AdipoQ Gene and Clinically Associated with Diseases",
+      "pmcid": "PMC2796863",
+      "words": 26
+    },
+    {
+      "dropped": false,
+      "label": "Adipose tissue is an endocrine organ,",
+      "path": "Introduction",
+      "pmcid": "PMC2796863",
+      "words": 22
+    },
+    {
+      "dropped": false,
+      "label": "Plasma adiponectin levels are inversely correlated",
+      "path": "Plasma Protein Levels and Disease Relationships for Adiponectin",
+      "pmcid": "PMC2796863",
+      "words": 26
+    },
+    {
+      "dropped": false,
+      "label": "Plasma adiponectin levels in type 1",
+      "path": "Plasma Protein Levels and Disease Relationships for Adiponectin",
+      "pmcid": "PMC2796863",
+      "words": 50
+    },
+    {
+      "dropped": true,
+      "label": "Research in context",
+      "path": "Body",
+      "pmcid": "PMC9622419",
+      "words": 374
+    }
+  ],
+  "checks": {
+    "debris_as_written": {
+      "dangling dash": 1,
+      "dash after a stop": 0,
+      "doubled separator": 1,
+      "empty bracket pair": 1,
+      "separator after a full stop": 143,
+      "separator after an opening bracket": 0,
+      "separator before a closing bracket": 5,
+      "space before punctuation": 66
+    },
+    "debris_created_at": [],
+    "lowest_kept_share": [
+      {
+        "kept_share": 0.3507,
+        "pmcid": "PMC9381877"
+      },
+      {
+        "kept_share": 0.4031,
+        "pmcid": "PMC12647100"
+      },
+      {
+        "kept_share": 0.4395,
+        "pmcid": "PMC9006550"
+      },
+      {
+        "kept_share": 0.4418,
+        "pmcid": "PMC6587894"
+      },
+      {
+        "kept_share": 0.4469,
+        "pmcid": "PMC5563043"
+      },
+      {
+        "kept_share": 0.4797,
+        "pmcid": "PMC13006315"
+      },
+      {
+        "kept_share": 0.4939,
+        "pmcid": "PMC12321072"
+      },
+      {
+        "kept_share": 0.4984,
+        "pmcid": "PMC8753832"
+      },
+      {
+        "kept_share": 0.5095,
+        "pmcid": "PMC11606097"
+      },
+      {
+        "kept_share": 0.5281,
+        "pmcid": "PMC3662999"
+      }
+    ],
+    "other_scripts": [
+      "PMC10582932",
+      "PMC5457550",
+      "PMC6642602",
+      "PMC9396766"
+    ],
+    "repeats": [
+      {
+        "kind": "repeated in the body",
+        "path": "Methods > Controls",
+        "pmcid": "PMC3729417"
+      },
+      {
+        "kind": "repeats the abstract",
+        "path": "Conclusion",
+        "pmcid": "PMC4473835"
+      },
+      {
+        "kind": "repeated in the body",
+        "path": "Results > Secondary outcomes > LDL-C > DCHD vs. conventional treatment",
+        "pmcid": "PMC11249752"
+      },
+      {
+        "kind": "repeated in the body",
+        "path": "Results > Secondary outcomes > BMI > DCHD vs. conventional treatment",
+        "pmcid": "PMC11249752"
+      },
+      {
+        "kind": "repeated in the body",
+        "path": "2. Results > 2.1. Clinical and Behavioral Assessments > 2.1.3. The MCD Diet Impairs Recognition Memory in Chronically Stressed Mice, While the MC Diet Increases Preference for the Novel Object",
+        "pmcid": "PMC12564810"
+      },
+      {
+        "kind": "repeats the abstract",
+        "path": "Materials and methods",
+        "pmcid": "PMC12712416"
+      }
+    ],
+    "residual_untagged_citations": {
+      "author_year": 11,
+      "author_year_files": 10,
+      "numeric": 47,
+      "numeric_files": 8
+    },
+    "short_blocks": [
+      {
+        "path": "Abstract > Measurements",
+        "pmcid": "PMC2611972",
+        "words": 8
+      },
+      {
+        "path": "Discussion",
+        "pmcid": "PMC2611972",
+        "words": 9
+      },
+      {
+        "path": "Abstract > Trial registration",
+        "pmcid": "PMC3639181",
+        "words": 4
+      },
+      {
+        "path": "Methods > Outcome measures",
+        "pmcid": "PMC3639181",
+        "words": 4
+      },
+      {
+        "path": "Methods > LVH phenotype definition",
+        "pmcid": "PMC3729417",
+        "words": 7
+      },
+      {
+        "path": "Methods > LVH phenotype definition",
+        "pmcid": "PMC3729417",
+        "words": 7
+      },
+      {
+        "path": "Methods > Controls",
+        "pmcid": "PMC3729417",
+        "words": 7
+      },
+      {
+        "path": "Methods > Controls",
+        "pmcid": "PMC3729417",
+        "words": 5
+      },
+      {
+        "path": "Abstract > Trial Registration",
+        "pmcid": "PMC4452519",
+        "words": 7
+      },
+      {
+        "path": "Abstract > Trial registration",
+        "pmcid": "PMC4473835",
+        "words": 5
+      },
+      {
+        "path": "Body",
+        "pmcid": "PMC4906032",
+        "words": 2
+      },
+      {
+        "path": "Body",
+        "pmcid": "PMC5120266",
+        "words": 2
+      },
+      {
+        "path": "Abstract > Trial registration",
+        "pmcid": "PMC5219728",
+        "words": 5
+      },
+      {
+        "path": "Body",
+        "pmcid": "PMC5328909",
+        "words": 2
+      },
+      {
+        "path": "Abstract > Trial registration",
+        "pmcid": "PMC5395178",
+        "words": 2
+      },
+      {
+        "path": "Abstract > Trial registration",
+        "pmcid": "PMC5956958",
+        "words": 3
+      },
+      {
+        "path": "Results > Clinical conditions, study design, settings, and modalities > Cardiovascular disease",
+        "pmcid": "PMC6389764",
+        "words": 9
+      },
+      {
+        "path": "Abstract > Setting",
+        "pmcid": "PMC6839433",
+        "words": 2
+      },
+      {
+        "path": "Abstract > Trial registration",
+        "pmcid": "PMC7045589",
+        "words": 3
+      },
+      {
+        "path": "2. Materials and Methods > 2.5. Jensen–Shannon Divergence (JSD) and Plasticity Scores",
+        "pmcid": "PMC7141525",
+        "words": 9
+      },
+      {
+        "path": "Methods > Participants and setting",
+        "pmcid": "PMC7574306",
+        "words": 5
+      },
+      {
+        "path": "Methods > Statistical analyses",
+        "pmcid": "PMC7574306",
+        "words": 9
+      },
+      {
+        "path": "Abstract > Trial registration number",
+        "pmcid": "PMC7576825",
+        "words": 8
+      },
+      {
+        "path": "Methods > Empirical examples in UK Biobank (UKB): Calculation of total (R2) and average strength (F-statistic) metrics for HbA1c and type-2 diabetes instruments > Calculation of the F-statistic as a measure of average instrument strength and the R2 as a measure of total strength",
+        "pmcid": "PMC7614590",
+        "words": 4
+      },
+      {
+        "path": "Methods > Empirical examples in UK Biobank (UKB): Calculation of total (R2) and average strength (F-statistic) metrics for HbA1c and type-2 diabetes instruments > Calculation of the F-statistic as a measure of average instrument strength and the R2 as a measure of total strength",
+        "pmcid": "PMC7614590",
+        "words": 9
+      },
+      {
+        "path": "5. Statistical Analyses",
+        "pmcid": "PMC8073467",
+        "words": 8
+      },
+      {
+        "path": "Abstract > Conclusion",
+        "pmcid": "PMC8218391",
+        "words": 8
+      },
+      {
+        "path": "Abstract > Trial registration",
+        "pmcid": "PMC8220758",
+        "words": 6
+      },
+      {
+        "path": "Abstract",
+        "pmcid": "PMC8417362",
+        "words": 5
+      },
+      {
+        "path": "Materials and Methods > Inclusion and Exclusion Criteria for Meta-Analysis > Comparisons",
+        "pmcid": "PMC8450514",
+        "words": 9
+      },
+      {
+        "path": "Materials and Methods > Inclusion and Exclusion Criteria for Meta-Analysis > Outcome Measures",
+        "pmcid": "PMC8450514",
+        "words": 4
+      },
+      {
+        "path": "Materials and Methods > Inclusion and Exclusion Criteria for Meta-Analysis > Safety Outcome",
+        "pmcid": "PMC8450514",
+        "words": 9
+      },
+      {
+        "path": "2. Brief Overview of Stages of Diabetic Nephropathy",
+        "pmcid": "PMC8465809",
+        "words": 2
+      },
+      {
+        "path": "2. Brief Overview of Stages of Diabetic Nephropathy",
+        "pmcid": "PMC8465809",
+        "words": 7
+      },
+      {
+        "path": "2. Brief Overview of Stages of Diabetic Nephropathy",
+        "pmcid": "PMC8465809",
+        "words": 9
+      },
+      {
+        "path": "2. Brief Overview of Stages of Diabetic Nephropathy",
+        "pmcid": "PMC8465809",
+        "words": 6
+      },
+      {
+        "path": "2. Brief Overview of Stages of Diabetic Nephropathy",
+        "pmcid": "PMC8465809",
+        "words": 5
+      },
+      {
+        "path": "2. Brief Overview of Stages of Diabetic Nephropathy",
+        "pmcid": "PMC8465809",
+        "words": 2
+      },
+      {
+        "path": "2. Brief Overview of Stages of Diabetic Nephropathy",
+        "pmcid": "PMC8465809",
+        "words": 7
+      },
+      {
+        "path": "2. Brief Overview of Stages of Diabetic Nephropathy",
+        "pmcid": "PMC8465809",
+        "words": 8
+      },
+      {
+        "path": "2. Brief Overview of Stages of Diabetic Nephropathy",
+        "pmcid": "PMC8465809",
+        "words": 4
+      },
+      {
+        "path": "2. Brief Overview of Stages of Diabetic Nephropathy",
+        "pmcid": "PMC8465809",
+        "words": 2
+      },
+      {
+        "path": "2. Brief Overview of Stages of Diabetic Nephropathy",
+        "pmcid": "PMC8465809",
+        "words": 7
+      },
+      {
+        "path": "2. Brief Overview of Stages of Diabetic Nephropathy",
+        "pmcid": "PMC8465809",
+        "words": 4
+      },
+      {
+        "path": "2. Brief Overview of Stages of Diabetic Nephropathy",
+        "pmcid": "PMC8465809",
+        "words": 6
+      },
+      {
+        "path": "2. Brief Overview of Stages of Diabetic Nephropathy",
+        "pmcid": "PMC8465809",
+        "words": 3
+      },
+      {
+        "path": "2. Brief Overview of Stages of Diabetic Nephropathy",
+        "pmcid": "PMC8465809",
+        "words": 3
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC8653959",
+        "words": 7
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC8653959",
+        "words": 2
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC8653959",
+        "words": 8
+      },
+      {
+        "path": "Abstract > Trial registration",
+        "pmcid": "PMC8753832",
+        "words": 3
+      },
+      {
+        "path": "Abstract > Methods",
+        "pmcid": "PMC9001834",
+        "words": 8
+      },
+      {
+        "path": "Materials And Methods > Blood Analysis",
+        "pmcid": "PMC9001834",
+        "words": 8
+      },
+      {
+        "path": "Abstract",
+        "pmcid": "PMC9019539",
+        "words": 4
+      },
+      {
+        "path": "3. Results and Discussion > 3.4. Thiazolidinediones (PPARγ Agonists)",
+        "pmcid": "PMC9102472",
+        "words": 9
+      },
+      {
+        "path": "3 Results > 3.1 Sarcopenic Obesity Evaluation Methods > 3.1.2 Overweight/Obese Populations",
+        "pmcid": "PMC9198401",
+        "words": 8
+      },
+      {
+        "path": "Abstract > Systematic Review Registration",
+        "pmcid": "PMC9381877",
+        "words": 3
+      },
+      {
+        "path": "Abstract > Systematic review registration",
+        "pmcid": "PMC9396280",
+        "words": 4
+      },
+      {
+        "path": "Abstract > Trial registration",
+        "pmcid": "PMC9675215",
+        "words": 8
+      },
+      {
+        "path": "2. Methodology > 2.1. Search Criteria",
+        "pmcid": "PMC9695465",
+        "words": 9
+      },
+      {
+        "path": "2. Methodology > 2.1. Search Criteria",
+        "pmcid": "PMC9695465",
+        "words": 7
+      },
+      {
+        "path": "2. Methodology > 2.1. Search Criteria",
+        "pmcid": "PMC9695465",
+        "words": 9
+      },
+      {
+        "path": "Abstract > Systematic review registration",
+        "pmcid": "PMC9773836",
+        "words": 2
+      },
+      {
+        "path": "6. Treatment Proposal",
+        "pmcid": "PMC10299569",
+        "words": 9
+      },
+      {
+        "path": "6. Treatment Proposal > 6.2. Explanation of Optimization of Metabolic Control > 6.2.1. Recommendation",
+        "pmcid": "PMC10299569",
+        "words": 3
+      },
+      {
+        "path": "6. Treatment Proposal > 6.2. Explanation of Optimization of Metabolic Control > 6.2.1. Recommendation",
+        "pmcid": "PMC10299569",
+        "words": 8
+      },
+      {
+        "path": "2. Methods",
+        "pmcid": "PMC10487210",
+        "words": 9
+      },
+      {
+        "path": "2. Methods",
+        "pmcid": "PMC10487210",
+        "words": 4
+      },
+      {
+        "path": "2. Methods",
+        "pmcid": "PMC10487210",
+        "words": 9
+      },
+      {
+        "path": "2. Methods",
+        "pmcid": "PMC10487210",
+        "words": 4
+      },
+      {
+        "path": "2. Methods",
+        "pmcid": "PMC10487210",
+        "words": 2
+      },
+      {
+        "path": "2. Methods",
+        "pmcid": "PMC10487210",
+        "words": 2
+      },
+      {
+        "path": "2. Methods",
+        "pmcid": "PMC10487210",
+        "words": 6
+      },
+      {
+        "path": "2. Methods",
+        "pmcid": "PMC10487210",
+        "words": 8
+      },
+      {
+        "path": "2. Methods",
+        "pmcid": "PMC10487210",
+        "words": 6
+      },
+      {
+        "path": "2. Methods",
+        "pmcid": "PMC10487210",
+        "words": 2
+      },
+      {
+        "path": "2. Methods",
+        "pmcid": "PMC10487210",
+        "words": 2
+      },
+      {
+        "path": "2. Methods",
+        "pmcid": "PMC10487210",
+        "words": 7
+      },
+      {
+        "path": "2. Methods",
+        "pmcid": "PMC10487210",
+        "words": 9
+      },
+      {
+        "path": "2. Methods",
+        "pmcid": "PMC10487210",
+        "words": 4
+      },
+      {
+        "path": "2. Methods",
+        "pmcid": "PMC10487210",
+        "words": 4
+      },
+      {
+        "path": "2. Methods",
+        "pmcid": "PMC10487210",
+        "words": 5
+      },
+      {
+        "path": "2. Methods",
+        "pmcid": "PMC10487210",
+        "words": 4
+      },
+      {
+        "path": "2. Methods",
+        "pmcid": "PMC10487210",
+        "words": 5
+      },
+      {
+        "path": "2. Methods",
+        "pmcid": "PMC10487210",
+        "words": 6
+      },
+      {
+        "path": "Abstract > Systematic review registration",
+        "pmcid": "PMC10833229",
+        "words": 3
+      },
+      {
+        "path": "Abstract > Systematic review registration",
+        "pmcid": "PMC10860745",
+        "words": 9
+      },
+      {
+        "path": "Methods > Data sources and searches",
+        "pmcid": "PMC10860745",
+        "words": 8
+      },
+      {
+        "path": "Methods > Data sources and searches",
+        "pmcid": "PMC10860745",
+        "words": 4
+      },
+      {
+        "path": "Methods > Data sources and searches",
+        "pmcid": "PMC10860745",
+        "words": 7
+      },
+      {
+        "path": "3. Metabolic Dysfunction Associated with Fatty Liver Disease in Pediatric Obesity > 3.1. Epidemiology",
+        "pmcid": "PMC10887660",
+        "words": 9
+      },
+      {
+        "path": "Abstract > Registration",
+        "pmcid": "PMC11046257",
+        "words": 2
+      },
+      {
+        "path": "Abstract > REGISTRATION:",
+        "pmcid": "PMC11115458",
+        "words": 5
+      },
+      {
+        "path": "Abstract > Trial Registration",
+        "pmcid": "PMC11238408",
+        "words": 1
+      },
+      {
+        "path": "Abstract > Systematic review registration",
+        "pmcid": "PMC11249752",
+        "words": 2
+      },
+      {
+        "path": "Materials and methods > Inclusion criteria",
+        "pmcid": "PMC11249752",
+        "words": 2
+      },
+      {
+        "path": "Materials and methods > Inclusion criteria",
+        "pmcid": "PMC11249752",
+        "words": 9
+      },
+      {
+        "path": "Materials and methods > Inclusion criteria",
+        "pmcid": "PMC11249752",
+        "words": 8
+      },
+      {
+        "path": "Materials and methods > Inclusion criteria",
+        "pmcid": "PMC11249752",
+        "words": 2
+      },
+      {
+        "path": "Materials and methods > Inclusion criteria",
+        "pmcid": "PMC11249752",
+        "words": 6
+      },
+      {
+        "path": "Materials and methods > Inclusion criteria",
+        "pmcid": "PMC11249752",
+        "words": 4
+      },
+      {
+        "path": "Materials and methods > Inclusion criteria",
+        "pmcid": "PMC11249752",
+        "words": 2
+      },
+      {
+        "path": "Results > Secondary outcomes > HDL-C > DCHD vs. conventional treatment",
+        "pmcid": "PMC11249752",
+        "words": 2
+      },
+      {
+        "path": "Results > Secondary outcomes > LDL-C > DCHD vs. conventional treatment",
+        "pmcid": "PMC11249752",
+        "words": 2
+      },
+      {
+        "path": "Results > Secondary outcomes > BMI > DCHD vs. conventional treatment",
+        "pmcid": "PMC11249752",
+        "words": 2
+      },
+      {
+        "path": "Experimental procedures",
+        "pmcid": "PMC11328872",
+        "words": 9
+      },
+      {
+        "path": "Abstract > Systematic review registration",
+        "pmcid": "PMC11484007",
+        "words": 3
+      },
+      {
+        "path": "Discussion",
+        "pmcid": "PMC11484007",
+        "words": 9
+      },
+      {
+        "path": "Discussion",
+        "pmcid": "PMC11484007",
+        "words": 7
+      },
+      {
+        "path": "Discussion",
+        "pmcid": "PMC11484007",
+        "words": 8
+      },
+      {
+        "path": "Discussion",
+        "pmcid": "PMC11484007",
+        "words": 7
+      },
+      {
+        "path": "Abstract",
+        "pmcid": "PMC11496046",
+        "words": 1
+      },
+      {
+        "path": "Abstract",
+        "pmcid": "PMC11496046",
+        "words": 1
+      },
+      {
+        "path": "Abstract",
+        "pmcid": "PMC11496046",
+        "words": 1
+      },
+      {
+        "path": "Abstract",
+        "pmcid": "PMC11496046",
+        "words": 1
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC11496046",
+        "words": 4
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC11496046",
+        "words": 3
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC11496046",
+        "words": 2
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC11496046",
+        "words": 2
+      },
+      {
+        "path": "4. Neuroglial AD and T2D Therapies",
+        "pmcid": "PMC11591712",
+        "words": 4
+      },
+      {
+        "path": "4. Neuroglial AD and T2D Therapies",
+        "pmcid": "PMC11591712",
+        "words": 4
+      },
+      {
+        "path": "5. Discussion, Conclusions, and Future Research",
+        "pmcid": "PMC11591712",
+        "words": 6
+      },
+      {
+        "path": "2. Results and Discussion > 2.3. Molecular Docking Studies on 2a, 2e, 2f, 2g, 2j, 2k, 2v and 2x > 2.3.3. Molecular Docking of 2a, 2e, 2f, 2g, 2j, 2k, 2v and 2x into PTP1B",
+        "pmcid": "PMC11594133",
+        "words": 7
+      },
+      {
+        "path": "2. Results and Discussion > 2.3. Molecular Docking Studies on 2a, 2e, 2f, 2g, 2j, 2k, 2v and 2x > 2.3.3. Molecular Docking of 2a, 2e, 2f, 2g, 2j, 2k, 2v and 2x into PTP1B",
+        "pmcid": "PMC11594133",
+        "words": 7
+      },
+      {
+        "path": "Results > Interventional studies > NAFLD severity indices > LFD",
+        "pmcid": "PMC11606097",
+        "words": 8
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC11783198",
+        "words": 2
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC11783198",
+        "words": 2
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC11783198",
+        "words": 1
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC11783198",
+        "words": 7
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC11783198",
+        "words": 4
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC11783198",
+        "words": 4
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC11783198",
+        "words": 5
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC11783198",
+        "words": 4
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC11783198",
+        "words": 2
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC11783198",
+        "words": 5
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC11783198",
+        "words": 4
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC11783198",
+        "words": 2
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC11783198",
+        "words": 5
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC11783198",
+        "words": 1
+      },
+      {
+        "path": "Abstract > Exposures",
+        "pmcid": "PMC11843465",
+        "words": 3
+      },
+      {
+        "path": "Abstract > Systematic Review Registration",
+        "pmcid": "PMC11903429",
+        "words": 1
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC12009492",
+        "words": 3
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC12009492",
+        "words": 2
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC12009492",
+        "words": 2
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC12009492",
+        "words": 2
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC12009492",
+        "words": 4
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC12009492",
+        "words": 1
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC12009492",
+        "words": 3
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC12009492",
+        "words": 5
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC12009492",
+        "words": 2
+      },
+      {
+        "path": "Review",
+        "pmcid": "PMC12009492",
+        "words": 1
+      },
+      {
+        "path": "Abstract > Trial registration",
+        "pmcid": "PMC12046856",
+        "words": 5
+      },
+      {
+        "path": "2. Methods > 2.6. Non Alcoholic Fatty Liver Disease Scales",
+        "pmcid": "PMC12194742",
+        "words": 4
+      },
+      {
+        "path": "Abstract > Diagnosis:",
+        "pmcid": "PMC12245323",
+        "words": 8
+      },
+      {
+        "path": "Abstract > Conclusions:",
+        "pmcid": "PMC12245323",
+        "words": 8
+      },
+      {
+        "path": "Abstract > Levels of Evidence",
+        "pmcid": "PMC12392386",
+        "words": 2
+      },
+      {
+        "path": "Materials and methods > Research questions",
+        "pmcid": "PMC12422897",
+        "words": 7
+      },
+      {
+        "path": "Materials and methods > Inclusion and exclusion criteria",
+        "pmcid": "PMC12422897",
+        "words": 3
+      },
+      {
+        "path": "6. Conclusions",
+        "pmcid": "PMC12429456",
+        "words": 6
+      },
+      {
+        "path": "Methods > Analysis of biochemical indicators",
+        "pmcid": "PMC12639765",
+        "words": 9
+      },
+      {
+        "path": "2. Materials and Methods > 2.2. Eligibility Criteria",
+        "pmcid": "PMC12688643",
+        "words": 8
+      },
+      {
+        "path": "Abstract > Systematic Review Registration",
+        "pmcid": "PMC12695616",
+        "words": 4
+      },
+      {
+        "path": "Methods > Selection criteria",
+        "pmcid": "PMC12695616",
+        "words": 5
+      },
+      {
+        "path": "Abstract",
+        "pmcid": "PMC12712416",
+        "words": 1
+      },
+      {
+        "path": "Abstract",
+        "pmcid": "PMC12712416",
+        "words": 3
+      },
+      {
+        "path": "Abstract",
+        "pmcid": "PMC12712416",
+        "words": 1
+      },
+      {
+        "path": "Abstract",
+        "pmcid": "PMC12712416",
+        "words": 1
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC12712416",
+        "words": 3
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC12712416",
+        "words": 2
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC12712416",
+        "words": 2
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC12712416",
+        "words": 7
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC12712416",
+        "words": 2
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC12712416",
+        "words": 2
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC12712416",
+        "words": 1
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC12712416",
+        "words": 3
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC12712416",
+        "words": 3
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC12712416",
+        "words": 8
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC12712416",
+        "words": 2
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC12712416",
+        "words": 4
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC12712416",
+        "words": 2
+      },
+      {
+        "path": "Discussion",
+        "pmcid": "PMC12712416",
+        "words": 1
+      },
+      {
+        "path": "Abstract > Systematic review registration",
+        "pmcid": "PMC12854073",
+        "words": 3
+      },
+      {
+        "path": "Methods > Eligibility criteria (PICOS)",
+        "pmcid": "PMC12854073",
+        "words": 8
+      },
+      {
+        "path": "Discussion",
+        "pmcid": "PMC12933295",
+        "words": 6
+      },
+      {
+        "path": "Abstract",
+        "pmcid": "PMC12949846",
+        "words": 1
+      },
+      {
+        "path": "Abstract",
+        "pmcid": "PMC12949846",
+        "words": 1
+      },
+      {
+        "path": "Abstract",
+        "pmcid": "PMC12949846",
+        "words": 1
+      },
+      {
+        "path": "Abstract",
+        "pmcid": "PMC12949846",
+        "words": 1
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC12949846",
+        "words": 4
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC12949846",
+        "words": 4
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC12949846",
+        "words": 2
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC12949846",
+        "words": 3
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC12949846",
+        "words": 3
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC12949846",
+        "words": 3
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC12949846",
+        "words": 4
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC12949846",
+        "words": 3
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC12949846",
+        "words": 4
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC12949846",
+        "words": 2
+      },
+      {
+        "path": "Materials and methods",
+        "pmcid": "PMC12949846",
+        "words": 2
+      },
+      {
+        "path": "Discussion",
+        "pmcid": "PMC12949846",
+        "words": 3
+      },
+      {
+        "path": "Body",
+        "pmcid": "PMC12986030",
+        "words": 4
+      },
+      {
+        "path": "2. Results > 2.3. Secondary Outcomes Metabolic Profiles",
+        "pmcid": "PMC12986483",
+        "words": 3
+      },
+      {
+        "path": "2. Results > 2.3. Secondary Outcomes Metabolic Profiles",
+        "pmcid": "PMC12986483",
+        "words": 3
+      },
+      {
+        "path": "2. Results > 2.3. Secondary Outcomes Metabolic Profiles",
+        "pmcid": "PMC12986483",
+        "words": 3
+      },
+      {
+        "path": "2. Results > 2.3. Secondary Outcomes Metabolic Profiles",
+        "pmcid": "PMC12986483",
+        "words": 2
+      },
+      {
+        "path": "Abstract > Systematic review registration",
+        "pmcid": "PMC13006315",
+        "words": 3
+      },
+      {
+        "path": "Abstract > Trial Registration",
+        "pmcid": "PMC13085990",
+        "words": 3
+      },
+      {
+        "path": "Methods > Eligibility Criteria > Inclusion and exclusion criteria.",
+        "pmcid": "PMC13085990",
+        "words": 2
+      },
+      {
+        "path": "Methods > Eligibility Criteria > Inclusion and exclusion criteria.",
+        "pmcid": "PMC13085990",
+        "words": 2
+      },
+      {
+        "path": "Abstract > Trial Registration Number",
+        "pmcid": "PMC13128970",
+        "words": 9
+      },
+      {
+        "path": "2. Methods > 2.1. Design",
+        "pmcid": "PMC13128970",
+        "words": 8
+      },
+      {
+        "path": "Abstract > Systematic review registration",
+        "pmcid": "PMC13193877",
+        "words": 3
+      },
+      {
+        "path": "Techniques and basic principles of gene editing",
+        "pmcid": "PMC13213680",
+        "words": 2
+      },
+      {
+        "path": "Methodology > Study variables > Dependent variables.",
+        "pmcid": "PMC13240873",
+        "words": 8
+      },
+      {
+        "path": "Abstract > Design",
+        "pmcid": "PMC13288867",
+        "words": 4
+      },
+      {
+        "path": "Abstract > Trial Registration",
+        "pmcid": "PMC13341371",
+        "words": 3
+      },
+      {
+        "path": "MATERIALS AND METHODS > Calculations for different surrogate indices for insulin sensitivity and secretion",
+        "pmcid": "PMC13394972",
+        "words": 3
+      },
+      {
+        "path": "MATERIALS AND METHODS > Calculations for different surrogate indices for insulin sensitivity and secretion",
+        "pmcid": "PMC13394972",
+        "words": 3
+      },
+      {
+        "path": "MATERIALS AND METHODS > Calculations for different surrogate indices for insulin sensitivity and secretion",
+        "pmcid": "PMC13394972",
+        "words": 8
+      },
+      {
+        "path": "MATERIALS AND METHODS > Calculations for different surrogate indices for insulin sensitivity and secretion",
+        "pmcid": "PMC13394972",
+        "words": 2
+      },
+      {
+        "path": "Abstract > Conclusions:",
+        "pmcid": "PMC13399377",
+        "words": 4
+      },
+      {
+        "path": "Abstract > Trial registration",
+        "pmcid": "PMC13424568",
+        "words": 2
+      },
+      {
+        "path": "Abstract > Systematic review registration",
+        "pmcid": "PMC13429781",
+        "words": 3
+      },
+      {
+        "path": "2. Materials and Methods > 2.6. Safety Statement",
+        "pmcid": "PMC13509626",
+        "words": 8
+      },
+      {
+        "path": "4. Materials and Methods > 4.4. Disproportionality Analysis",
+        "pmcid": "PMC13610133",
+        "words": 6
+      },
+      {
+        "path": "Discussion > Hotspots and development trends > Role and mechanisms of berberine in attenuating the pathological progression of MASLD from simple steatosis to MASH/hepatic fibrosis",
+        "pmcid": "PMC13687011",
+        "words": 9
+      },
+      {
+        "path": "Discussion > Hotspots and development trends > Role and mechanisms of berberine in attenuating the pathological progression of MASLD from simple steatosis to MASH/hepatic fibrosis",
+        "pmcid": "PMC13687011",
+        "words": 9
+      },
+      {
+        "path": "Discussion > Hotspots and development trends > Role and mechanisms of berberine in attenuating the pathological progression of MASLD from simple steatosis to MASH/hepatic fibrosis",
+        "pmcid": "PMC13687011",
+        "words": 7
+      }
+    ],
+    "stops": {
+      "control_characters": 0,
+      "debris_created": {},
+      "entities": 0,
+      "leak_hits": [],
+      "markup": 0
+    }
+  },
+  "counting": "kept words = clean text split on whitespace; dropped words = the inventory's method",
+  "counts": {
+    "bare footnote markers removed": 14,
+    "blocks empty after cleaning": 83,
+    "bracket groups removed whole": 33620,
+    "citation runs collapsed": 393,
+    "citation superscripts": 1447,
+    "citations removed": 3018,
+    "cross-references kept as words": 426,
+    "emails removed": 3,
+    "entity debris decoded": 13,
+    "in-sentence references kept as words": 1848,
+    "mixed bracket groups kept": 867,
+    "narrative citations kept as names": 91,
+    "no abstract": 2,
+    "panel letters removed with their figure": 89,
+    "typed abstract kept (no main abstract)": 5
+  },
+  "dropped_sections": {
+    "authorship": {
+      "sections": 82,
+      "titles": {
+        "AUTHOR CONTRIBUTIONS": 10,
+        "Author Contributions": 31,
+        "Author contribution": 1,
+        "Author contributions": 18,
+        "Authors' contributions": 3,
+        "Authors’ contributions": 10,
+        "Authors’ information": 4,
+        "CRediT authorship contribution statement": 3,
+        "Guarantor": 1,
+        "Statement of Authorship": 1
+      },
+      "words": 5939
+    },
+    "data and supplements": {
+      "sections": 37,
+      "titles": {
+        "Data and Resource Availability": 2,
+        "Data availability.": 1,
+        "Electronic supplementary material": 7,
+        "Supplementary Information": 27
+      },
+      "words": 541
+    },
+    "ethics and consent": {
+      "sections": 70,
+      "titles": {
+        "2.1. Ethics Statement": 2,
+        "2.10. Ethics and Other Related Issues": 1,
+        "2.14. Ethical Considerations": 1,
+        "2.2. Considerations and Ethical Aspects": 1,
+        "2.2. Ethical Consideration": 1,
+        "2.2. Ethics": 1,
+        "2.2. Standard protocol approvals, registrations, and patient consents": 1,
+        "2.4. Ethical Approval": 1,
+        "2.8. Ethical approval": 1,
+        "2.9. Ethics Approval": 1,
+        "4. Ethics": 1,
+        "CONSENT": 1,
+        "CONSENT FOR PUBLICATION": 1,
+        "Consent": 3,
+        "ETHICAL STATEMENT": 1,
+        "ETHICS STATEMENT": 4,
+        "Ethic statement": 1,
+        "Ethical Considerations": 1,
+        "Ethical approval": 6,
+        "Ethical approval and informed consent": 1,
+        "Ethical approval, data availability and reporting": 1,
+        "Ethical aspects": 1,
+        "Ethical considerations": 4,
+        "Ethical considerations and trial registration": 1,
+        "Ethical statement": 1,
+        "Ethics": 2,
+        "Ethics Statement": 16,
+        "Ethics Statements": 1,
+        "Ethics approval": 1,
+        "Ethics declarations": 1,
+        "Ethics statement": 5,
+        "INFORMED CONSENT": 1,
+        "Informed Consent": 1,
+        "Informed consent": 1,
+        "Standard protocol approvals, registrations, and participant consents": 1,
+        "Statement of ethics": 1
+      },
+      "words": 4884
+    },
+    "funding": {
+      "sections": 23,
+      "titles": {
+        "FUNDING": 1,
+        "FUNDING INFORMATION": 2,
+        "Funding": 17,
+        "Funding sources": 1,
+        "Role of the funding source": 1,
+        "Source of funding": 1
+      },
+      "words": 920
+    },
+    "interests": {
+      "sections": 25,
+      "titles": {
+        "Competing interests": 13,
+        "Conflict of Interest": 3,
+        "Conflict of Interest Statement": 4,
+        "Conflict of interest": 1,
+        "Conflicts of Interest": 1,
+        "DISCLOSURE": 2,
+        "Disclosure": 1
+      },
+      "words": 552
+    },
+    "publishing notes": {
+      "sections": 29,
+      "titles": {
+        "1. Impact and Implications": 1,
+        "ARTICLE INFORMATION": 1,
+        "Abbreviations": 9,
+        "Acknowledgements": 1,
+        "Acknowledgments": 1,
+        "Acknowledgments/Disclaimers": 1,
+        "Article Information": 1,
+        "Declaration of Generative AI and AI-assisted technologies in the writing process": 1,
+        "Declaration of generative AI and AI-assisted technologies in the writing process": 1,
+        "Impact statements": 1,
+        "List of abbreviations": 1,
+        "Pre-publication history": 5,
+        "Provenance and peer review": 1,
+        "Reporting summary": 3,
+        "TRANSPARENCY STATEMENT": 1
+      },
+      "words": 4526
+    },
+    "registration and involvement": {
+      "sections": 6,
+      "titles": {
+        "Clinical Trial Registration": 1,
+        "Clinical trial registration": 3,
+        "Patient and public involvement": 1,
+        "Research registration unique identifying number (UIN)": 1
+      },
+      "words": 140
+    },
+    "sec-type COI-statement": {
+      "sections": 56,
+      "titles": {
+        "CONFLICT OF INTEREST": 4,
+        "CONFLICT OF INTEREST STATEMENT": 9,
+        "CONFLICTS OF INTEREST": 1,
+        "Conflict of Interest": 15,
+        "Conflict of interest": 8,
+        "Conflicts of Interest": 13,
+        "Conflicts of interest disclosure": 1,
+        "Declaration of competing interest": 4,
+        "Declaration of interests": 1
+      },
+      "words": 2238
+    },
+    "sec-type acknowledgement": {
+      "sections": 1,
+      "titles": {
+        "Acknowledgments": 1
+      },
+      "words": 49
+    },
+    "sec-type author-contributions": {
+      "sections": 17,
+      "titles": {
+        "Author Contributions": 4,
+        "Author contributions": 13
+      },
+      "words": 1055
+    },
+    "sec-type data-availability": {
+      "sections": 37,
+      "titles": {
+        "Data Availability Statement": 15,
+        "Data availability": 2,
+        "Data availability statement": 19,
+        "Data sharing": 1
+      },
+      "words": 1067
+    },
+    "sec-type disclaimer": {
+      "sections": 18,
+      "titles": {
+        "Publisher's Note": 5,
+        "Publisher's note": 3,
+        "Publisher’s Note": 6,
+        "Publisher’s note": 4
+      },
+      "words": 1080
+    },
+    "sec-type ethics-statement": {
+      "sections": 8,
+      "titles": {
+        "Ethics Statement": 3,
+        "Ethics statement": 5
+      },
+      "words": 342
+    },
+    "sec-type funding-information": {
+      "sections": 14,
+      "titles": {
+        "Funding": 14
+      },
+      "words": 452
+    },
+    "sec-type supplementary-material": {
+      "sections": 118,
+      "titles": {
+        "(untitled 1)": 10,
+        "Additional file": 1,
+        "Additional files": 2,
+        "Additional material": 1,
+        "Electronic supplementary material": 6,
+        "Supplemental Information": 1,
+        "Supplemental data": 1,
+        "Supplementary Information": 18,
+        "Supplementary Material": 24,
+        "Supplementary information": 12,
+        "Supplementary material": 2,
+        "Supporting Information": 8,
+        "Supporting information": 32
+      },
+      "words": 5514
+    },
+    "summaries": {
+      "sections": 4,
+      "titles": {
+        "Highlights": 3,
+        "Popular scientific summary": 1
+      },
+      "words": 954
+    }
+  },
+  "dropped_words": {
+    "abstract: author-highlights": 293,
+    "abstract: editor": 777,
+    "abstract: graphical": 779,
+    "abstract: highlights": 362,
+    "abstract: key-points": 198,
+    "abstract: plain-language-summary": 77,
+    "abstract: short": 5,
+    "abstract: summary": 77,
+    "abstract: teaser": 116,
+    "abstract: toc": 71,
+    "abstract: web-summary": 138,
+    "array": 257,
+    "citation markers": 54190,
+    "def-list": 974,
+    "disp-formula": 2174,
+    "email": 2,
+    "fig": 81681,
+    "graphic": 0,
+    "inline-formula": 715,
+    "inline-graphic": 0,
+    "label": 1480,
+    "mathml": 51,
+    "reference to a removed target": 12417,
+    "section: authorship": 5939,
+    "section: data and supplements": 541,
+    "section: ethics and consent": 4884,
+    "section: funding": 920,
+    "section: interests": 552,
+    "section: publishing notes": 4526,
+    "section: registration and involvement": 140,
+    "section: sec-type COI-statement": 2238,
+    "section: sec-type acknowledgement": 49,
+    "section: sec-type author-contributions": 1055,
+    "section: sec-type data-availability": 1067,
+    "section: sec-type disclaimer": 1080,
+    "section: sec-type ethics-statement": 342,
+    "section: sec-type funding-information": 452,
+    "section: sec-type supplementary-material": 5514,
+    "section: summaries": 954,
+    "summary box": 1361,
+    "table-wrap": 306777
+  },
+  "frozen": {
+    "articles_jsonl_sha256": "1980c3cf2dd808d37cb84c6a3b7cb5b4f8d8eb6966056a979d480316689c08e1",
+    "fingerprint": "ad09e6fb83bfb615d558796705732a6f1ffc117388dce21ccbae47958532d575",
+    "rule_settings_sha256": "b404bd9a9c83fb0b0e36b84904244a87e8cf552d3b79fe46be6d385c70d3d8b0"
+  },
+  "kept_words": 2255452,
+  "min_clean_words": 300,
+  "per_article": {
+    "PMC10020438": {
+      "blocks": 43,
+      "dropped_words": {
+        "citation markers": 65,
+        "reference to a removed target": 7,
+        "table-wrap": 673
+      },
+      "kept_words": 2451
+    },
+    "PMC10056902": {
+      "blocks": 29,
+      "dropped_words": {
+        "citation markers": 35,
+        "reference to a removed target": 28
+      },
+      "kept_words": 3246
+    },
+    "PMC10075255": {
+      "blocks": 36,
+      "dropped_words": {
+        "citation markers": 86,
+        "fig": 387,
+        "label": 8,
+        "reference to a removed target": 6,
+        "section: authorship": 21,
+        "section: sec-type COI-statement": 30,
+        "section: sec-type disclaimer": 60,
+        "section: sec-type funding-information": 15,
+        "table-wrap": 208
+      },
+      "kept_words": 3833
+    },
+    "PMC10084663": {
+      "blocks": 32,
+      "dropped_words": {
+        "citation markers": 29,
+        "fig": 9,
+        "reference to a removed target": 7,
+        "table-wrap": 830
+      },
+      "kept_words": 3445
+    },
+    "PMC10091905": {
+      "blocks": 34,
+      "dropped_words": {
+        "citation markers": 91,
+        "fig": 57,
+        "reference to a removed target": 80,
+        "section: sec-type author-contributions": 50,
+        "section: sec-type data-availability": 22,
+        "table-wrap": 286
+      },
+      "kept_words": 4149
+    },
+    "PMC10107613": {
+      "blocks": 10,
+      "dropped_words": {
+        "citation markers": 14,
+        "fig": 70,
+        "reference to a removed target": 10,
+        "section: authorship": 56,
+        "section: ethics and consent": 17,
+        "section: sec-type COI-statement": 10
+      },
+      "kept_words": 741
+    },
+    "PMC10143024": {
+      "blocks": 25,
+      "dropped_words": {
+        "citation markers": 149,
+        "reference to a removed target": 10
+      },
+      "kept_words": 3416
+    },
+    "PMC10146771": {
+      "blocks": 17,
+      "dropped_words": {
+        "citation markers": 150,
+        "reference to a removed target": 6
+      },
+      "kept_words": 4621
+    },
+    "PMC10161655": {
+      "blocks": 55,
+      "dropped_words": {
+        "citation markers": 64,
+        "fig": 198,
+        "reference to a removed target": 9,
+        "section: data and supplements": 11,
+        "section: sec-type supplementary-material": 58,
+        "table-wrap": 823
+      },
+      "kept_words": 3744
+    },
+    "PMC10182400": {
+      "blocks": 66,
+      "dropped_words": {
+        "abstract: author-highlights": 70,
+        "abstract: graphical": 4,
+        "citation markers": 147,
+        "fig": 2469,
+        "label": 42,
+        "reference to a removed target": 232,
+        "section: authorship": 64
+      },
+      "kept_words": 9273
+    },
+    "PMC10242023": {
+      "blocks": 71,
+      "dropped_words": {
+        "citation markers": 771,
+        "fig": 159,
+        "reference to a removed target": 26,
+        "table-wrap": 583
+      },
+      "kept_words": 7605
+    },
+    "PMC10257553": {
+      "blocks": 34,
+      "dropped_words": {
+        "citation markers": 71,
+        "reference to a removed target": 24
+      },
+      "kept_words": 2774
+    },
+    "PMC10295675": {
+      "blocks": 29,
+      "dropped_words": {
+        "citation markers": 48,
+        "reference to a removed target": 14,
+        "section: ethics and consent": 52
+      },
+      "kept_words": 2523
+    },
+    "PMC10299569": {
+      "blocks": 147,
+      "dropped_words": {
+        "citation markers": 234,
+        "label": 3,
+        "reference to a removed target": 10
+      },
+      "kept_words": 15711
+    },
+    "PMC10310876": {
+      "blocks": 43,
+      "dropped_words": {
+        "abstract: author-highlights": 55,
+        "abstract: graphical": 4,
+        "citation markers": 45,
+        "fig": 435,
+        "label": 22,
+        "reference to a removed target": 90,
+        "section: authorship": 26,
+        "section: funding": 33,
+        "section: publishing notes": 71,
+        "section: sec-type COI-statement": 14,
+        "table-wrap": 194
+      },
+      "kept_words": 4152
+    },
+    "PMC10405045": {
+      "blocks": 46,
+      "dropped_words": {
+        "citation markers": 175,
+        "fig": 22,
+        "reference to a removed target": 10,
+        "table-wrap": 1989
+      },
+      "kept_words": 6326
+    },
+    "PMC10407090": {
+      "blocks": 20,
+      "dropped_words": {
+        "citation markers": 55,
+        "label": 13,
+        "reference to a removed target": 14,
+        "section: authorship": 171,
+        "section: ethics and consent": 57,
+        "section: sec-type COI-statement": 30,
+        "section: sec-type data-availability": 25,
+        "section: sec-type disclaimer": 60,
+        "section: sec-type funding-information": 40,
+        "table-wrap": 266
+      },
+      "kept_words": 3231
+    },
+    "PMC10413912": {
+      "blocks": 32,
+      "dropped_words": {
+        "citation markers": 43,
+        "fig": 700,
+        "reference to a removed target": 52,
+        "section: sec-type supplementary-material": 10,
+        "table-wrap": 966
+      },
+      "kept_words": 4514
+    },
+    "PMC10443771": {
+      "blocks": 23,
+      "dropped_words": {
+        "citation markers": 36,
+        "fig": 117,
+        "reference to a removed target": 15,
+        "section: authorship": 57,
+        "section: publishing notes": 32,
+        "table-wrap": 562
+      },
+      "kept_words": 3133
+    },
+    "PMC10487210": {
+      "blocks": 83,
+      "dropped_words": {
+        "citation markers": 130,
+        "disp-formula": 323,
+        "reference to a removed target": 14,
+        "section: ethics and consent": 161
+      },
+      "kept_words": 4842
+    },
+    "PMC10496397": {
+      "blocks": 29,
+      "dropped_words": {
+        "citation markers": 50,
+        "fig": 158,
+        "reference to a removed target": 25,
+        "section: data and supplements": 11,
+        "section: sec-type supplementary-material": 354,
+        "table-wrap": 1104
+      },
+      "kept_words": 4058
+    },
+    "PMC10512915": {
+      "blocks": 13,
+      "dropped_words": {
+        "abstract: graphical": 84,
+        "citation markers": 96,
+        "fig": 498,
+        "reference to a removed target": 3,
+        "section: interests": 65,
+        "table-wrap": 197
+      },
+      "kept_words": 2558
+    },
+    "PMC10516421": {
+      "blocks": 19,
+      "dropped_words": {
+        "citation markers": 47,
+        "reference to a removed target": 20,
+        "section: sec-type supplementary-material": 11,
+        "table-wrap": 1076
+      },
+      "kept_words": 2655
+    },
+    "PMC10520061": {
+      "blocks": 58,
+      "dropped_words": {
+        "abstract: web-summary": 32,
+        "citation markers": 86,
+        "fig": 2017,
+        "reference to a removed target": 92,
+        "section: publishing notes": 19,
+        "section: sec-type supplementary-material": 17
+      },
+      "kept_words": 7105
+    },
+    "PMC10522224": {
+      "blocks": 63,
+      "dropped_words": {
+        "citation markers": 159,
+        "fig": 152,
+        "reference to a removed target": 8,
+        "table-wrap": 1825
+      },
+      "kept_words": 5785
+    },
+    "PMC10553000": {
+      "blocks": 37,
+      "dropped_words": {
+        "citation markers": 172,
+        "fig": 104,
+        "reference to a removed target": 5,
+        "section: authorship": 46,
+        "table-wrap": 157
+      },
+      "kept_words": 5535
+    },
+    "PMC10572430": {
+      "blocks": 28,
+      "dropped_words": {
+        "citation markers": 231,
+        "reference to a removed target": 8,
+        "table-wrap": 442
+      },
+      "kept_words": 5548
+    },
+    "PMC10572537": {
+      "blocks": 33,
+      "dropped_words": {
+        "citation markers": 131,
+        "reference to a removed target": 26
+      },
+      "kept_words": 4323
+    },
+    "PMC10582932": {
+      "blocks": 27,
+      "dropped_words": {
+        "citation markers": 49,
+        "fig": 65,
+        "reference to a removed target": 31,
+        "section: authorship": 61,
+        "section: sec-type data-availability": 22,
+        "table-wrap": 466
+      },
+      "kept_words": 3567
+    },
+    "PMC10604291": {
+      "blocks": 39,
+      "dropped_words": {
+        "citation markers": 267,
+        "reference to a removed target": 10
+      },
+      "kept_words": 7811
+    },
+    "PMC10630520": {
+      "blocks": 25,
+      "dropped_words": {
+        "citation markers": 65,
+        "fig": 489,
+        "reference to a removed target": 23,
+        "section: sec-type supplementary-material": 5,
+        "table-wrap": 158
+      },
+      "kept_words": 3762
+    },
+    "PMC10649095": {
+      "blocks": 96,
+      "dropped_words": {
+        "citation markers": 133,
+        "label": 5,
+        "reference to a removed target": 12
+      },
+      "kept_words": 8842
+    },
+    "PMC10651291": {
+      "blocks": 46,
+      "dropped_words": {
+        "citation markers": 88,
+        "fig": 383,
+        "reference to a removed target": 21,
+        "section: authorship": 50,
+        "section: ethics and consent": 8,
+        "section: funding": 4,
+        "section: publishing notes": 8,
+        "section: registration and involvement": 77,
+        "section: sec-type COI-statement": 5,
+        "section: sec-type data-availability": 20,
+        "summary box": 39,
+        "table-wrap": 1201
+      },
+      "kept_words": 2540
+    },
+    "PMC10667098": {
+      "blocks": 53,
+      "dropped_words": {
+        "abstract: web-summary": 28,
+        "citation markers": 39,
+        "fig": 334,
+        "label": 0,
+        "reference to a removed target": 34,
+        "section: publishing notes": 19,
+        "section: sec-type supplementary-material": 9,
+        "table-wrap": 2142
+      },
+      "kept_words": 10800
+    },
+    "PMC10676662": {
+      "blocks": 50,
+      "dropped_words": {
+        "citation markers": 84,
+        "fig": 9,
+        "reference to a removed target": 6,
+        "section: sec-type supplementary-material": 1,
+        "table-wrap": 1672
+      },
+      "kept_words": 3249
+    },
+    "PMC10741470": {
+      "blocks": 19,
+      "dropped_words": {
+        "citation markers": 162,
+        "reference to a removed target": 8
+      },
+      "kept_words": 3901
+    },
+    "PMC10767275": {
+      "blocks": 33,
+      "dropped_words": {
+        "citation markers": 284,
+        "fig": 176,
+        "reference to a removed target": 44
+      },
+      "kept_words": 7748
+    },
+    "PMC10779351": {
+      "blocks": 61,
+      "dropped_words": {
+        "citation markers": 133,
+        "reference to a removed target": 16
+      },
+      "kept_words": 5956
+    },
+    "PMC10799515": {
+      "blocks": 36,
+      "dropped_words": {
+        "citation markers": 70,
+        "fig": 690,
+        "graphic": 0,
+        "reference to a removed target": 53,
+        "section: data and supplements": 11,
+        "section: sec-type supplementary-material": 255,
+        "table-wrap": 391
+      },
+      "kept_words": 4750
+    },
+    "PMC10805926": {
+      "blocks": 29,
+      "dropped_words": {
+        "citation markers": 78,
+        "fig": 2640,
+        "graphic": 0,
+        "reference to a removed target": 89,
+        "section: sec-type supplementary-material": 7
+      },
+      "kept_words": 5227
+    },
+    "PMC10833229": {
+      "blocks": 17,
+      "dropped_words": {
+        "citation markers": 60,
+        "fig": 18,
+        "reference to a removed target": 7,
+        "section: sec-type author-contributions": 52,
+        "section: sec-type data-availability": 25,
+        "table-wrap": 588
+      },
+      "kept_words": 2241
+    },
+    "PMC10839046": {
+      "blocks": 27,
+      "dropped_words": {
+        "citation markers": 35,
+        "fig": 37,
+        "reference to a removed target": 10,
+        "section: sec-type author-contributions": 44,
+        "section: sec-type data-availability": 22,
+        "table-wrap": 681
+      },
+      "kept_words": 2789
+    },
+    "PMC10860745": {
+      "blocks": 41,
+      "dropped_words": {
+        "citation markers": 63,
+        "fig": 225,
+        "inline-formula": 19,
+        "reference to a removed target": 58,
+        "section: sec-type author-contributions": 117,
+        "section: sec-type data-availability": 27,
+        "table-wrap": 625
+      },
+      "kept_words": 3636
+    },
+    "PMC10869496": {
+      "blocks": 32,
+      "dropped_words": {
+        "abstract: graphical": 2,
+        "citation markers": 74,
+        "fig": 86,
+        "label": 17,
+        "reference to a removed target": 23,
+        "section: sec-type author-contributions": 30,
+        "section: sec-type data-availability": 24,
+        "section: sec-type ethics-statement": 42,
+        "table-wrap": 1049
+      },
+      "kept_words": 3263
+    },
+    "PMC10886327": {
+      "blocks": 24,
+      "dropped_words": {
+        "citation markers": 113,
+        "reference to a removed target": 2
+      },
+      "kept_words": 4103
+    },
+    "PMC10887660": {
+      "blocks": 90,
+      "dropped_words": {
+        "citation markers": 142,
+        "reference to a removed target": 6
+      },
+      "kept_words": 5917
+    },
+    "PMC11001914": {
+      "blocks": 60,
+      "dropped_words": {
+        "citation markers": 135,
+        "disp-formula": 68,
+        "fig": 5,
+        "reference to a removed target": 5,
+        "table-wrap": 1867
+      },
+      "kept_words": 5893
+    },
+    "PMC11014968": {
+      "blocks": 33,
+      "dropped_words": {
+        "citation markers": 56,
+        "fig": 620,
+        "reference to a removed target": 28,
+        "section: sec-type supplementary-material": 4
+      },
+      "kept_words": 3242
+    },
+    "PMC11046257": {
+      "blocks": 42,
+      "dropped_words": {
+        "citation markers": 191,
+        "fig": 76,
+        "reference to a removed target": 39,
+        "section: sec-type supplementary-material": 5,
+        "table-wrap": 1247
+      },
+      "kept_words": 4755
+    },
+    "PMC11050398": {
+      "blocks": 25,
+      "dropped_words": {
+        "citation markers": 34,
+        "reference to a removed target": 42
+      },
+      "kept_words": 2984
+    },
+    "PMC11051088": {
+      "blocks": 76,
+      "dropped_words": {
+        "citation markers": 304,
+        "reference to a removed target": 8
+      },
+      "kept_words": 7236
+    },
+    "PMC11058751": {
+      "blocks": 27,
+      "dropped_words": {
+        "citation markers": 76,
+        "disp-formula": 196,
+        "fig": 51,
+        "reference to a removed target": 15,
+        "section: data and supplements": 11,
+        "section: sec-type supplementary-material": 16,
+        "table-wrap": 170
+      },
+      "kept_words": 3646
+    },
+    "PMC11061375": {
+      "blocks": 49,
+      "dropped_words": {
+        "citation markers": 518,
+        "fig": 18,
+        "reference to a removed target": 8,
+        "table-wrap": 372
+      },
+      "kept_words": 9278
+    },
+    "PMC11096239": {
+      "blocks": 49,
+      "dropped_words": {
+        "citation markers": 49,
+        "fig": 9,
+        "reference to a removed target": 4,
+        "table-wrap": 1582
+      },
+      "kept_words": 5591
+    },
+    "PMC11106423": {
+      "blocks": 30,
+      "dropped_words": {
+        "citation markers": 62,
+        "fig": 47,
+        "reference to a removed target": 14,
+        "section: ethics and consent": 96,
+        "section: sec-type author-contributions": 130,
+        "section: sec-type data-availability": 22,
+        "section: sec-type ethics-statement": 44,
+        "table-wrap": 640
+      },
+      "kept_words": 3262
+    },
+    "PMC11106863": {
+      "blocks": 59,
+      "dropped_words": {
+        "citation markers": 63,
+        "fig": 55,
+        "reference to a removed target": 33,
+        "section: data and supplements": 11,
+        "section: sec-type supplementary-material": 315
+      },
+      "kept_words": 5349
+    },
+    "PMC11109399": {
+      "blocks": 31,
+      "dropped_words": {
+        "citation markers": 33,
+        "fig": 62,
+        "label": 10,
+        "reference to a removed target": 29,
+        "section: sec-type author-contributions": 73,
+        "section: sec-type data-availability": 22,
+        "section: sec-type ethics-statement": 62,
+        "table-wrap": 1095
+      },
+      "kept_words": 4378
+    },
+    "PMC11115458": {
+      "blocks": 40,
+      "dropped_words": {
+        "citation markers": 29,
+        "fig": 382,
+        "reference to a removed target": 11,
+        "section: publishing notes": 1416,
+        "section: sec-type supplementary-material": 2,
+        "summary box": 114
+      },
+      "kept_words": 4170
+    },
+    "PMC11183959": {
+      "blocks": 42,
+      "dropped_words": {
+        "abstract: graphical": 0,
+        "citation markers": 200,
+        "fig": 395,
+        "label": 20,
+        "reference to a removed target": 21,
+        "section: authorship": 99,
+        "section: sec-type COI-statement": 30,
+        "table-wrap": 1071
+      },
+      "kept_words": 7968
+    },
+    "PMC11209102": {
+      "blocks": 79,
+      "dropped_words": {
+        "citation markers": 78,
+        "reference to a removed target": 30
+      },
+      "kept_words": 5007
+    },
+    "PMC11225442": {
+      "blocks": 30,
+      "dropped_words": {
+        "citation markers": 291
+      },
+      "kept_words": 4425
+    },
+    "PMC11238408": {
+      "blocks": 45,
+      "dropped_words": {
+        "citation markers": 38,
+        "fig": 55,
+        "reference to a removed target": 11,
+        "table-wrap": 686
+      },
+      "kept_words": 4337
+    },
+    "PMC11243085": {
+      "blocks": 33,
+      "dropped_words": {
+        "citation markers": 103,
+        "reference to a removed target": 20
+      },
+      "kept_words": 5270
+    },
+    "PMC11243086": {
+      "blocks": 23,
+      "dropped_words": {
+        "citation markers": 49,
+        "reference to a removed target": 19
+      },
+      "kept_words": 3262
+    },
+    "PMC11247710": {
+      "blocks": 45,
+      "dropped_words": {
+        "citation markers": 55,
+        "fig": 80,
+        "label": 9,
+        "reference to a removed target": 22,
+        "section: authorship": 185,
+        "section: ethics and consent": 13,
+        "section: sec-type COI-statement": 20,
+        "section: sec-type supplementary-material": 6,
+        "section: summaries": 46,
+        "summary box": 206,
+        "table-wrap": 1219
+      },
+      "kept_words": 4168
+    },
+    "PMC11249752": {
+      "blocks": 60,
+      "dropped_words": {
+        "citation markers": 103,
+        "fig": 314,
+        "label": 48,
+        "reference to a removed target": 94,
+        "section: sec-type author-contributions": 66,
+        "section: sec-type data-availability": 27,
+        "table-wrap": 746
+      },
+      "kept_words": 7342
+    },
+    "PMC11268587": {
+      "blocks": 38,
+      "dropped_words": {
+        "citation markers": 74,
+        "fig": 832,
+        "reference to a removed target": 64,
+        "section: ethics and consent": 51,
+        "section: sec-type supplementary-material": 30,
+        "table-wrap": 464
+      },
+      "kept_words": 5348
+    },
+    "PMC11269659": {
+      "blocks": 52,
+      "dropped_words": {
+        "abstract: web-summary": 32,
+        "citation markers": 70,
+        "fig": 1989,
+        "reference to a removed target": 99,
+        "section: sec-type supplementary-material": 19
+      },
+      "kept_words": 7965
+    },
+    "PMC11278185": {
+      "blocks": 71,
+      "dropped_words": {
+        "citation markers": 158,
+        "reference to a removed target": 18
+      },
+      "kept_words": 7108
+    },
+    "PMC11301119": {
+      "blocks": 59,
+      "dropped_words": {
+        "citation markers": 258,
+        "disp-formula": 0,
+        "fig": 46,
+        "inline-graphic": 0,
+        "reference to a removed target": 40,
+        "table-wrap": 544
+      },
+      "kept_words": 6171
+    },
+    "PMC11309811": {
+      "blocks": 35,
+      "dropped_words": {
+        "citation markers": 40,
+        "reference to a removed target": 14
+      },
+      "kept_words": 3843
+    },
+    "PMC11328872": {
+      "blocks": 31,
+      "dropped_words": {
+        "citation markers": 102,
+        "fig": 1463,
+        "reference to a removed target": 97,
+        "section: sec-type COI-statement": 19,
+        "section: sec-type data-availability": 24,
+        "section: sec-type supplementary-material": 8,
+        "table-wrap": 206
+      },
+      "kept_words": 5487
+    },
+    "PMC11396970": {
+      "blocks": 45,
+      "dropped_words": {
+        "citation markers": 78,
+        "label": 5,
+        "reference to a removed target": 10
+      },
+      "kept_words": 5039
+    },
+    "PMC11435367": {
+      "blocks": 40,
+      "dropped_words": {
+        "citation markers": 54,
+        "reference to a removed target": 32
+      },
+      "kept_words": 3076
+    },
+    "PMC11437900": {
+      "blocks": 50,
+      "dropped_words": {
+        "citation markers": 158,
+        "fig": 158,
+        "reference to a removed target": 7,
+        "table-wrap": 568
+      },
+      "kept_words": 7065
+    },
+    "PMC11465958": {
+      "blocks": 16,
+      "dropped_words": {
+        "citation markers": 21,
+        "fig": 26,
+        "reference to a removed target": 2
+      },
+      "kept_words": 1249
+    },
+    "PMC11484007": {
+      "blocks": 40,
+      "dropped_words": {
+        "citation markers": 31,
+        "fig": 181,
+        "label": 20,
+        "reference to a removed target": 53,
+        "table-wrap": 901
+      },
+      "kept_words": 3354
+    },
+    "PMC11496046": {
+      "blocks": 31,
+      "dropped_words": {
+        "citation markers": 40,
+        "reference to a removed target": 3,
+        "table-wrap": 654
+      },
+      "kept_words": 2886
+    },
+    "PMC11497247": {
+      "blocks": 31,
+      "dropped_words": {
+        "abstract: short": 5,
+        "citation markers": 38,
+        "disp-formula": 26,
+        "fig": 369,
+        "label": 17,
+        "reference to a removed target": 10,
+        "section: sec-type COI-statement": 63,
+        "section: sec-type supplementary-material": 115
+      },
+      "kept_words": 2869
+    },
+    "PMC11548348": {
+      "blocks": 36,
+      "dropped_words": {
+        "citation markers": 99,
+        "fig": 245,
+        "reference to a removed target": 42,
+        "table-wrap": 209
+      },
+      "kept_words": 3665
+    },
+    "PMC11576767": {
+      "blocks": 30,
+      "dropped_words": {
+        "citation markers": 48,
+        "fig": 123,
+        "reference to a removed target": 10,
+        "section: data and supplements": 11,
+        "section: publishing notes": 115,
+        "section: sec-type supplementary-material": 14,
+        "table-wrap": 1257
+      },
+      "kept_words": 3253
+    },
+    "PMC11591712": {
+      "blocks": 163,
+      "dropped_words": {
+        "citation markers": 877,
+        "label": 4,
+        "reference to a removed target": 122
+      },
+      "kept_words": 23291
+    },
+    "PMC11594133": {
+      "blocks": 58,
+      "dropped_words": {
+        "citation markers": 109,
+        "label": 2,
+        "reference to a removed target": 132
+      },
+      "kept_words": 11647
+    },
+    "PMC11594987": {
+      "blocks": 43,
+      "dropped_words": {
+        "citation markers": 89,
+        "reference to a removed target": 36
+      },
+      "kept_words": 5070
+    },
+    "PMC11597091": {
+      "blocks": 32,
+      "dropped_words": {
+        "citation markers": 62,
+        "reference to a removed target": 20
+      },
+      "kept_words": 3641
+    },
+    "PMC11606097": {
+      "blocks": 52,
+      "dropped_words": {
+        "citation markers": 326,
+        "fig": 22,
+        "reference to a removed target": 8,
+        "table-wrap": 3824
+      },
+      "kept_words": 4342
+    },
+    "PMC11617173": {
+      "blocks": 31,
+      "dropped_words": {
+        "citation markers": 32,
+        "disp-formula": 34,
+        "fig": 353,
+        "inline-formula": 14,
+        "reference to a removed target": 82,
+        "section: summaries": 39,
+        "table-wrap": 1424
+      },
+      "kept_words": 3674
+    },
+    "PMC11638674": {
+      "blocks": 54,
+      "dropped_words": {
+        "citation markers": 82,
+        "fig": 188,
+        "label": 21,
+        "reference to a removed target": 16,
+        "table-wrap": 1358
+      },
+      "kept_words": 6642
+    },
+    "PMC11641996": {
+      "blocks": 23,
+      "dropped_words": {
+        "array": 62,
+        "citation markers": 44,
+        "reference to a removed target": 8
+      },
+      "kept_words": 2444
+    },
+    "PMC11646986": {
+      "blocks": 35,
+      "dropped_words": {
+        "citation markers": 420,
+        "fig": 181,
+        "reference to a removed target": 26,
+        "table-wrap": 1026
+      },
+      "kept_words": 4464
+    },
+    "PMC11671570": {
+      "blocks": 27,
+      "dropped_words": {
+        "citation markers": 37,
+        "disp-formula": 91,
+        "fig": 198,
+        "graphic": 0,
+        "reference to a removed target": 16,
+        "table-wrap": 742
+      },
+      "kept_words": 3097
+    },
+    "PMC11677501": {
+      "blocks": 47,
+      "dropped_words": {
+        "citation markers": 166,
+        "fig": 193,
+        "reference to a removed target": 14
+      },
+      "kept_words": 6444
+    },
+    "PMC11723383": {
+      "blocks": 26,
+      "dropped_words": {
+        "citation markers": 107,
+        "reference to a removed target": 8
+      },
+      "kept_words": 3351
+    },
+    "PMC11783198": {
+      "blocks": 62,
+      "dropped_words": {
+        "citation markers": 77,
+        "reference to a removed target": 1,
+        "table-wrap": 135
+      },
+      "kept_words": 4725
+    },
+    "PMC11820369": {
+      "blocks": 40,
+      "dropped_words": {
+        "citation markers": 81,
+        "reference to a removed target": 10,
+        "section: ethics and consent": 42
+      },
+      "kept_words": 4574
+    },
+    "PMC11822460": {
+      "blocks": 32,
+      "dropped_words": {
+        "abstract: graphical": 47,
+        "citation markers": 54,
+        "fig": 57,
+        "label": 10,
+        "reference to a removed target": 8,
+        "section: authorship": 61,
+        "section: ethics and consent": 48,
+        "section: sec-type COI-statement": 47,
+        "section: sec-type supplementary-material": 4,
+        "table-wrap": 554
+      },
+      "kept_words": 3240
+    },
+    "PMC11843465": {
+      "blocks": 38,
+      "dropped_words": {
+        "abstract: key-points": 93,
+        "abstract: teaser": 15,
+        "citation markers": 163,
+        "fig": 616,
+        "reference to a removed target": 43,
+        "table-wrap": 449
+      },
+      "kept_words": 3575
+    },
+    "PMC11861174": {
+      "blocks": 18,
+      "dropped_words": {
+        "citation markers": 31,
+        "fig": 43,
+        "reference to a removed target": 7,
+        "table-wrap": 480
+      },
+      "kept_words": 2598
+    },
+    "PMC11882755": {
+      "blocks": 30,
+      "dropped_words": {
+        "abstract: graphical": 51,
+        "citation markers": 91,
+        "fig": 517,
+        "label": 21,
+        "reference to a removed target": 30,
+        "section: authorship": 42,
+        "section: ethics and consent": 15,
+        "section: sec-type COI-statement": 10,
+        "section: sec-type supplementary-material": 104,
+        "table-wrap": 104
+      },
+      "kept_words": 3643
+    },
+    "PMC11900571": {
+      "blocks": 31,
+      "dropped_words": {
+        "citation markers": 77,
+        "reference to a removed target": 19
+      },
+      "kept_words": 3435
+    },
+    "PMC11903429": {
+      "blocks": 37,
+      "dropped_words": {
+        "citation markers": 448,
+        "fig": 109,
+        "reference to a removed target": 18,
+        "table-wrap": 753
+      },
+      "kept_words": 3332
+    },
+    "PMC11929562": {
+      "blocks": 36,
+      "dropped_words": {
+        "citation markers": 62,
+        "fig": 20,
+        "label": 17,
+        "reference to a removed target": 5,
+        "section: funding": 60,
+        "section: sec-type COI-statement": 69,
+        "summary box": 101,
+        "table-wrap": 668
+      },
+      "kept_words": 3687
+    },
+    "PMC11945234": {
+      "blocks": 6,
+      "dropped_words": {
+        "citation markers": 66,
+        "reference to a removed target": 14
+      },
+      "kept_words": 3996
+    },
+    "PMC11965600": {
+      "blocks": 48,
+      "dropped_words": {
+        "citation markers": 120,
+        "fig": 399,
+        "label": 11,
+        "reference to a removed target": 22,
+        "table-wrap": 3010
+      },
+      "kept_words": 5194
+    },
+    "PMC11990494": {
+      "blocks": 52,
+      "dropped_words": {
+        "citation markers": 229,
+        "reference to a removed target": 46
+      },
+      "kept_words": 6081
+    },
+    "PMC12003400": {
+      "blocks": 35,
+      "dropped_words": {
+        "citation markers": 370,
+        "fig": 75,
+        "label": 10,
+        "reference to a removed target": 4,
+        "table-wrap": 448
+      },
+      "kept_words": 3638
+    },
+    "PMC12009492": {
+      "blocks": 33,
+      "dropped_words": {
+        "citation markers": 30,
+        "fig": 19,
+        "reference to a removed target": 4,
+        "table-wrap": 988
+      },
+      "kept_words": 3055
+    },
+    "PMC12015137": {
+      "blocks": 18,
+      "dropped_words": {
+        "citation markers": 12,
+        "fig": 31,
+        "reference to a removed target": 3,
+        "table-wrap": 72
+      },
+      "kept_words": 2240
+    },
+    "PMC12016937": {
+      "blocks": 35,
+      "dropped_words": {
+        "abstract: graphical": 0,
+        "abstract: toc": 28,
+        "citation markers": 92,
+        "reference to a removed target": 75,
+        "section: authorship": 90,
+        "section: data and supplements": 31,
+        "section: funding": 40,
+        "section: sec-type supplementary-material": 13
+      },
+      "kept_words": 4852
+    },
+    "PMC12019697": {
+      "blocks": 25,
+      "dropped_words": {
+        "abstract: graphical": 38,
+        "citation markers": 26,
+        "fig": 257,
+        "label": 11,
+        "reference to a removed target": 12,
+        "section: authorship": 48,
+        "section: ethics and consent": 73,
+        "section: sec-type COI-statement": 10,
+        "table-wrap": 950
+      },
+      "kept_words": 3292
+    },
+    "PMC12026922": {
+      "blocks": 28,
+      "dropped_words": {
+        "citation markers": 75,
+        "reference to a removed target": 34
+      },
+      "kept_words": 5001
+    },
+    "PMC12046856": {
+      "blocks": 61,
+      "dropped_words": {
+        "citation markers": 255,
+        "fig": 12,
+        "reference to a removed target": 10,
+        "section: data and supplements": 11,
+        "section: sec-type supplementary-material": 8,
+        "table-wrap": 3094
+      },
+      "kept_words": 4758
+    },
+    "PMC12064339": {
+      "blocks": 47,
+      "dropped_words": {
+        "abstract: graphical": 25,
+        "citation markers": 67,
+        "disp-formula": 18,
+        "fig": 974,
+        "label": 18,
+        "reference to a removed target": 37,
+        "section: authorship": 70,
+        "section: ethics and consent": 76,
+        "section: funding": 64,
+        "section: sec-type COI-statement": 10,
+        "section: sec-type supplementary-material": 4,
+        "table-wrap": 338
+      },
+      "kept_words": 6261
+    },
+    "PMC12073408": {
+      "blocks": 70,
+      "dropped_words": {
+        "citation markers": 258,
+        "reference to a removed target": 12
+      },
+      "kept_words": 6761
+    },
+    "PMC12194742": {
+      "blocks": 49,
+      "dropped_words": {
+        "citation markers": 57,
+        "reference to a removed target": 16
+      },
+      "kept_words": 4357
+    },
+    "PMC12231352": {
+      "blocks": 37,
+      "dropped_words": {
+        "citation markers": 149,
+        "fig": 1279,
+        "reference to a removed target": 34,
+        "table-wrap": 52
+      },
+      "kept_words": 4342
+    },
+    "PMC12245323": {
+      "blocks": 39,
+      "dropped_words": {
+        "citation markers": 77,
+        "fig": 66,
+        "label": 19,
+        "reference to a removed target": 10,
+        "section: authorship": 49,
+        "section: publishing notes": 17,
+        "table-wrap": 11
+      },
+      "kept_words": 2489
+    },
+    "PMC12321072": {
+      "blocks": 38,
+      "dropped_words": {
+        "citation markers": 30,
+        "fig": 90,
+        "reference to a removed target": 49,
+        "section: sec-type supplementary-material": 209,
+        "table-wrap": 3742
+      },
+      "kept_words": 4021
+    },
+    "PMC12327276": {
+      "blocks": 30,
+      "dropped_words": {
+        "citation markers": 23,
+        "fig": 63,
+        "reference to a removed target": 6,
+        "section: sec-type author-contributions": 38,
+        "section: sec-type data-availability": 25,
+        "table-wrap": 1473
+      },
+      "kept_words": 2698
+    },
+    "PMC12335235": {
+      "blocks": 28,
+      "dropped_words": {
+        "citation markers": 239,
+        "fig": 342,
+        "reference to a removed target": 23,
+        "section: sec-type supplementary-material": 39,
+        "table-wrap": 328
+      },
+      "kept_words": 3030
+    },
+    "PMC12350081": {
+      "blocks": 33,
+      "dropped_words": {
+        "citation markers": 89,
+        "fig": 446,
+        "label": 20,
+        "reference to a removed target": 6,
+        "table-wrap": 206
+      },
+      "kept_words": 2809
+    },
+    "PMC12386599": {
+      "blocks": 39,
+      "dropped_words": {
+        "citation markers": 28,
+        "reference to a removed target": 14,
+        "section: ethics and consent": 51
+      },
+      "kept_words": 3208
+    },
+    "PMC12392386": {
+      "blocks": 51,
+      "dropped_words": {
+        "citation markers": 135,
+        "def-list": 33,
+        "fig": 92,
+        "label": 5,
+        "reference to a removed target": 8,
+        "section: authorship": 89,
+        "section: ethics and consent": 111,
+        "section: sec-type COI-statement": 11,
+        "table-wrap": 653
+      },
+      "kept_words": 3110
+    },
+    "PMC12396671": {
+      "blocks": 19,
+      "dropped_words": {
+        "citation markers": 32,
+        "fig": 11,
+        "reference to a removed target": 10,
+        "section: sec-type supplementary-material": 30,
+        "table-wrap": 1141
+      },
+      "kept_words": 2080
+    },
+    "PMC12398411": {
+      "blocks": 39,
+      "dropped_words": {
+        "citation markers": 86,
+        "reference to a removed target": 12
+      },
+      "kept_words": 3148
+    },
+    "PMC12422897": {
+      "blocks": 58,
+      "dropped_words": {
+        "citation markers": 101,
+        "fig": 176,
+        "label": 22,
+        "reference to a removed target": 11,
+        "table-wrap": 866
+      },
+      "kept_words": 3850
+    },
+    "PMC12429456": {
+      "blocks": 40,
+      "dropped_words": {
+        "citation markers": 65,
+        "reference to a removed target": 6,
+        "section: publishing notes": 106
+      },
+      "kept_words": 3666
+    },
+    "PMC12439080": {
+      "blocks": 36,
+      "dropped_words": {
+        "abstract: graphical": 0,
+        "citation markers": 134,
+        "def-list": 373,
+        "fig": 242,
+        "label": 15,
+        "reference to a removed target": 7,
+        "section: authorship": 66,
+        "section: sec-type COI-statement": 11,
+        "table-wrap": 329
+      },
+      "kept_words": 4447
+    },
+    "PMC12533829": {
+      "blocks": 39,
+      "dropped_words": {
+        "citation markers": 40,
+        "fig": 292,
+        "reference to a removed target": 30,
+        "section: ethics and consent": 48,
+        "section: sec-type supplementary-material": 12,
+        "table-wrap": 904
+      },
+      "kept_words": 4692
+    },
+    "PMC12540048": {
+      "blocks": 27,
+      "dropped_words": {
+        "citation markers": 82,
+        "fig": 41,
+        "reference to a removed target": 6,
+        "table-wrap": 761
+      },
+      "kept_words": 3725
+    },
+    "PMC12562493": {
+      "blocks": 53,
+      "dropped_words": {
+        "citation markers": 332,
+        "reference to a removed target": 56
+      },
+      "kept_words": 7989
+    },
+    "PMC12564810": {
+      "blocks": 62,
+      "dropped_words": {
+        "citation markers": 162,
+        "reference to a removed target": 52
+      },
+      "kept_words": 6314
+    },
+    "PMC12616743": {
+      "blocks": 26,
+      "dropped_words": {
+        "citation markers": 64,
+        "fig": 236,
+        "reference to a removed target": 38,
+        "table-wrap": 1203
+      },
+      "kept_words": 4387
+    },
+    "PMC12639765": {
+      "blocks": 34,
+      "dropped_words": {
+        "citation markers": 82,
+        "fig": 197,
+        "reference to a removed target": 10,
+        "section: data and supplements": 11,
+        "section: sec-type supplementary-material": 11,
+        "table-wrap": 1721
+      },
+      "kept_words": 3572
+    },
+    "PMC12647100": {
+      "blocks": 23,
+      "dropped_words": {
+        "citation markers": 215,
+        "fig": 98,
+        "label": 19,
+        "reference to a removed target": 28,
+        "table-wrap": 7796
+      },
+      "kept_words": 5509
+    },
+    "PMC12649868": {
+      "blocks": 41,
+      "dropped_words": {
+        "citation markers": 137,
+        "reference to a removed target": 24
+      },
+      "kept_words": 5163
+    },
+    "PMC12653581": {
+      "blocks": 29,
+      "dropped_words": {
+        "citation markers": 47,
+        "reference to a removed target": 20
+      },
+      "kept_words": 3796
+    },
+    "PMC12666744": {
+      "blocks": 67,
+      "dropped_words": {
+        "abstract: graphical": 26,
+        "citation markers": 114,
+        "fig": 1201,
+        "label": 37,
+        "reference to a removed target": 31,
+        "section: ethics and consent": 25,
+        "section: sec-type COI-statement": 10
+      },
+      "kept_words": 5094
+    },
+    "PMC12683787": {
+      "blocks": 50,
+      "dropped_words": {
+        "citation markers": 76,
+        "fig": 163,
+        "reference to a removed target": 10,
+        "section: data and supplements": 11,
+        "section: sec-type supplementary-material": 5,
+        "table-wrap": 126
+      },
+      "kept_words": 5107
+    },
+    "PMC12688643": {
+      "blocks": 52,
+      "dropped_words": {
+        "citation markers": 157,
+        "label": 10,
+        "reference to a removed target": 14
+      },
+      "kept_words": 5201
+    },
+    "PMC12695132": {
+      "blocks": 29,
+      "dropped_words": {
+        "abstract: graphical": 34,
+        "abstract: highlights": 54,
+        "citation markers": 53,
+        "fig": 235,
+        "label": 14,
+        "reference to a removed target": 14,
+        "section: authorship": 64,
+        "section: ethics and consent": 51,
+        "section: funding": 35,
+        "section: sec-type COI-statement": 10,
+        "section: sec-type supplementary-material": 5,
+        "table-wrap": 1354
+      },
+      "kept_words": 3627
+    },
+    "PMC12695616": {
+      "blocks": 46,
+      "dropped_words": {
+        "citation markers": 67,
+        "fig": 642,
+        "label": 18,
+        "reference to a removed target": 44,
+        "table-wrap": 2180
+      },
+      "kept_words": 5481
+    },
+    "PMC12696375": {
+      "blocks": 56,
+      "dropped_words": {
+        "abstract: graphical": 2,
+        "citation markers": 388,
+        "reference to a removed target": 36,
+        "section: sec-type supplementary-material": 3,
+        "table-wrap": 5966
+      },
+      "kept_words": 9661
+    },
+    "PMC12712416": {
+      "blocks": 54,
+      "dropped_words": {
+        "citation markers": 21,
+        "fig": 14,
+        "reference to a removed target": 8,
+        "table-wrap": 1653
+      },
+      "kept_words": 3287
+    },
+    "PMC12765464": {
+      "blocks": 35,
+      "dropped_words": {
+        "citation markers": 92,
+        "fig": 136,
+        "reference to a removed target": 14,
+        "section: sec-type supplementary-material": 6,
+        "table-wrap": 816
+      },
+      "kept_words": 4457
+    },
+    "PMC12765977": {
+      "blocks": 28,
+      "dropped_words": {
+        "abstract: graphical": 102,
+        "citation markers": 74,
+        "def-list": 72,
+        "fig": 193,
+        "label": 17,
+        "reference to a removed target": 22,
+        "section: authorship": 321,
+        "section: ethics and consent": 70,
+        "section: sec-type COI-statement": 154,
+        "section: sec-type supplementary-material": 10,
+        "table-wrap": 61
+      },
+      "kept_words": 4243
+    },
+    "PMC12799618": {
+      "blocks": 25,
+      "dropped_words": {
+        "citation markers": 56,
+        "fig": 163,
+        "reference to a removed target": 3,
+        "table-wrap": 857
+      },
+      "kept_words": 3375
+    },
+    "PMC12830102": {
+      "blocks": 46,
+      "dropped_words": {
+        "abstract: author-highlights": 61,
+        "abstract: graphical": 4,
+        "citation markers": 82,
+        "fig": 708,
+        "label": 22,
+        "reference to a removed target": 28,
+        "section: authorship": 168,
+        "section: funding": 73,
+        "section: publishing notes": 62,
+        "section: sec-type COI-statement": 76,
+        "table-wrap": 268
+      },
+      "kept_words": 6071
+    },
+    "PMC12838287": {
+      "blocks": 38,
+      "dropped_words": {
+        "abstract: plain-language-summary": 77,
+        "citation markers": 58,
+        "reference to a removed target": 50,
+        "table-wrap": 273
+      },
+      "kept_words": 4535
+    },
+    "PMC12843888": {
+      "blocks": 43,
+      "dropped_words": {
+        "citation markers": 58,
+        "fig": 512,
+        "reference to a removed target": 22,
+        "section: ethics and consent": 175,
+        "section: sec-type supplementary-material": 18,
+        "table-wrap": 2250
+      },
+      "kept_words": 4951
+    },
+    "PMC12854073": {
+      "blocks": 64,
+      "dropped_words": {
+        "citation markers": 112,
+        "fig": 276,
+        "label": 34,
+        "reference to a removed target": 16,
+        "table-wrap": 517
+      },
+      "kept_words": 4672
+    },
+    "PMC12872796": {
+      "blocks": 25,
+      "dropped_words": {
+        "citation markers": 124,
+        "label": 16,
+        "reference to a removed target": 8,
+        "table-wrap": 452
+      },
+      "kept_words": 2824
+    },
+    "PMC12883397": {
+      "blocks": 46,
+      "dropped_words": {
+        "citation markers": 72,
+        "fig": 1388,
+        "reference to a removed target": 81
+      },
+      "kept_words": 5526
+    },
+    "PMC12929706": {
+      "blocks": 50,
+      "dropped_words": {
+        "abstract: highlights": 83,
+        "citation markers": 44,
+        "fig": 145,
+        "label": 39,
+        "reference to a removed target": 16,
+        "section: authorship": 59,
+        "section: funding": 7,
+        "section: sec-type COI-statement": 140,
+        "section: sec-type supplementary-material": 5,
+        "table-wrap": 904
+      },
+      "kept_words": 5204
+    },
+    "PMC12932250": {
+      "blocks": 37,
+      "dropped_words": {
+        "citation markers": 70,
+        "fig": 187,
+        "reference to a removed target": 30,
+        "table-wrap": 1244
+      },
+      "kept_words": 4696
+    },
+    "PMC12933295": {
+      "blocks": 70,
+      "dropped_words": {
+        "citation markers": 321,
+        "fig": 278,
+        "label": 20,
+        "reference to a removed target": 10,
+        "section: authorship": 61,
+        "section: ethics and consent": 42,
+        "section: funding": 7,
+        "section: publishing notes": 37,
+        "section: registration and involvement": 24,
+        "section: sec-type COI-statement": 17,
+        "section: sec-type data-availability": 29,
+        "table-wrap": 2759
+      },
+      "kept_words": 7288
+    },
+    "PMC12947705": {
+      "blocks": 52,
+      "dropped_words": {
+        "citation markers": 51,
+        "fig": 934,
+        "label": 16,
+        "reference to a removed target": 103,
+        "table-wrap": 2068
+      },
+      "kept_words": 5271
+    },
+    "PMC12949846": {
+      "blocks": 49,
+      "dropped_words": {
+        "citation markers": 42,
+        "reference to a removed target": 7,
+        "table-wrap": 1497
+      },
+      "kept_words": 2674
+    },
+    "PMC12968024": {
+      "blocks": 36,
+      "dropped_words": {
+        "abstract: graphical": 59,
+        "citation markers": 709,
+        "fig": 153,
+        "reference to a removed target": 19,
+        "table-wrap": 886
+      },
+      "kept_words": 6129
+    },
+    "PMC12986030": {
+      "blocks": 30,
+      "dropped_words": {
+        "citation markers": 52,
+        "fig": 243,
+        "reference to a removed target": 3,
+        "section: publishing notes": 1780,
+        "section: sec-type supplementary-material": 2,
+        "summary box": 100,
+        "table-wrap": 13
+      },
+      "kept_words": 4000
+    },
+    "PMC12986483": {
+      "blocks": 34,
+      "dropped_words": {
+        "citation markers": 43,
+        "reference to a removed target": 81
+      },
+      "kept_words": 4486
+    },
+    "PMC13001814": {
+      "blocks": 42,
+      "dropped_words": {
+        "abstract: graphical": 78,
+        "citation markers": 86,
+        "fig": 577,
+        "label": 17,
+        "reference to a removed target": 33,
+        "section: authorship": 68,
+        "section: data and supplements": 13,
+        "section: ethics and consent": 50,
+        "section: funding": 72,
+        "section: sec-type COI-statement": 30,
+        "section: sec-type supplementary-material": 228
+      },
+      "kept_words": 4305
+    },
+    "PMC13006315": {
+      "blocks": 43,
+      "dropped_words": {
+        "citation markers": 88,
+        "fig": 280,
+        "label": 28,
+        "reference to a removed target": 70,
+        "table-wrap": 4836
+      },
+      "kept_words": 4888
+    },
+    "PMC13013056": {
+      "blocks": 47,
+      "dropped_words": {
+        "citation markers": 285,
+        "fig": 70,
+        "label": 14,
+        "reference to a removed target": 4,
+        "table-wrap": 242
+      },
+      "kept_words": 5017
+    },
+    "PMC13023822": {
+      "blocks": 49,
+      "dropped_words": {
+        "citation markers": 508,
+        "reference to a removed target": 10,
+        "table-wrap": 2601
+      },
+      "kept_words": 6337
+    },
+    "PMC13054537": {
+      "blocks": 80,
+      "dropped_words": {
+        "abstract: author-highlights": 58,
+        "abstract: graphical": 4,
+        "citation markers": 231,
+        "fig": 258,
+        "label": 30,
+        "reference to a removed target": 10,
+        "section: authorship": 99,
+        "section: funding": 102,
+        "section: sec-type COI-statement": 71,
+        "table-wrap": 485
+      },
+      "kept_words": 7920
+    },
+    "PMC13085990": {
+      "blocks": 49,
+      "dropped_words": {
+        "citation markers": 384,
+        "fig": 235,
+        "reference to a removed target": 43,
+        "table-wrap": 2570
+      },
+      "kept_words": 6185
+    },
+    "PMC13095578": {
+      "blocks": 71,
+      "dropped_words": {
+        "citation markers": 960,
+        "fig": 365,
+        "label": 30,
+        "reference to a removed target": 15,
+        "table-wrap": 2311
+      },
+      "kept_words": 12104
+    },
+    "PMC13118749": {
+      "blocks": 45,
+      "dropped_words": {
+        "citation markers": 62,
+        "reference to a removed target": 30
+      },
+      "kept_words": 3863
+    },
+    "PMC13128970": {
+      "blocks": 40,
+      "dropped_words": {
+        "citation markers": 80,
+        "fig": 4,
+        "reference to a removed target": 4,
+        "section: authorship": 63,
+        "section: ethics and consent": 79,
+        "section: funding": 80,
+        "section: interests": 34,
+        "section: sec-type COI-statement": 10,
+        "section: sec-type supplementary-material": 113,
+        "table-wrap": 770
+      },
+      "kept_words": 3555
+    },
+    "PMC13135143": {
+      "blocks": 31,
+      "dropped_words": {
+        "citation markers": 26,
+        "fig": 119,
+        "reference to a removed target": 8,
+        "table-wrap": 125
+      },
+      "kept_words": 2373
+    },
+    "PMC13136092": {
+      "blocks": 84,
+      "dropped_words": {
+        "abstract: graphical": 33,
+        "citation markers": 279,
+        "fig": 496,
+        "label": 31,
+        "reference to a removed target": 8,
+        "section: authorship": 115,
+        "section: ethics and consent": 8,
+        "section: funding": 69,
+        "section: sec-type COI-statement": 10,
+        "table-wrap": 1237
+      },
+      "kept_words": 13705
+    },
+    "PMC13149156": {
+      "blocks": 55,
+      "dropped_words": {
+        "citation markers": 74,
+        "fig": 496,
+        "label": 24,
+        "reference to a removed target": 29
+      },
+      "kept_words": 6544
+    },
+    "PMC13165004": {
+      "blocks": 34,
+      "dropped_words": {
+        "citation markers": 141,
+        "reference to a removed target": 10
+      },
+      "kept_words": 3518
+    },
+    "PMC13193877": {
+      "blocks": 44,
+      "dropped_words": {
+        "citation markers": 235,
+        "fig": 463,
+        "label": 21,
+        "reference to a removed target": 28,
+        "table-wrap": 3015
+      },
+      "kept_words": 6082
+    },
+    "PMC13213680": {
+      "blocks": 136,
+      "dropped_words": {
+        "abstract: author-highlights": 49,
+        "abstract: graphical": 2,
+        "citation markers": 201,
+        "fig": 183,
+        "label": 62,
+        "reference to a removed target": 22,
+        "section: sec-type COI-statement": 14,
+        "table-wrap": 271
+      },
+      "kept_words": 9320
+    },
+    "PMC13216768": {
+      "blocks": 61,
+      "dropped_words": {
+        "citation markers": 75,
+        "reference to a removed target": 4,
+        "section: ethics and consent": 69,
+        "table-wrap": 119
+      },
+      "kept_words": 6186
+    },
+    "PMC13240873": {
+      "blocks": 50,
+      "dropped_words": {
+        "citation markers": 94,
+        "reference to a removed target": 27,
+        "section: ethics and consent": 134,
+        "section: sec-type supplementary-material": 54,
+        "table-wrap": 1514
+      },
+      "kept_words": 6286
+    },
+    "PMC13247859": {
+      "blocks": 44,
+      "dropped_words": {
+        "citation markers": 115,
+        "reference to a removed target": 8,
+        "summary box": 126
+      },
+      "kept_words": 4041
+    },
+    "PMC13251695": {
+      "blocks": 40,
+      "dropped_words": {
+        "citation markers": 142,
+        "fig": 213,
+        "label": 24,
+        "reference to a removed target": 8,
+        "table-wrap": 172
+      },
+      "kept_words": 6385
+    },
+    "PMC13253395": {
+      "blocks": 45,
+      "dropped_words": {
+        "citation markers": 41,
+        "fig": 502,
+        "label": 16,
+        "reference to a removed target": 45,
+        "table-wrap": 1296
+      },
+      "kept_words": 4518
+    },
+    "PMC13272615": {
+      "blocks": 29,
+      "dropped_words": {
+        "citation markers": 25,
+        "reference to a removed target": 4,
+        "table-wrap": 315
+      },
+      "kept_words": 2176
+    },
+    "PMC13288867": {
+      "blocks": 39,
+      "dropped_words": {
+        "citation markers": 29,
+        "fig": 159,
+        "reference to a removed target": 43,
+        "section: registration and involvement": 22,
+        "section: sec-type supplementary-material": 7,
+        "summary box": 77,
+        "table-wrap": 748
+      },
+      "kept_words": 3855
+    },
+    "PMC13295588": {
+      "blocks": 60,
+      "dropped_words": {
+        "citation markers": 69,
+        "fig": 170,
+        "reference to a removed target": 26,
+        "table-wrap": 1054
+      },
+      "kept_words": 4990
+    },
+    "PMC13310464": {
+      "blocks": 31,
+      "dropped_words": {
+        "abstract: graphical": 30,
+        "citation markers": 44,
+        "fig": 479,
+        "label": 17,
+        "reference to a removed target": 25,
+        "section: authorship": 75,
+        "section: ethics and consent": 51,
+        "section: sec-type COI-statement": 10,
+        "section: sec-type supplementary-material": 222
+      },
+      "kept_words": 3814
+    },
+    "PMC13314847": {
+      "blocks": 56,
+      "dropped_words": {
+        "citation markers": 72,
+        "fig": 80,
+        "reference to a removed target": 40,
+        "section: data and supplements": 11,
+        "section: ethics and consent": 66,
+        "section: sec-type supplementary-material": 16,
+        "table-wrap": 3142
+      },
+      "kept_words": 4842
+    },
+    "PMC13315214": {
+      "blocks": 31,
+      "dropped_words": {
+        "citation markers": 70,
+        "fig": 274,
+        "reference to a removed target": 7,
+        "section: data and supplements": 11,
+        "section: ethics and consent": 126,
+        "section: sec-type supplementary-material": 14,
+        "table-wrap": 978
+      },
+      "kept_words": 3856
+    },
+    "PMC13341371": {
+      "blocks": 46,
+      "dropped_words": {
+        "citation markers": 53,
+        "fig": 133,
+        "label": 16,
+        "reference to a removed target": 10,
+        "section: authorship": 100,
+        "section: data and supplements": 27,
+        "section: funding": 7,
+        "section: sec-type COI-statement": 148,
+        "section: sec-type supplementary-material": 53,
+        "table-wrap": 385
+      },
+      "kept_words": 3537
+    },
+    "PMC13341421": {
+      "blocks": 57,
+      "dropped_words": {
+        "citation markers": 138,
+        "fig": 328,
+        "label": 13,
+        "reference to a removed target": 6,
+        "table-wrap": 259
+      },
+      "kept_words": 4496
+    },
+    "PMC13351321": {
+      "blocks": 42,
+      "dropped_words": {
+        "abstract: highlights": 61,
+        "citation markers": 61,
+        "fig": 42,
+        "label": 11,
+        "reference to a removed target": 8,
+        "section: ethics and consent": 153,
+        "section: sec-type COI-statement": 145,
+        "section: sec-type supplementary-material": 6,
+        "summary box": 141,
+        "table-wrap": 676
+      },
+      "kept_words": 4042
+    },
+    "PMC13353020": {
+      "blocks": 42,
+      "dropped_words": {
+        "citation markers": 95,
+        "fig": 10,
+        "reference to a removed target": 7,
+        "section: data and supplements": 11,
+        "section: registration and involvement": 5,
+        "section: sec-type supplementary-material": 11,
+        "table-wrap": 955
+      },
+      "kept_words": 3820
+    },
+    "PMC13353184": {
+      "blocks": 86,
+      "dropped_words": {
+        "abstract: graphical": 51,
+        "citation markers": 537,
+        "def-list": 165,
+        "fig": 1101,
+        "label": 32,
+        "reference to a removed target": 28,
+        "section: authorship": 54,
+        "section: funding": 35,
+        "section: sec-type COI-statement": 10,
+        "section: sec-type supplementary-material": 12,
+        "table-wrap": 2421
+      },
+      "kept_words": 9587
+    },
+    "PMC13362658": {
+      "blocks": 43,
+      "dropped_words": {
+        "citation markers": 91,
+        "reference to a removed target": 73
+      },
+      "kept_words": 3798
+    },
+    "PMC13394972": {
+      "blocks": 39,
+      "dropped_words": {
+        "abstract: highlights": 118,
+        "citation markers": 80,
+        "fig": 260,
+        "label": 23,
+        "mathml": 51,
+        "reference to a removed target": 19,
+        "section: authorship": 131,
+        "section: ethics and consent": 47,
+        "section: sec-type COI-statement": 30,
+        "section: sec-type supplementary-material": 4,
+        "table-wrap": 373
+      },
+      "kept_words": 4413
+    },
+    "PMC13399377": {
+      "blocks": 44,
+      "dropped_words": {
+        "citation markers": 65,
+        "fig": 29,
+        "reference to a removed target": 10,
+        "table-wrap": 956
+      },
+      "kept_words": 3078
+    },
+    "PMC13424568": {
+      "blocks": 35,
+      "dropped_words": {
+        "citation markers": 74,
+        "fig": 169,
+        "graphic": 0,
+        "reference to a removed target": 36,
+        "section: data and supplements": 15,
+        "section: funding": 15,
+        "section: sec-type supplementary-material": 15,
+        "table-wrap": 2188
+      },
+      "kept_words": 4317
+    },
+    "PMC13429781": {
+      "blocks": 50,
+      "dropped_words": {
+        "citation markers": 79,
+        "fig": 534,
+        "label": 35,
+        "reference to a removed target": 46,
+        "table-wrap": 1144
+      },
+      "kept_words": 5111
+    },
+    "PMC13451171": {
+      "blocks": 44,
+      "dropped_words": {
+        "citation markers": 39,
+        "fig": 551,
+        "reference to a removed target": 28,
+        "section: data and supplements": 11,
+        "section: sec-type supplementary-material": 5,
+        "table-wrap": 527
+      },
+      "kept_words": 5803
+    },
+    "PMC13472920": {
+      "blocks": 35,
+      "dropped_words": {
+        "citation markers": 180,
+        "fig": 236,
+        "reference to a removed target": 10,
+        "table-wrap": 689
+      },
+      "kept_words": 4653
+    },
+    "PMC13490251": {
+      "blocks": 61,
+      "dropped_words": {
+        "citation markers": 63,
+        "fig": 182,
+        "reference to a removed target": 25,
+        "section: data and supplements": 12,
+        "section: sec-type supplementary-material": 14,
+        "table-wrap": 1152
+      },
+      "kept_words": 4804
+    },
+    "PMC13509626": {
+      "blocks": 49,
+      "dropped_words": {
+        "citation markers": 54,
+        "disp-formula": 20,
+        "reference to a removed target": 62
+      },
+      "kept_words": 3934
+    },
+    "PMC13521856": {
+      "blocks": 56,
+      "dropped_words": {
+        "citation markers": 48,
+        "fig": 533,
+        "label": 20,
+        "reference to a removed target": 50,
+        "table-wrap": 1772
+      },
+      "kept_words": 5132
+    },
+    "PMC13585325": {
+      "blocks": 39,
+      "dropped_words": {
+        "abstract: graphical": 0,
+        "citation markers": 101,
+        "fig": 476,
+        "reference to a removed target": 23,
+        "section: sec-type supplementary-material": 2,
+        "table-wrap": 1930
+      },
+      "kept_words": 5019
+    },
+    "PMC13591146": {
+      "blocks": 66,
+      "dropped_words": {
+        "citation markers": 198,
+        "fig": 1470,
+        "label": 22,
+        "reference to a removed target": 16,
+        "section: summaries": 74,
+        "table-wrap": 607
+      },
+      "kept_words": 7889
+    },
+    "PMC13609213": {
+      "blocks": 32,
+      "dropped_words": {
+        "citation markers": 56,
+        "disp-formula": 84,
+        "inline-formula": 2,
+        "reference to a removed target": 10
+      },
+      "kept_words": 3564
+    },
+    "PMC13610133": {
+      "blocks": 61,
+      "dropped_words": {
+        "citation markers": 210,
+        "disp-formula": 28,
+        "reference to a removed target": 37
+      },
+      "kept_words": 6734
+    },
+    "PMC13624283": {
+      "blocks": 33,
+      "dropped_words": {
+        "citation markers": 146,
+        "def-list": 196,
+        "fig": 309,
+        "label": 23,
+        "reference to a removed target": 5,
+        "section: authorship": 53,
+        "section: ethics and consent": 15,
+        "section: funding": 52,
+        "section: sec-type COI-statement": 10,
+        "table-wrap": 892
+      },
+      "kept_words": 4125
+    },
+    "PMC13632354": {
+      "blocks": 53,
+      "dropped_words": {
+        "citation markers": 76,
+        "fig": 12,
+        "reference to a removed target": 13,
+        "section: data and supplements": 12,
+        "section: sec-type supplementary-material": 36,
+        "table-wrap": 2146
+      },
+      "kept_words": 3879
+    },
+    "PMC13664189": {
+      "blocks": 60,
+      "dropped_words": {
+        "citation markers": 95,
+        "disp-formula": 27,
+        "reference to a removed target": 42
+      },
+      "kept_words": 6898
+    },
+    "PMC13664788": {
+      "blocks": 60,
+      "dropped_words": {
+        "citation markers": 75,
+        "reference to a removed target": 73
+      },
+      "kept_words": 8111
+    },
+    "PMC13687011": {
+      "blocks": 103,
+      "dropped_words": {
+        "citation markers": 173,
+        "fig": 597,
+        "label": 21,
+        "reference to a removed target": 42,
+        "table-wrap": 1412
+      },
+      "kept_words": 10728
+    },
+    "PMC13690904": {
+      "blocks": 28,
+      "dropped_words": {
+        "citation markers": 42,
+        "fig": 80,
+        "reference to a removed target": 4,
+        "table-wrap": 412
+      },
+      "kept_words": 3062
+    },
+    "PMC13704405": {
+      "blocks": 29,
+      "dropped_words": {
+        "citation markers": 74,
+        "reference to a removed target": 18
+      },
+      "kept_words": 5581
+    },
+    "PMC13706190": {
+      "blocks": 35,
+      "dropped_words": {
+        "citation markers": 56,
+        "fig": 93,
+        "reference to a removed target": 14,
+        "section: authorship": 70,
+        "section: ethics and consent": 44,
+        "table-wrap": 792
+      },
+      "kept_words": 3849
+    },
+    "PMC13706883": {
+      "blocks": 48,
+      "dropped_words": {
+        "citation markers": 70,
+        "disp-formula": 68,
+        "fig": 61,
+        "reference to a removed target": 22,
+        "section: ethics and consent": 72
+      },
+      "kept_words": 4567
+    },
+    "PMC13707472": {
+      "blocks": 57,
+      "dropped_words": {
+        "citation markers": 54,
+        "disp-formula": 14,
+        "reference to a removed target": 80
+      },
+      "kept_words": 6309
+    },
+    "PMC13715079": {
+      "blocks": 41,
+      "dropped_words": {
+        "abstract: graphical": 40,
+        "abstract: highlights": 46,
+        "citation markers": 53,
+        "def-list": 135,
+        "fig": 600,
+        "label": 22,
+        "reference to a removed target": 15,
+        "section: authorship": 62,
+        "section: funding": 57,
+        "section: sec-type COI-statement": 10,
+        "section: sec-type supplementary-material": 197,
+        "table-wrap": 1152
+      },
+      "kept_words": 4342
+    },
+    "PMC1858708": {
+      "blocks": 38,
+      "dropped_words": {
+        "abstract: editor": 777,
+        "abstract: toc": 35,
+        "citation markers": 78,
+        "fig": 752,
+        "reference to a removed target": 68,
+        "section: sec-type supplementary-material": 221,
+        "table-wrap": 29
+      },
+      "kept_words": 4650
+    },
+    "PMC2611972": {
+      "blocks": 53,
+      "dropped_words": {
+        "citation markers": 24,
+        "fig": 38,
+        "reference to a removed target": 5,
+        "section: authorship": 64,
+        "section: interests": 11,
+        "section: publishing notes": 60,
+        "table-wrap": 801
+      },
+      "kept_words": 2919
+    },
+    "PMC2701561": {
+      "blocks": 28,
+      "dropped_words": {
+        "citation markers": 56,
+        "fig": 18,
+        "reference to a removed target": 8,
+        "section: interests": 5,
+        "table-wrap": 904
+      },
+      "kept_words": 3002
+    },
+    "PMC2705824": {
+      "blocks": 40,
+      "dropped_words": {
+        "citation markers": 30,
+        "fig": 30,
+        "reference to a removed target": 36,
+        "summary box": 83,
+        "table-wrap": 1096
+      },
+      "kept_words": 3553
+    },
+    "PMC2796863": {
+      "blocks": 20,
+      "dropped_words": {
+        "citation markers": 72,
+        "reference to a removed target": 8
+      },
+      "kept_words": 2568
+    },
+    "PMC2935168": {
+      "blocks": 16,
+      "dropped_words": {
+        "citation markers": 33,
+        "reference to a removed target": 8
+      },
+      "kept_words": 1932
+    },
+    "PMC2937311": {
+      "blocks": 38,
+      "dropped_words": {
+        "citation markers": 61,
+        "fig": 76,
+        "reference to a removed target": 12,
+        "table-wrap": 520
+      },
+      "kept_words": 3236
+    },
+    "PMC2948428": {
+      "blocks": 30,
+      "dropped_words": {
+        "citation markers": 17,
+        "fig": 206,
+        "reference to a removed target": 16,
+        "table-wrap": 282
+      },
+      "kept_words": 3255
+    },
+    "PMC2971483": {
+      "blocks": 26,
+      "dropped_words": {
+        "citation markers": 44,
+        "fig": 42,
+        "reference to a removed target": 7,
+        "table-wrap": 254
+      },
+      "kept_words": 2368
+    },
+    "PMC3003214": {
+      "blocks": 27,
+      "dropped_words": {
+        "citation markers": 18,
+        "fig": 34,
+        "reference to a removed target": 8,
+        "table-wrap": 177
+      },
+      "kept_words": 1937
+    },
+    "PMC3094862": {
+      "blocks": 32,
+      "dropped_words": {
+        "citation markers": 33,
+        "reference to a removed target": 22,
+        "section: funding": 23
+      },
+      "kept_words": 3724
+    },
+    "PMC3124892": {
+      "blocks": 15,
+      "dropped_words": {
+        "citation markers": 35,
+        "reference to a removed target": 2
+      },
+      "kept_words": 1691
+    },
+    "PMC3132598": {
+      "blocks": 17,
+      "dropped_words": {
+        "citation markers": 29,
+        "reference to a removed target": 6
+      },
+      "kept_words": 2090
+    },
+    "PMC3137372": {
+      "blocks": 20,
+      "dropped_words": {
+        "citation markers": 24,
+        "reference to a removed target": 22,
+        "section: funding": 17
+      },
+      "kept_words": 2133
+    },
+    "PMC3150334": {
+      "blocks": 37,
+      "dropped_words": {
+        "citation markers": 90,
+        "fig": 8,
+        "reference to a removed target": 22,
+        "section: sec-type supplementary-material": 115
+      },
+      "kept_words": 3646
+    },
+    "PMC3235776": {
+      "blocks": 22,
+      "dropped_words": {
+        "citation markers": 57,
+        "reference to a removed target": 30
+      },
+      "kept_words": 2478
+    },
+    "PMC3236495": {
+      "blocks": 30,
+      "dropped_words": {
+        "citation markers": 50,
+        "reference to a removed target": 10
+      },
+      "kept_words": 4417
+    },
+    "PMC3251531": {
+      "blocks": 38,
+      "dropped_words": {
+        "citation markers": 53,
+        "fig": 58,
+        "reference to a removed target": 6,
+        "section: authorship": 61,
+        "section: ethics and consent": 26,
+        "section: interests": 11,
+        "section: publishing notes": 26,
+        "table-wrap": 626
+      },
+      "kept_words": 3522
+    },
+    "PMC3255298": {
+      "blocks": 20,
+      "dropped_words": {
+        "citation markers": 38,
+        "reference to a removed target": 8
+      },
+      "kept_words": 2390
+    },
+    "PMC3345225": {
+      "blocks": 33,
+      "dropped_words": {
+        "citation markers": 46,
+        "reference to a removed target": 12
+      },
+      "kept_words": 3310
+    },
+    "PMC3369475": {
+      "blocks": 14,
+      "dropped_words": {
+        "citation markers": 20,
+        "inline-formula": 4,
+        "reference to a removed target": 10
+      },
+      "kept_words": 1963
+    },
+    "PMC3369513": {
+      "blocks": 13,
+      "dropped_words": {
+        "citation markers": 24,
+        "inline-formula": 16,
+        "reference to a removed target": 24,
+        "section: ethics and consent": 46
+      },
+      "kept_words": 2116
+    },
+    "PMC3433369": {
+      "blocks": 24,
+      "dropped_words": {
+        "citation markers": 67,
+        "fig": 51,
+        "reference to a removed target": 9,
+        "section: authorship": 137,
+        "section: interests": 11,
+        "section: publishing notes": 13,
+        "table-wrap": 1356
+      },
+      "kept_words": 3258
+    },
+    "PMC3503302": {
+      "blocks": 27,
+      "dropped_words": {
+        "citation markers": 39,
+        "reference to a removed target": 36
+      },
+      "kept_words": 4552
+    },
+    "PMC3509605": {
+      "blocks": 18,
+      "dropped_words": {
+        "citation markers": 23,
+        "reference to a removed target": 8
+      },
+      "kept_words": 2283
+    },
+    "PMC3511464": {
+      "blocks": 27,
+      "dropped_words": {
+        "citation markers": 73,
+        "inline-formula": 0,
+        "reference to a removed target": 12,
+        "section: ethics and consent": 60,
+        "section: sec-type supplementary-material": 76,
+        "table-wrap": 839
+      },
+      "kept_words": 4364
+    },
+    "PMC3598204": {
+      "blocks": 26,
+      "dropped_words": {
+        "citation markers": 12,
+        "reference to a removed target": 4,
+        "section: authorship": 251,
+        "section: interests": 11,
+        "table-wrap": 361
+      },
+      "kept_words": 2234
+    },
+    "PMC3621796": {
+      "blocks": 35,
+      "dropped_words": {
+        "citation markers": 40,
+        "fig": 147,
+        "reference to a removed target": 17,
+        "section: authorship": 89,
+        "section: ethics and consent": 25,
+        "section: interests": 11,
+        "section: publishing notes": 61,
+        "table-wrap": 1546
+      },
+      "kept_words": 4258
+    },
+    "PMC3639181": {
+      "blocks": 36,
+      "dropped_words": {
+        "citation markers": 47,
+        "fig": 9,
+        "reference to a removed target": 7,
+        "section: authorship": 60,
+        "section: interests": 11,
+        "section: publishing notes": 25,
+        "table-wrap": 609
+      },
+      "kept_words": 3582
+    },
+    "PMC3662999": {
+      "blocks": 32,
+      "dropped_words": {
+        "citation markers": 30,
+        "fig": 162,
+        "reference to a removed target": 14,
+        "table-wrap": 2973
+      },
+      "kept_words": 3557
+    },
+    "PMC3695948": {
+      "blocks": 25,
+      "dropped_words": {
+        "citation markers": 45,
+        "fig": 203,
+        "reference to a removed target": 22,
+        "section: sec-type supplementary-material": 481,
+        "table-wrap": 692
+      },
+      "kept_words": 2760
+    },
+    "PMC3729417": {
+      "blocks": 61,
+      "dropped_words": {
+        "citation markers": 83,
+        "disp-formula": 35,
+        "fig": 74,
+        "reference to a removed target": 15,
+        "section: authorship": 158,
+        "section: interests": 11,
+        "section: publishing notes": 120,
+        "table-wrap": 395
+      },
+      "kept_words": 3800
+    },
+    "PMC3745954": {
+      "blocks": 42,
+      "dropped_words": {
+        "citation markers": 45,
+        "label": 0,
+        "reference to a removed target": 26
+      },
+      "kept_words": 4247
+    },
+    "PMC3833646": {
+      "blocks": 34,
+      "dropped_words": {
+        "citation markers": 121,
+        "reference to a removed target": 5,
+        "section: authorship": 102,
+        "section: ethics and consent": 77,
+        "section: interests": 11,
+        "section: publishing notes": 13,
+        "table-wrap": 1363
+      },
+      "kept_words": 4418
+    },
+    "PMC3872012": {
+      "blocks": 36,
+      "dropped_words": {
+        "citation markers": 64,
+        "inline-formula": 13,
+        "reference to a removed target": 14
+      },
+      "kept_words": 3801
+    },
+    "PMC3890499": {
+      "blocks": 32,
+      "dropped_words": {
+        "citation markers": 153,
+        "fig": 5,
+        "reference to a removed target": 10,
+        "section: authorship": 67,
+        "section: interests": 14,
+        "section: publishing notes": 155,
+        "table-wrap": 2476
+      },
+      "kept_words": 4226
+    },
+    "PMC3898240": {
+      "blocks": 32,
+      "dropped_words": {
+        "citation markers": 42,
+        "fig": 4,
+        "reference to a removed target": 7,
+        "section: authorship": 104,
+        "section: interests": 11,
+        "section: publishing notes": 46,
+        "section: registration and involvement": 4,
+        "table-wrap": 871
+      },
+      "kept_words": 3503
+    },
+    "PMC3936908": {
+      "blocks": 34,
+      "dropped_words": {
+        "citation markers": 45,
+        "fig": 50,
+        "reference to a removed target": 12,
+        "section: authorship": 62,
+        "section: interests": 11,
+        "section: publishing notes": 13,
+        "table-wrap": 1618
+      },
+      "kept_words": 3708
+    },
+    "PMC3941779": {
+      "blocks": 28,
+      "dropped_words": {
+        "citation markers": 36,
+        "reference to a removed target": 8
+      },
+      "kept_words": 2697
+    },
+    "PMC3984702": {
+      "blocks": 26,
+      "dropped_words": {
+        "citation markers": 42,
+        "fig": 499,
+        "reference to a removed target": 13,
+        "section: authorship": 85,
+        "section: interests": 11,
+        "section: publishing notes": 49,
+        "table-wrap": 1150
+      },
+      "kept_words": 3514
+    },
+    "PMC4046086": {
+      "blocks": 33,
+      "dropped_words": {
+        "citation markers": 72,
+        "reference to a removed target": 4,
+        "table-wrap": 594
+      },
+      "kept_words": 3741
+    },
+    "PMC4145302": {
+      "blocks": 22,
+      "dropped_words": {
+        "citation markers": 66,
+        "fig": 52,
+        "reference to a removed target": 10,
+        "table-wrap": 439
+      },
+      "kept_words": 3465
+    },
+    "PMC4284758": {
+      "blocks": 31,
+      "dropped_words": {
+        "citation markers": 118,
+        "fig": 26,
+        "reference to a removed target": 4
+      },
+      "kept_words": 3978
+    },
+    "PMC4297287": {
+      "blocks": 30,
+      "dropped_words": {
+        "citation markers": 65,
+        "fig": 51,
+        "reference to a removed target": 4,
+        "table-wrap": 988
+      },
+      "kept_words": 3422
+    },
+    "PMC4344571": {
+      "blocks": 43,
+      "dropped_words": {
+        "citation markers": 52,
+        "fig": 1004,
+        "reference to a removed target": 64,
+        "table-wrap": 404
+      },
+      "kept_words": 4628
+    },
+    "PMC4359432": {
+      "blocks": 38,
+      "dropped_words": {
+        "citation markers": 34,
+        "disp-formula": 50,
+        "fig": 142,
+        "inline-formula": 14,
+        "reference to a removed target": 18,
+        "section: data and supplements": 19,
+        "table-wrap": 438
+      },
+      "kept_words": 3444
+    },
+    "PMC4388831": {
+      "blocks": 31,
+      "dropped_words": {
+        "citation markers": 59,
+        "fig": 185,
+        "inline-formula": 16,
+        "reference to a removed target": 34,
+        "section: ethics and consent": 44,
+        "table-wrap": 308
+      },
+      "kept_words": 4361
+    },
+    "PMC4452519": {
+      "blocks": 43,
+      "dropped_words": {
+        "citation markers": 92,
+        "fig": 149,
+        "reference to a removed target": 34,
+        "section: ethics and consent": 135,
+        "section: sec-type supplementary-material": 90,
+        "table-wrap": 1261
+      },
+      "kept_words": 6186
+    },
+    "PMC4473835": {
+      "blocks": 39,
+      "dropped_words": {
+        "citation markers": 38,
+        "fig": 220,
+        "reference to a removed target": 11,
+        "table-wrap": 2203
+      },
+      "kept_words": 3648
+    },
+    "PMC4499190": {
+      "blocks": 27,
+      "dropped_words": {
+        "citation markers": 96,
+        "reference to a removed target": 6,
+        "section: data and supplements": 19,
+        "table-wrap": 471
+      },
+      "kept_words": 3551
+    },
+    "PMC4508118": {
+      "blocks": 32,
+      "dropped_words": {
+        "citation markers": 31,
+        "fig": 27,
+        "reference to a removed target": 8,
+        "section: sec-type supplementary-material": 29,
+        "table-wrap": 239
+      },
+      "kept_words": 2804
+    },
+    "PMC4530254": {
+      "blocks": 32,
+      "dropped_words": {
+        "citation markers": 46,
+        "reference to a removed target": 9
+      },
+      "kept_words": 2383
+    },
+    "PMC4539481": {
+      "blocks": 12,
+      "dropped_words": {
+        "citation markers": 31,
+        "reference to a removed target": 16
+      },
+      "kept_words": 2541
+    },
+    "PMC4540762": {
+      "blocks": 20,
+      "dropped_words": {
+        "citation markers": 74,
+        "fig": 166,
+        "reference to a removed target": 6,
+        "table-wrap": 146
+      },
+      "kept_words": 3576
+    },
+    "PMC4563183": {
+      "blocks": 33,
+      "dropped_words": {
+        "citation markers": 43,
+        "reference to a removed target": 14,
+        "section: authorship": 58
+      },
+      "kept_words": 2898
+    },
+    "PMC4586567": {
+      "blocks": 32,
+      "dropped_words": {
+        "citation markers": 302,
+        "reference to a removed target": 2,
+        "table-wrap": 316
+      },
+      "kept_words": 5226
+    },
+    "PMC4619293": {
+      "blocks": 22,
+      "dropped_words": {
+        "citation markers": 22,
+        "fig": 76,
+        "reference to a removed target": 8,
+        "section: ethics and consent": 44,
+        "table-wrap": 775
+      },
+      "kept_words": 2435
+    },
+    "PMC4631322": {
+      "blocks": 35,
+      "dropped_words": {
+        "citation markers": 58,
+        "fig": 123,
+        "reference to a removed target": 26,
+        "section: ethics and consent": 45,
+        "section: sec-type supplementary-material": 19,
+        "table-wrap": 386
+      },
+      "kept_words": 3351
+    },
+    "PMC4701069": {
+      "blocks": 40,
+      "dropped_words": {
+        "citation markers": 18,
+        "fig": 31,
+        "reference to a removed target": 18,
+        "table-wrap": 2054
+      },
+      "kept_words": 2999
+    },
+    "PMC4813227": {
+      "blocks": 30,
+      "dropped_words": {
+        "citation markers": 106,
+        "reference to a removed target": 8
+      },
+      "kept_words": 4419
+    },
+    "PMC4900066": {
+      "blocks": 25,
+      "dropped_words": {
+        "citation markers": 87,
+        "disp-formula": 4,
+        "fig": 488,
+        "reference to a removed target": 20
+      },
+      "kept_words": 3306
+    },
+    "PMC4906032": {
+      "blocks": 15,
+      "dropped_words": {
+        "citation markers": 10,
+        "label": 15,
+        "reference to a removed target": 20,
+        "table-wrap": 131
+      },
+      "kept_words": 1407
+    },
+    "PMC4964561": {
+      "blocks": 53,
+      "dropped_words": {
+        "citation markers": 76,
+        "label": 5,
+        "reference to a removed target": 48
+      },
+      "kept_words": 3945
+    },
+    "PMC5053538": {
+      "blocks": 35,
+      "dropped_words": {
+        "citation markers": 110,
+        "fig": 296,
+        "reference to a removed target": 36,
+        "section: sec-type supplementary-material": 27,
+        "table-wrap": 850
+      },
+      "kept_words": 3921
+    },
+    "PMC5056186": {
+      "blocks": 31,
+      "dropped_words": {
+        "citation markers": 101,
+        "fig": 207,
+        "reference to a removed target": 4,
+        "section: authorship": 20,
+        "section: interests": 24
+      },
+      "kept_words": 3010
+    },
+    "PMC5120266": {
+      "blocks": 14,
+      "dropped_words": {
+        "citation markers": 12,
+        "label": 9,
+        "reference to a removed target": 4,
+        "table-wrap": 62
+      },
+      "kept_words": 841
+    },
+    "PMC5156377": {
+      "blocks": 33,
+      "dropped_words": {
+        "citation markers": 47,
+        "fig": 12,
+        "reference to a removed target": 24,
+        "section: ethics and consent": 48,
+        "table-wrap": 1092
+      },
+      "kept_words": 3273
+    },
+    "PMC5187472": {
+      "blocks": 23,
+      "dropped_words": {
+        "citation markers": 24,
+        "reference to a removed target": 20
+      },
+      "kept_words": 2447
+    },
+    "PMC5219728": {
+      "blocks": 50,
+      "dropped_words": {
+        "citation markers": 63,
+        "fig": 109,
+        "inline-formula": 102,
+        "reference to a removed target": 7,
+        "table-wrap": 466
+      },
+      "kept_words": 3762
+    },
+    "PMC5233612": {
+      "blocks": 30,
+      "dropped_words": {
+        "citation markers": 129,
+        "fig": 105,
+        "reference to a removed target": 1
+      },
+      "kept_words": 3521
+    },
+    "PMC5322222": {
+      "blocks": 24,
+      "dropped_words": {
+        "citation markers": 475,
+        "fig": 310,
+        "reference to a removed target": 4,
+        "section: authorship": 18,
+        "section: interests": 31
+      },
+      "kept_words": 4128
+    },
+    "PMC5328909": {
+      "blocks": 15,
+      "dropped_words": {
+        "citation markers": 5,
+        "label": 12,
+        "reference to a removed target": 4,
+        "section: funding": 27,
+        "table-wrap": 202
+      },
+      "kept_words": 877
+    },
+    "PMC5372293": {
+      "blocks": 30,
+      "dropped_words": {
+        "citation markers": 67,
+        "fig": 449,
+        "reference to a removed target": 13,
+        "table-wrap": 599
+      },
+      "kept_words": 4813
+    },
+    "PMC5380853": {
+      "blocks": 32,
+      "dropped_words": {
+        "citation markers": 65,
+        "reference to a removed target": 34
+      },
+      "kept_words": 5050
+    },
+    "PMC5390594": {
+      "blocks": 17,
+      "dropped_words": {
+        "citation markers": 81,
+        "reference to a removed target": 6
+      },
+      "kept_words": 3066
+    },
+    "PMC5395178": {
+      "blocks": 41,
+      "dropped_words": {
+        "citation markers": 61,
+        "fig": 146,
+        "reference to a removed target": 22,
+        "section: sec-type supplementary-material": 40,
+        "table-wrap": 898
+      },
+      "kept_words": 4431
+    },
+    "PMC5439678": {
+      "blocks": 71,
+      "dropped_words": {
+        "citation markers": 268,
+        "fig": 20,
+        "reference to a removed target": 20,
+        "section: sec-type supplementary-material": 39,
+        "table-wrap": 496
+      },
+      "kept_words": 6382
+    },
+    "PMC5449736": {
+      "blocks": 35,
+      "dropped_words": {
+        "citation markers": 26,
+        "reference to a removed target": 18
+      },
+      "kept_words": 2136
+    },
+    "PMC5457550": {
+      "blocks": 31,
+      "dropped_words": {
+        "citation markers": 44,
+        "fig": 694,
+        "reference to a removed target": 15,
+        "table-wrap": 411
+      },
+      "kept_words": 3762
+    },
+    "PMC5457866": {
+      "blocks": 27,
+      "dropped_words": {
+        "citation markers": 38,
+        "fig": 236,
+        "label": 20,
+        "reference to a removed target": 12,
+        "table-wrap": 19
+      },
+      "kept_words": 3320
+    },
+    "PMC5465265": {
+      "blocks": 31,
+      "dropped_words": {
+        "citation markers": 65,
+        "label": 2,
+        "reference to a removed target": 5,
+        "section: authorship": 43,
+        "section: ethics and consent": 107,
+        "section: interests": 20,
+        "table-wrap": 1249
+      },
+      "kept_words": 3645
+    },
+    "PMC5496352": {
+      "blocks": 36,
+      "dropped_words": {
+        "citation markers": 42,
+        "reference to a removed target": 8,
+        "table-wrap": 1567
+      },
+      "kept_words": 4595
+    },
+    "PMC5506522": {
+      "blocks": 29,
+      "dropped_words": {
+        "citation markers": 89,
+        "fig": 471,
+        "reference to a removed target": 26,
+        "section: interests": 15,
+        "table-wrap": 1382
+      },
+      "kept_words": 5130
+    },
+    "PMC5512055": {
+      "blocks": 19,
+      "dropped_words": {
+        "citation markers": 36,
+        "reference to a removed target": 20,
+        "section: sec-type supplementary-material": 133
+      },
+      "kept_words": 2653
+    },
+    "PMC5563043": {
+      "blocks": 21,
+      "dropped_words": {
+        "citation markers": 42,
+        "fig": 9,
+        "reference to a removed target": 10,
+        "table-wrap": 3231
+      },
+      "kept_words": 2660
+    },
+    "PMC5655179": {
+      "blocks": 45,
+      "dropped_words": {
+        "citation markers": 77,
+        "fig": 676,
+        "reference to a removed target": 60,
+        "section: sec-type supplementary-material": 14,
+        "table-wrap": 193
+      },
+      "kept_words": 4861
+    },
+    "PMC5716604": {
+      "blocks": 46,
+      "dropped_words": {
+        "citation markers": 64,
+        "fig": 504,
+        "reference to a removed target": 32,
+        "section: sec-type supplementary-material": 135,
+        "table-wrap": 1081
+      },
+      "kept_words": 4500
+    },
+    "PMC5732470": {
+      "blocks": 28,
+      "dropped_words": {
+        "citation markers": 22,
+        "fig": 6,
+        "reference to a removed target": 8,
+        "section: data and supplements": 19,
+        "section: sec-type supplementary-material": 52,
+        "table-wrap": 1044
+      },
+      "kept_words": 2239
+    },
+    "PMC5755684": {
+      "blocks": 50,
+      "dropped_words": {
+        "citation markers": 87,
+        "disp-formula": 71,
+        "fig": 313,
+        "inline-formula": 5,
+        "reference to a removed target": 136,
+        "section: sec-type supplementary-material": 27,
+        "table-wrap": 860
+      },
+      "kept_words": 7133
+    },
+    "PMC5841322": {
+      "blocks": 27,
+      "dropped_words": {
+        "citation markers": 54,
+        "fig": 901,
+        "reference to a removed target": 21,
+        "section: sec-type supplementary-material": 5
+      },
+      "kept_words": 2871
+    },
+    "PMC5851426": {
+      "blocks": 25,
+      "dropped_words": {
+        "citation markers": 52,
+        "fig": 80,
+        "reference to a removed target": 11,
+        "section: sec-type supplementary-material": 5,
+        "table-wrap": 1079
+      },
+      "kept_words": 2812
+    },
+    "PMC5852733": {
+      "blocks": 32,
+      "dropped_words": {
+        "citation markers": 27,
+        "reference to a removed target": 10
+      },
+      "kept_words": 2724
+    },
+    "PMC5956958": {
+      "blocks": 41,
+      "dropped_words": {
+        "citation markers": 124,
+        "fig": 12,
+        "reference to a removed target": 6,
+        "section: data and supplements": 19,
+        "section: sec-type supplementary-material": 25,
+        "table-wrap": 1146
+      },
+      "kept_words": 4526
+    },
+    "PMC5962831": {
+      "blocks": 39,
+      "dropped_words": {
+        "citation markers": 280,
+        "fig": 89,
+        "reference to a removed target": 33
+      },
+      "kept_words": 4229
+    },
+    "PMC5983553": {
+      "blocks": 53,
+      "dropped_words": {
+        "citation markers": 80,
+        "fig": 104,
+        "reference to a removed target": 14,
+        "section: sec-type supplementary-material": 36
+      },
+      "kept_words": 4758
+    },
+    "PMC5985129": {
+      "blocks": 23,
+      "dropped_words": {
+        "citation markers": 43,
+        "reference to a removed target": 4
+      },
+      "kept_words": 3043
+    },
+    "PMC6008657": {
+      "blocks": 95,
+      "dropped_words": {
+        "citation markers": 291,
+        "fig": 339,
+        "reference to a removed target": 5,
+        "section: authorship": 50
+      },
+      "kept_words": 11460
+    },
+    "PMC6023014": {
+      "blocks": 23,
+      "dropped_words": {
+        "citation markers": 176,
+        "reference to a removed target": 53
+      },
+      "kept_words": 4779
+    },
+    "PMC6044190": {
+      "blocks": 34,
+      "dropped_words": {
+        "citation markers": 29,
+        "reference to a removed target": 2,
+        "table-wrap": 332
+      },
+      "kept_words": 2218
+    },
+    "PMC6063328": {
+      "blocks": 33,
+      "dropped_words": {
+        "citation markers": 80,
+        "fig": 800,
+        "reference to a removed target": 20,
+        "section: data and supplements": 19,
+        "section: sec-type supplementary-material": 257,
+        "table-wrap": 245
+      },
+      "kept_words": 5742
+    },
+    "PMC6068274": {
+      "blocks": 21,
+      "dropped_words": {
+        "citation markers": 29,
+        "fig": 89,
+        "reference to a removed target": 10,
+        "section: authorship": 168,
+        "table-wrap": 1154
+      },
+      "kept_words": 2843
+    },
+    "PMC6093015": {
+      "blocks": 52,
+      "dropped_words": {
+        "citation markers": 83,
+        "disp-formula": 42,
+        "reference to a removed target": 73
+      },
+      "kept_words": 4764
+    },
+    "PMC6130508": {
+      "blocks": 23,
+      "dropped_words": {
+        "citation markers": 45,
+        "fig": 78,
+        "reference to a removed target": 22,
+        "table-wrap": 648
+      },
+      "kept_words": 2889
+    },
+    "PMC6131947": {
+      "blocks": 38,
+      "dropped_words": {
+        "citation markers": 107,
+        "fig": 789,
+        "reference to a removed target": 51,
+        "section: data and supplements": 19,
+        "section: sec-type supplementary-material": 82
+      },
+      "kept_words": 4901
+    },
+    "PMC6165514": {
+      "blocks": 39,
+      "dropped_words": {
+        "citation markers": 82,
+        "reference to a removed target": 54
+      },
+      "kept_words": 5542
+    },
+    "PMC6204249": {
+      "blocks": 10,
+      "dropped_words": {
+        "citation markers": 26
+      },
+      "kept_words": 1568
+    },
+    "PMC6250730": {
+      "blocks": 17,
+      "dropped_words": {
+        "citation markers": 100,
+        "section: authorship": 49
+      },
+      "kept_words": 2110
+    },
+    "PMC6299603": {
+      "blocks": 30,
+      "dropped_words": {
+        "citation markers": 190,
+        "fig": 297,
+        "reference to a removed target": 9
+      },
+      "kept_words": 6423
+    },
+    "PMC6315606": {
+      "blocks": 60,
+      "dropped_words": {
+        "citation markers": 94,
+        "reference to a removed target": 26
+      },
+      "kept_words": 5533
+    },
+    "PMC6389764": {
+      "blocks": 86,
+      "dropped_words": {
+        "citation markers": 226,
+        "fig": 40,
+        "label": 5,
+        "reference to a removed target": 22,
+        "table-wrap": 5547
+      },
+      "kept_words": 6547
+    },
+    "PMC6418004": {
+      "blocks": 26,
+      "dropped_words": {
+        "citation markers": 207,
+        "fig": 180,
+        "reference to a removed target": 18,
+        "section: authorship": 74,
+        "table-wrap": 1135
+      },
+      "kept_words": 3068
+    },
+    "PMC6418422": {
+      "blocks": 42,
+      "dropped_words": {
+        "citation markers": 67,
+        "fig": 220,
+        "label": 21,
+        "reference to a removed target": 24,
+        "section: ethics and consent": 39,
+        "section: publishing notes": 57,
+        "section: sec-type COI-statement": 43,
+        "section: sec-type supplementary-material": 8,
+        "table-wrap": 740
+      },
+      "kept_words": 4396
+    },
+    "PMC6428077": {
+      "blocks": 32,
+      "dropped_words": {
+        "citation markers": 30,
+        "reference to a removed target": 82
+      },
+      "kept_words": 3982
+    },
+    "PMC6536983": {
+      "blocks": 29,
+      "dropped_words": {
+        "citation markers": 29,
+        "reference to a removed target": 56
+      },
+      "kept_words": 2867
+    },
+    "PMC6587894": {
+      "blocks": 28,
+      "dropped_words": {
+        "citation markers": 712,
+        "fig": 6,
+        "reference to a removed target": 20,
+        "section: authorship": 77,
+        "section: interests": 31,
+        "section: sec-type funding-information": 11,
+        "table-wrap": 6406
+      },
+      "kept_words": 5749
+    },
+    "PMC6633920": {
+      "blocks": 21,
+      "dropped_words": {
+        "citation markers": 41,
+        "reference to a removed target": 14
+      },
+      "kept_words": 1802
+    },
+    "PMC6642602": {
+      "blocks": 26,
+      "dropped_words": {
+        "citation markers": 34,
+        "fig": 132,
+        "reference to a removed target": 13,
+        "table-wrap": 933
+      },
+      "kept_words": 2254
+    },
+    "PMC6683046": {
+      "blocks": 28,
+      "dropped_words": {
+        "citation markers": 74,
+        "reference to a removed target": 42
+      },
+      "kept_words": 4466
+    },
+    "PMC6708238": {
+      "blocks": 23,
+      "dropped_words": {
+        "citation markers": 26,
+        "fig": 4,
+        "reference to a removed target": 3,
+        "table-wrap": 679
+      },
+      "kept_words": 2781
+    },
+    "PMC6796338": {
+      "blocks": 27,
+      "dropped_words": {
+        "citation markers": 58,
+        "fig": 77,
+        "reference to a removed target": 16,
+        "section: sec-type supplementary-material": 12,
+        "table-wrap": 1818
+      },
+      "kept_words": 2733
+    },
+    "PMC6802098": {
+      "blocks": 22,
+      "dropped_words": {
+        "citation markers": 80,
+        "fig": 203,
+        "reference to a removed target": 8,
+        "section: sec-type supplementary-material": 9,
+        "table-wrap": 259
+      },
+      "kept_words": 3346
+    },
+    "PMC6803500": {
+      "blocks": 37,
+      "dropped_words": {
+        "citation markers": 196,
+        "fig": 856,
+        "reference to a removed target": 70,
+        "section: authorship": 55,
+        "section: interests": 30,
+        "section: sec-type data-availability": 26
+      },
+      "kept_words": 3879
+    },
+    "PMC6834327": {
+      "blocks": 90,
+      "dropped_words": {
+        "citation markers": 376,
+        "reference to a removed target": 28
+      },
+      "kept_words": 14200
+    },
+    "PMC6835656": {
+      "blocks": 21,
+      "dropped_words": {
+        "citation markers": 280,
+        "reference to a removed target": 6
+      },
+      "kept_words": 5442
+    },
+    "PMC6839433": {
+      "blocks": 50,
+      "dropped_words": {
+        "abstract: teaser": 24,
+        "citation markers": 86,
+        "fig": 185,
+        "reference to a removed target": 16,
+        "section: ethics and consent": 43,
+        "table-wrap": 283
+      },
+      "kept_words": 5148
+    },
+    "PMC6892526": {
+      "blocks": 34,
+      "dropped_words": {
+        "citation markers": 56,
+        "fig": 100,
+        "reference to a removed target": 26,
+        "section: sec-type supplementary-material": 182,
+        "table-wrap": 743
+      },
+      "kept_words": 4201
+    },
+    "PMC6913328": {
+      "blocks": 19,
+      "dropped_words": {
+        "citation markers": 16,
+        "reference to a removed target": 10
+      },
+      "kept_words": 1836
+    },
+    "PMC6963178": {
+      "blocks": 22,
+      "dropped_words": {
+        "citation markers": 34,
+        "reference to a removed target": 46
+      },
+      "kept_words": 2686
+    },
+    "PMC6982778": {
+      "blocks": 41,
+      "dropped_words": {
+        "citation markers": 128,
+        "reference to a removed target": 6
+      },
+      "kept_words": 3522
+    },
+    "PMC7003243": {
+      "blocks": 30,
+      "dropped_words": {
+        "citation markers": 33,
+        "reference to a removed target": 14,
+        "table-wrap": 772
+      },
+      "kept_words": 3310
+    },
+    "PMC7011485": {
+      "blocks": 31,
+      "dropped_words": {
+        "citation markers": 45,
+        "reference to a removed target": 30
+      },
+      "kept_words": 3309
+    },
+    "PMC7019437": {
+      "blocks": 23,
+      "dropped_words": {
+        "citation markers": 41,
+        "reference to a removed target": 20
+      },
+      "kept_words": 3410
+    },
+    "PMC7045589": {
+      "blocks": 33,
+      "dropped_words": {
+        "citation markers": 43,
+        "fig": 26,
+        "reference to a removed target": 28,
+        "section: sec-type supplementary-material": 10,
+        "table-wrap": 991
+      },
+      "kept_words": 4454
+    },
+    "PMC7072811": {
+      "blocks": 47,
+      "dropped_words": {
+        "citation markers": 96,
+        "reference to a removed target": 80
+      },
+      "kept_words": 3910
+    },
+    "PMC7096212": {
+      "blocks": 14,
+      "dropped_words": {
+        "citation markers": 129,
+        "section: publishing notes": 122
+      },
+      "kept_words": 3517
+    },
+    "PMC7141525": {
+      "blocks": 53,
+      "dropped_words": {
+        "citation markers": 114,
+        "disp-formula": 197,
+        "inline-formula": 26,
+        "reference to a removed target": 106
+      },
+      "kept_words": 7008
+    },
+    "PMC7148515": {
+      "blocks": 88,
+      "dropped_words": {
+        "citation markers": 201,
+        "label": 3,
+        "reference to a removed target": 18
+      },
+      "kept_words": 7509
+    },
+    "PMC7164754": {
+      "blocks": 24,
+      "dropped_words": {
+        "fig": 14,
+        "section: ethics and consent": 40,
+        "section: publishing notes": 65,
+        "table-wrap": 306
+      },
+      "kept_words": 2273
+    },
+    "PMC7180458": {
+      "blocks": 26,
+      "dropped_words": {
+        "citation markers": 72,
+        "reference to a removed target": 26
+      },
+      "kept_words": 4328
+    },
+    "PMC7220490": {
+      "blocks": 34,
+      "dropped_words": {
+        "abstract: toc": 8,
+        "citation markers": 51,
+        "fig": 198,
+        "label": 17,
+        "reference to a removed target": 10,
+        "section: authorship": 83,
+        "section: sec-type supplementary-material": 55,
+        "table-wrap": 23
+      },
+      "kept_words": 3561
+    },
+    "PMC7290313": {
+      "blocks": 47,
+      "dropped_words": {
+        "citation markers": 47,
+        "reference to a removed target": 20
+      },
+      "kept_words": 3911
+    },
+    "PMC7294142": {
+      "blocks": 29,
+      "dropped_words": {
+        "citation markers": 107,
+        "fig": 273,
+        "label": 15,
+        "reference to a removed target": 6,
+        "section: authorship": 44,
+        "section: sec-type COI-statement": 13,
+        "table-wrap": 257
+      },
+      "kept_words": 5040
+    },
+    "PMC7399847": {
+      "blocks": 23,
+      "dropped_words": {
+        "citation markers": 84,
+        "reference to a removed target": 8
+      },
+      "kept_words": 3878
+    },
+    "PMC7417793": {
+      "blocks": 20,
+      "dropped_words": {
+        "citation markers": 38,
+        "reference to a removed target": 12
+      },
+      "kept_words": 3432
+    },
+    "PMC7508805": {
+      "blocks": 64,
+      "dropped_words": {
+        "citation markers": 136,
+        "fig": 1610,
+        "reference to a removed target": 39,
+        "section: sec-type supplementary-material": 4
+      },
+      "kept_words": 10762
+    },
+    "PMC7552746": {
+      "blocks": 29,
+      "dropped_words": {
+        "citation markers": 55,
+        "reference to a removed target": 30
+      },
+      "kept_words": 3113
+    },
+    "PMC7574306": {
+      "blocks": 50,
+      "dropped_words": {
+        "citation markers": 47,
+        "fig": 34,
+        "reference to a removed target": 8,
+        "section: sec-type supplementary-material": 19,
+        "table-wrap": 521
+      },
+      "kept_words": 3994
+    },
+    "PMC7575818": {
+      "blocks": 30,
+      "dropped_words": {
+        "citation markers": 80,
+        "fig": 128,
+        "reference to a removed target": 24,
+        "section: authorship": 54,
+        "section: interests": 30,
+        "section: sec-type data-availability": 17,
+        "table-wrap": 897
+      },
+      "kept_words": 2827
+    },
+    "PMC7576825": {
+      "blocks": 31,
+      "dropped_words": {
+        "citation markers": 53,
+        "fig": 12,
+        "reference to a removed target": 7,
+        "table-wrap": 1419
+      },
+      "kept_words": 3843
+    },
+    "PMC7601829": {
+      "blocks": 47,
+      "dropped_words": {
+        "citation markers": 215,
+        "reference to a removed target": 14
+      },
+      "kept_words": 6995
+    },
+    "PMC7614590": {
+      "blocks": 29,
+      "dropped_words": {
+        "citation markers": 42,
+        "disp-formula": 34,
+        "reference to a removed target": 19,
+        "section: sec-type supplementary-material": 4
+      },
+      "kept_words": 4302
+    },
+    "PMC7661695": {
+      "blocks": 38,
+      "dropped_words": {
+        "citation markers": 56,
+        "fig": 290,
+        "reference to a removed target": 37,
+        "section: authorship": 52,
+        "section: interests": 30,
+        "section: sec-type data-availability": 32,
+        "table-wrap": 321
+      },
+      "kept_words": 4396
+    },
+    "PMC7695656": {
+      "blocks": 47,
+      "dropped_words": {
+        "citation markers": 85,
+        "fig": 208,
+        "reference to a removed target": 19,
+        "section: data and supplements": 19,
+        "section: sec-type supplementary-material": 24,
+        "table-wrap": 1047
+      },
+      "kept_words": 6311
+    },
+    "PMC7698156": {
+      "blocks": 39,
+      "dropped_words": {
+        "citation markers": 240,
+        "reference to a removed target": 12
+      },
+      "kept_words": 4531
+    },
+    "PMC7735342": {
+      "blocks": 23,
+      "dropped_words": {
+        "citation markers": 82,
+        "fig": 169,
+        "label": 7,
+        "reference to a removed target": 12,
+        "section: ethics and consent": 120,
+        "section: sec-type supplementary-material": 8,
+        "table-wrap": 107
+      },
+      "kept_words": 3340
+    },
+    "PMC7763799": {
+      "blocks": 24,
+      "dropped_words": {
+        "citation markers": 43,
+        "reference to a removed target": 60
+      },
+      "kept_words": 4170
+    },
+    "PMC7766597": {
+      "blocks": 83,
+      "dropped_words": {
+        "citation markers": 569,
+        "reference to a removed target": 18
+      },
+      "kept_words": 15778
+    },
+    "PMC7792600": {
+      "blocks": 28,
+      "dropped_words": {
+        "citation markers": 53,
+        "reference to a removed target": 26
+      },
+      "kept_words": 3243
+    },
+    "PMC7801294": {
+      "blocks": 32,
+      "dropped_words": {
+        "citation markers": 84,
+        "fig": 117,
+        "graphic": 0,
+        "reference to a removed target": 12,
+        "section: data and supplements": 11,
+        "section: sec-type supplementary-material": 7,
+        "table-wrap": 572
+      },
+      "kept_words": 4066
+    },
+    "PMC7822481": {
+      "blocks": 30,
+      "dropped_words": {
+        "citation markers": 70,
+        "disp-formula": 57,
+        "reference to a removed target": 20
+      },
+      "kept_words": 4435
+    },
+    "PMC7835902": {
+      "blocks": 34,
+      "dropped_words": {
+        "citation markers": 303,
+        "reference to a removed target": 26
+      },
+      "kept_words": 6822
+    },
+    "PMC7864174": {
+      "blocks": 39,
+      "dropped_words": {
+        "citation markers": 104,
+        "reference to a removed target": 116
+      },
+      "kept_words": 5063
+    },
+    "PMC7906805": {
+      "blocks": 40,
+      "dropped_words": {
+        "citation markers": 31,
+        "reference to a removed target": 39
+      },
+      "kept_words": 5418
+    },
+    "PMC7911747": {
+      "blocks": 30,
+      "dropped_words": {
+        "citation markers": 86,
+        "inline-formula": 2,
+        "reference to a removed target": 26
+      },
+      "kept_words": 4114
+    },
+    "PMC7912007": {
+      "blocks": 29,
+      "dropped_words": {
+        "citation markers": 229,
+        "reference to a removed target": 22
+      },
+      "kept_words": 4183
+    },
+    "PMC7912380": {
+      "blocks": 25,
+      "dropped_words": {
+        "citation markers": 75,
+        "reference to a removed target": 10
+      },
+      "kept_words": 2692
+    },
+    "PMC8004001": {
+      "blocks": 33,
+      "dropped_words": {
+        "citation markers": 41,
+        "reference to a removed target": 52
+      },
+      "kept_words": 4094
+    },
+    "PMC8038283": {
+      "blocks": 25,
+      "dropped_words": {
+        "citation markers": 260,
+        "reference to a removed target": 20
+      },
+      "kept_words": 4208
+    },
+    "PMC8065646": {
+      "blocks": 27,
+      "dropped_words": {
+        "citation markers": 308,
+        "reference to a removed target": 30,
+        "table-wrap": 111
+      },
+      "kept_words": 9400
+    },
+    "PMC8068793": {
+      "blocks": 43,
+      "dropped_words": {
+        "citation markers": 164,
+        "reference to a removed target": 12
+      },
+      "kept_words": 7106
+    },
+    "PMC8073467": {
+      "blocks": 26,
+      "dropped_words": {
+        "citation markers": 49,
+        "reference to a removed target": 8,
+        "section: ethics and consent": 1061
+      },
+      "kept_words": 2337
+    },
+    "PMC8079655": {
+      "blocks": 23,
+      "dropped_words": {
+        "citation markers": 26,
+        "reference to a removed target": 14,
+        "section: authorship": 78,
+        "section: ethics and consent": 35,
+        "section: sec-type COI-statement": 30,
+        "section: sec-type data-availability": 22,
+        "table-wrap": 791
+      },
+      "kept_words": 3228
+    },
+    "PMC8085275": {
+      "blocks": 30,
+      "dropped_words": {
+        "citation markers": 231,
+        "fig": 336,
+        "reference to a removed target": 18,
+        "section: authorship": 35,
+        "section: sec-type COI-statement": 30
+      },
+      "kept_words": 3760
+    },
+    "PMC8088546": {
+      "blocks": 51,
+      "dropped_words": {
+        "citation markers": 82,
+        "reference to a removed target": 10,
+        "section: data and supplements": 11,
+        "section: sec-type supplementary-material": 14,
+        "table-wrap": 1154
+      },
+      "kept_words": 5818
+    },
+    "PMC8126052": {
+      "blocks": 31,
+      "dropped_words": {
+        "citation markers": 55,
+        "reference to a removed target": 6
+      },
+      "kept_words": 2770
+    },
+    "PMC8138178": {
+      "blocks": 27,
+      "dropped_words": {
+        "citation markers": 83,
+        "fig": 100,
+        "reference to a removed target": 106,
+        "section: authorship": 118,
+        "section: ethics and consent": 85,
+        "section: registration and involvement": 8,
+        "section: sec-type COI-statement": 82,
+        "section: sec-type data-availability": 68,
+        "section: sec-type funding-information": 102,
+        "table-wrap": 1170
+      },
+      "kept_words": 4208
+    },
+    "PMC8146838": {
+      "blocks": 74,
+      "dropped_words": {
+        "citation markers": 239,
+        "reference to a removed target": 78
+      },
+      "kept_words": 8727
+    },
+    "PMC8147115": {
+      "blocks": 21,
+      "dropped_words": {
+        "citation markers": 143,
+        "reference to a removed target": 10
+      },
+      "kept_words": 4391
+    },
+    "PMC8156589": {
+      "blocks": 22,
+      "dropped_words": {
+        "citation markers": 130,
+        "reference to a removed target": 4
+      },
+      "kept_words": 4212
+    },
+    "PMC8162981": {
+      "blocks": 67,
+      "dropped_words": {
+        "array": 113,
+        "citation markers": 262,
+        "label": 40,
+        "reference to a removed target": 8
+      },
+      "kept_words": 8568
+    },
+    "PMC8218391": {
+      "blocks": 26,
+      "dropped_words": {
+        "citation markers": 42,
+        "fig": 91,
+        "reference to a removed target": 3,
+        "table-wrap": 445
+      },
+      "kept_words": 2661
+    },
+    "PMC8220758": {
+      "blocks": 33,
+      "dropped_words": {
+        "citation markers": 52,
+        "fig": 120,
+        "reference to a removed target": 10,
+        "section: data and supplements": 11,
+        "section: sec-type supplementary-material": 12,
+        "table-wrap": 373
+      },
+      "kept_words": 3454
+    },
+    "PMC8224097": {
+      "blocks": 45,
+      "dropped_words": {
+        "citation markers": 320,
+        "label": 3,
+        "reference to a removed target": 38
+      },
+      "kept_words": 6333
+    },
+    "PMC8231211": {
+      "blocks": 30,
+      "dropped_words": {
+        "citation markers": 184,
+        "reference to a removed target": 14
+      },
+      "kept_words": 6156
+    },
+    "PMC8235473": {
+      "blocks": 21,
+      "dropped_words": {
+        "citation markers": 55,
+        "reference to a removed target": 80,
+        "section: ethics and consent": 40
+      },
+      "kept_words": 3719
+    },
+    "PMC8267903": {
+      "blocks": 37,
+      "dropped_words": {
+        "citation markers": 106,
+        "reference to a removed target": 8
+      },
+      "kept_words": 4940
+    },
+    "PMC8278401": {
+      "blocks": 29,
+      "dropped_words": {
+        "citation markers": 111,
+        "disp-formula": 121,
+        "fig": 49,
+        "inline-formula": 4,
+        "reference to a removed target": 12,
+        "section: authorship": 52,
+        "section: sec-type COI-statement": 137,
+        "section: sec-type data-availability": 27
+      },
+      "kept_words": 3507
+    },
+    "PMC8279347": {
+      "blocks": 33,
+      "dropped_words": {
+        "citation markers": 59,
+        "email": 2,
+        "fig": 303,
+        "reference to a removed target": 22,
+        "section: sec-type supplementary-material": 25,
+        "table-wrap": 315
+      },
+      "kept_words": 4982
+    },
+    "PMC8291657": {
+      "blocks": 29,
+      "dropped_words": {
+        "citation markers": 56,
+        "reference to a removed target": 12,
+        "table-wrap": 1090
+      },
+      "kept_words": 3710
+    },
+    "PMC8310150": {
+      "blocks": 87,
+      "dropped_words": {
+        "citation markers": 135,
+        "reference to a removed target": 2
+      },
+      "kept_words": 5896
+    },
+    "PMC8354897": {
+      "blocks": 20,
+      "dropped_words": {
+        "citation markers": 63,
+        "reference to a removed target": 7,
+        "table-wrap": 332
+      },
+      "kept_words": 2272
+    },
+    "PMC8387189": {
+      "blocks": 25,
+      "dropped_words": {
+        "citation markers": 26,
+        "reference to a removed target": 10
+      },
+      "kept_words": 2347
+    },
+    "PMC8402049": {
+      "blocks": 13,
+      "dropped_words": {
+        "citation markers": 249
+      },
+      "kept_words": 4933
+    },
+    "PMC8417362": {
+      "blocks": 33,
+      "dropped_words": {
+        "citation markers": 100,
+        "fig": 41,
+        "reference to a removed target": 35,
+        "section: authorship": 79,
+        "section: ethics and consent": 59,
+        "section: sec-type COI-statement": 30,
+        "section: sec-type data-availability": 27,
+        "section: sec-type disclaimer": 60,
+        "table-wrap": 889
+      },
+      "kept_words": 3523
+    },
+    "PMC8430718": {
+      "blocks": 30,
+      "dropped_words": {
+        "citation markers": 40,
+        "reference to a removed target": 12
+      },
+      "kept_words": 4015
+    },
+    "PMC8450514": {
+      "blocks": 64,
+      "dropped_words": {
+        "citation markers": 415,
+        "fig": 20,
+        "reference to a removed target": 21,
+        "table-wrap": 1661
+      },
+      "kept_words": 4672
+    },
+    "PMC8458904": {
+      "blocks": 43,
+      "dropped_words": {
+        "citation markers": 253,
+        "fig": 35,
+        "reference to a removed target": 32,
+        "table-wrap": 151
+      },
+      "kept_words": 6294
+    },
+    "PMC8465809": {
+      "blocks": 77,
+      "dropped_words": {
+        "citation markers": 135,
+        "label": 4,
+        "reference to a removed target": 2
+      },
+      "kept_words": 5455
+    },
+    "PMC8488395": {
+      "blocks": 27,
+      "dropped_words": {
+        "citation markers": 52,
+        "fig": 154,
+        "reference to a removed target": 33,
+        "section: authorship": 49,
+        "section: ethics and consent": 35,
+        "section: sec-type COI-statement": 30,
+        "section: sec-type data-availability": 27,
+        "section: sec-type disclaimer": 60,
+        "section: sec-type funding-information": 17,
+        "table-wrap": 337
+      },
+      "kept_words": 3453
+    },
+    "PMC8494264": {
+      "blocks": 35,
+      "dropped_words": {
+        "citation markers": 23,
+        "fig": 759,
+        "reference to a removed target": 55,
+        "section: summaries": 795,
+        "table-wrap": 994
+      },
+      "kept_words": 3807
+    },
+    "PMC8519714": {
+      "blocks": 26,
+      "dropped_words": {
+        "citation markers": 23,
+        "reference to a removed target": 14,
+        "section: ethics and consent": 57
+      },
+      "kept_words": 2869
+    },
+    "PMC8523679": {
+      "blocks": 15,
+      "dropped_words": {
+        "citation markers": 57,
+        "fig": 11,
+        "reference to a removed target": 2,
+        "section: authorship": 37,
+        "section: sec-type COI-statement": 30,
+        "section: sec-type disclaimer": 60
+      },
+      "kept_words": 2187
+    },
+    "PMC8594419": {
+      "blocks": 25,
+      "dropped_words": {
+        "citation markers": 46,
+        "fig": 506,
+        "reference to a removed target": 91,
+        "section: authorship": 52,
+        "section: ethics and consent": 23,
+        "section: sec-type COI-statement": 30,
+        "section: sec-type data-availability": 31,
+        "section: sec-type disclaimer": 60,
+        "section: sec-type funding-information": 84
+      },
+      "kept_words": 3122
+    },
+    "PMC8653959": {
+      "blocks": 24,
+      "dropped_words": {
+        "citation markers": 49,
+        "reference to a removed target": 3,
+        "table-wrap": 304
+      },
+      "kept_words": 2532
+    },
+    "PMC8660762": {
+      "blocks": 53,
+      "dropped_words": {
+        "citation markers": 135,
+        "fig": 712,
+        "graphic": 0,
+        "reference to a removed target": 39,
+        "section: data and supplements": 14,
+        "section: sec-type supplementary-material": 7,
+        "table-wrap": 3434
+      },
+      "kept_words": 4946
+    },
+    "PMC8741655": {
+      "blocks": 25,
+      "dropped_words": {
+        "citation markers": 11,
+        "graphic": 0,
+        "reference to a removed target": 4,
+        "section: data and supplements": 14,
+        "section: sec-type supplementary-material": 8,
+        "table-wrap": 417
+      },
+      "kept_words": 1971
+    },
+    "PMC8753832": {
+      "blocks": 29,
+      "dropped_words": {
+        "citation markers": 120,
+        "fig": 3,
+        "reference to a removed target": 8,
+        "table-wrap": 3171
+      },
+      "kept_words": 3281
+    },
+    "PMC8770257": {
+      "blocks": 26,
+      "dropped_words": {
+        "citation markers": 46,
+        "reference to a removed target": 18,
+        "section: sec-type COI-statement": 30,
+        "section: sec-type author-contributions": 74,
+        "section: sec-type data-availability": 22,
+        "section: sec-type disclaimer": 60,
+        "section: sec-type ethics-statement": 34,
+        "table-wrap": 1263
+      },
+      "kept_words": 2656
+    },
+    "PMC8772888": {
+      "blocks": 36,
+      "dropped_words": {
+        "citation markers": 89,
+        "fig": 201,
+        "reference to a removed target": 67
+      },
+      "kept_words": 5165
+    },
+    "PMC8772974": {
+      "blocks": 49,
+      "dropped_words": {
+        "citation markers": 224,
+        "reference to a removed target": 20
+      },
+      "kept_words": 7580
+    },
+    "PMC8831520": {
+      "blocks": 78,
+      "dropped_words": {
+        "abstract: web-summary": 46,
+        "citation markers": 241,
+        "fig": 3389,
+        "reference to a removed target": 204,
+        "section: publishing notes": 19,
+        "section: sec-type supplementary-material": 16
+      },
+      "kept_words": 15664
+    },
+    "PMC8833385": {
+      "blocks": 38,
+      "dropped_words": {
+        "citation markers": 212,
+        "inline-formula": 15,
+        "reference to a removed target": 6,
+        "table-wrap": 2067
+      },
+      "kept_words": 4506
+    },
+    "PMC8840044": {
+      "blocks": 26,
+      "dropped_words": {
+        "citation markers": 52,
+        "disp-formula": 104,
+        "reference to a removed target": 18
+      },
+      "kept_words": 3721
+    },
+    "PMC8849516": {
+      "blocks": 31,
+      "dropped_words": {
+        "citation markers": 55,
+        "fig": 26,
+        "reference to a removed target": 30,
+        "section: sec-type supplementary-material": 215,
+        "table-wrap": 1609
+      },
+      "kept_words": 3444
+    },
+    "PMC8878859": {
+      "blocks": 31,
+      "dropped_words": {
+        "array": 82,
+        "citation markers": 137,
+        "reference to a removed target": 102
+      },
+      "kept_words": 3611
+    },
+    "PMC8895572": {
+      "blocks": 18,
+      "dropped_words": {
+        "citation markers": 20,
+        "reference to a removed target": 5,
+        "table-wrap": 878
+      },
+      "kept_words": 1918
+    },
+    "PMC8898453": {
+      "blocks": 27,
+      "dropped_words": {
+        "citation markers": 20,
+        "fig": 123,
+        "reference to a removed target": 14,
+        "section: data and supplements": 11,
+        "section: sec-type supplementary-material": 5,
+        "table-wrap": 542
+      },
+      "kept_words": 2709
+    },
+    "PMC8961321": {
+      "blocks": 27,
+      "dropped_words": {
+        "citation markers": 308,
+        "fig": 552,
+        "reference to a removed target": 77,
+        "section: sec-type COI-statement": 30,
+        "section: sec-type author-contributions": 81,
+        "section: sec-type data-availability": 47,
+        "section: sec-type disclaimer": 60,
+        "section: sec-type ethics-statement": 50,
+        "section: sec-type funding-information": 23,
+        "table-wrap": 84
+      },
+      "kept_words": 4837
+    },
+    "PMC9001834": {
+      "blocks": 54,
+      "dropped_words": {
+        "citation markers": 43,
+        "reference to a removed target": 8,
+        "section: sec-type COI-statement": 30,
+        "section: sec-type author-contributions": 39,
+        "section: sec-type data-availability": 22,
+        "section: sec-type disclaimer": 60,
+        "section: sec-type ethics-statement": 35,
+        "section: sec-type funding-information": 26,
+        "table-wrap": 654
+      },
+      "kept_words": 3096
+    },
+    "PMC9006550": {
+      "blocks": 31,
+      "dropped_words": {
+        "citation markers": 89,
+        "fig": 160,
+        "reference to a removed target": 15,
+        "section: data and supplements": 11,
+        "section: sec-type supplementary-material": 5,
+        "table-wrap": 4860
+      },
+      "kept_words": 4030
+    },
+    "PMC9019539": {
+      "blocks": 61,
+      "dropped_words": {
+        "citation markers": 158,
+        "fig": 273,
+        "reference to a removed target": 39,
+        "section: sec-type supplementary-material": 8,
+        "table-wrap": 545
+      },
+      "kept_words": 8169
+    },
+    "PMC9061633": {
+      "blocks": 26,
+      "dropped_words": {
+        "citation markers": 136,
+        "fig": 533,
+        "reference to a removed target": 56,
+        "table-wrap": 533
+      },
+      "kept_words": 2965
+    },
+    "PMC9066971": {
+      "blocks": 32,
+      "dropped_words": {
+        "citation markers": 42,
+        "fig": 92,
+        "reference to a removed target": 17,
+        "section: data and supplements": 11,
+        "section: sec-type supplementary-material": 73,
+        "table-wrap": 244
+      },
+      "kept_words": 4130
+    },
+    "PMC9072665": {
+      "blocks": 44,
+      "dropped_words": {
+        "citation markers": 261,
+        "fig": 260,
+        "reference to a removed target": 10,
+        "section: authorship": 30,
+        "section: sec-type COI-statement": 30,
+        "section: sec-type disclaimer": 60,
+        "table-wrap": 360
+      },
+      "kept_words": 6674
+    },
+    "PMC9102472": {
+      "blocks": 36,
+      "dropped_words": {
+        "citation markers": 125,
+        "reference to a removed target": 22
+      },
+      "kept_words": 3843
+    },
+    "PMC9105030": {
+      "blocks": 34,
+      "dropped_words": {
+        "citation markers": 47,
+        "fig": 4,
+        "reference to a removed target": 10
+      },
+      "kept_words": 3637
+    },
+    "PMC9124896": {
+      "blocks": 59,
+      "dropped_words": {
+        "citation markers": 94,
+        "fig": 86,
+        "reference to a removed target": 39,
+        "section: authorship": 72,
+        "section: sec-type COI-statement": 30,
+        "section: sec-type data-availability": 25,
+        "section: sec-type disclaimer": 60,
+        "table-wrap": 3140
+      },
+      "kept_words": 5807
+    },
+    "PMC9161020": {
+      "blocks": 23,
+      "dropped_words": {
+        "citation markers": 43,
+        "fig": 99,
+        "reference to a removed target": 13,
+        "section: authorship": 74,
+        "section: ethics and consent": 29,
+        "section: sec-type COI-statement": 30,
+        "section: sec-type data-availability": 25,
+        "section: sec-type disclaimer": 60,
+        "section: sec-type funding-information": 53,
+        "table-wrap": 900
+      },
+      "kept_words": 3116
+    },
+    "PMC9167070": {
+      "blocks": 35,
+      "dropped_words": {
+        "citation markers": 33,
+        "reference to a removed target": 4
+      },
+      "kept_words": 3140
+    },
+    "PMC9172045": {
+      "blocks": 28,
+      "dropped_words": {
+        "citation markers": 59,
+        "fig": 267,
+        "reference to a removed target": 11,
+        "table-wrap": 537
+      },
+      "kept_words": 3631
+    },
+    "PMC9182636": {
+      "blocks": 29,
+      "dropped_words": {
+        "citation markers": 226,
+        "reference to a removed target": 18,
+        "table-wrap": 1467
+      },
+      "kept_words": 3766
+    },
+    "PMC9182851": {
+      "blocks": 26,
+      "dropped_words": {
+        "citation markers": 59,
+        "reference to a removed target": 20,
+        "section: ethics and consent": 68
+      },
+      "kept_words": 4129
+    },
+    "PMC9182913": {
+      "blocks": 46,
+      "dropped_words": {
+        "citation markers": 56,
+        "reference to a removed target": 73
+      },
+      "kept_words": 4228
+    },
+    "PMC9182996": {
+      "blocks": 41,
+      "dropped_words": {
+        "citation markers": 82,
+        "reference to a removed target": 8,
+        "table-wrap": 773
+      },
+      "kept_words": 4310
+    },
+    "PMC9198401": {
+      "blocks": 48,
+      "dropped_words": {
+        "citation markers": 256,
+        "fig": 21,
+        "reference to a removed target": 8,
+        "section: sec-type COI-statement": 30,
+        "section: sec-type author-contributions": 45,
+        "section: sec-type data-availability": 25,
+        "section: sec-type disclaimer": 60,
+        "table-wrap": 1616
+      },
+      "kept_words": 5089
+    },
+    "PMC9214191": {
+      "blocks": 26,
+      "dropped_words": {
+        "citation markers": 81,
+        "fig": 161,
+        "reference to a removed target": 11,
+        "table-wrap": 1324
+      },
+      "kept_words": 3593
+    },
+    "PMC9250218": {
+      "blocks": 27,
+      "dropped_words": {
+        "citation markers": 20,
+        "disp-formula": 85,
+        "fig": 162,
+        "inline-formula": 363,
+        "reference to a removed target": 18,
+        "table-wrap": 495
+      },
+      "kept_words": 3354
+    },
+    "PMC9264500": {
+      "blocks": 40,
+      "dropped_words": {
+        "citation markers": 99,
+        "fig": 11,
+        "reference to a removed target": 5,
+        "table-wrap": 1374
+      },
+      "kept_words": 4150
+    },
+    "PMC9281094": {
+      "blocks": 30,
+      "dropped_words": {
+        "citation markers": 39,
+        "fig": 17,
+        "reference to a removed target": 6,
+        "table-wrap": 1214
+      },
+      "kept_words": 2594
+    },
+    "PMC9283180": {
+      "blocks": 23,
+      "dropped_words": {
+        "citation markers": 115,
+        "fig": 28,
+        "graphic": 0,
+        "reference to a removed target": 4,
+        "section: data and supplements": 27,
+        "section: sec-type supplementary-material": 17
+      },
+      "kept_words": 4453
+    },
+    "PMC9285982": {
+      "blocks": 39,
+      "dropped_words": {
+        "citation markers": 183,
+        "fig": 196,
+        "reference to a removed target": 6
+      },
+      "kept_words": 3255
+    },
+    "PMC9301524": {
+      "blocks": 30,
+      "dropped_words": {
+        "citation markers": 45,
+        "fig": 62,
+        "reference to a removed target": 10,
+        "table-wrap": 1183
+      },
+      "kept_words": 3737
+    },
+    "PMC9312563": {
+      "blocks": 48,
+      "dropped_words": {
+        "citation markers": 117,
+        "disp-formula": 224,
+        "reference to a removed target": 114
+      },
+      "kept_words": 7649
+    },
+    "PMC9320151": {
+      "blocks": 40,
+      "dropped_words": {
+        "citation markers": 178,
+        "reference to a removed target": 22,
+        "table-wrap": 858
+      },
+      "kept_words": 7983
+    },
+    "PMC9320419": {
+      "blocks": 25,
+      "dropped_words": {
+        "citation markers": 73,
+        "disp-formula": 41,
+        "reference to a removed target": 20
+      },
+      "kept_words": 2766
+    },
+    "PMC9329390": {
+      "blocks": 24,
+      "dropped_words": {
+        "citation markers": 69,
+        "fig": 75,
+        "reference to a removed target": 14,
+        "section: data and supplements": 11,
+        "section: sec-type supplementary-material": 16,
+        "table-wrap": 1117
+      },
+      "kept_words": 3606
+    },
+    "PMC9354270": {
+      "blocks": 26,
+      "dropped_words": {
+        "citation markers": 47,
+        "fig": 105,
+        "reference to a removed target": 8,
+        "section: ethics and consent": 53,
+        "table-wrap": 554
+      },
+      "kept_words": 2747
+    },
+    "PMC9366580": {
+      "blocks": 27,
+      "dropped_words": {
+        "abstract: graphical": 57,
+        "citation markers": 72,
+        "disp-formula": 70,
+        "fig": 524,
+        "label": 7,
+        "reference to a removed target": 7,
+        "section: interests": 8,
+        "table-wrap": 1337
+      },
+      "kept_words": 3839
+    },
+    "PMC9368757": {
+      "blocks": 51,
+      "dropped_words": {
+        "citation markers": 165,
+        "reference to a removed target": 12
+      },
+      "kept_words": 5419
+    },
+    "PMC9373759": {
+      "blocks": 103,
+      "dropped_words": {
+        "abstract: graphical": 2,
+        "abstract: summary": 77,
+        "citation markers": 320,
+        "fig": 179,
+        "inline-formula": 9,
+        "label": 33,
+        "reference to a removed target": 42,
+        "table-wrap": 679
+      },
+      "kept_words": 13765
+    },
+    "PMC9381877": {
+      "blocks": 42,
+      "dropped_words": {
+        "citation markers": 195,
+        "fig": 46,
+        "reference to a removed target": 15,
+        "section: authorship": 74,
+        "section: sec-type COI-statement": 30,
+        "section: sec-type data-availability": 27,
+        "section: sec-type disclaimer": 60,
+        "section: sec-type funding-information": 19,
+        "table-wrap": 6432
+      },
+      "kept_words": 3726
+    },
+    "PMC9386348": {
+      "blocks": 14,
+      "dropped_words": {
+        "citation markers": 70,
+        "fig": 90,
+        "reference to a removed target": 8,
+        "section: authorship": 18,
+        "section: sec-type COI-statement": 30,
+        "section: sec-type disclaimer": 60,
+        "section: sec-type funding-information": 8
+      },
+      "kept_words": 3151
+    },
+    "PMC9388548": {
+      "blocks": 26,
+      "dropped_words": {
+        "citation markers": 67,
+        "fig": 6,
+        "reference to a removed target": 7,
+        "section: ethics and consent": 38,
+        "table-wrap": 1395
+      },
+      "kept_words": 3141
+    },
+    "PMC9396280": {
+      "blocks": 24,
+      "dropped_words": {
+        "citation markers": 69,
+        "fig": 91,
+        "reference to a removed target": 20,
+        "section: interests": 94,
+        "section: sec-type acknowledgement": 49,
+        "section: sec-type author-contributions": 70,
+        "section: sec-type data-availability": 25,
+        "section: sec-type disclaimer": 60,
+        "section: sec-type funding-information": 22,
+        "table-wrap": 863
+      },
+      "kept_words": 3221
+    },
+    "PMC9396766": {
+      "blocks": 37,
+      "dropped_words": {
+        "citation markers": 31,
+        "fig": 182,
+        "reference to a removed target": 15,
+        "table-wrap": 1484
+      },
+      "kept_words": 3813
+    },
+    "PMC9402721": {
+      "blocks": 35,
+      "dropped_words": {
+        "citation markers": 43,
+        "fig": 58,
+        "reference to a removed target": 3,
+        "table-wrap": 256
+      },
+      "kept_words": 3051
+    },
+    "PMC9406939": {
+      "blocks": 25,
+      "dropped_words": {
+        "citation markers": 34,
+        "reference to a removed target": 12
+      },
+      "kept_words": 2570
+    },
+    "PMC9441565": {
+      "blocks": 26,
+      "dropped_words": {
+        "citation markers": 61,
+        "inline-formula": 2,
+        "reference to a removed target": 11,
+        "section: sec-type COI-statement": 30,
+        "section: sec-type author-contributions": 34,
+        "section: sec-type data-availability": 26,
+        "section: sec-type disclaimer": 60,
+        "section: sec-type ethics-statement": 33,
+        "section: sec-type funding-information": 22,
+        "table-wrap": 575
+      },
+      "kept_words": 3236
+    },
+    "PMC9462498": {
+      "blocks": 29,
+      "dropped_words": {
+        "citation markers": 61,
+        "reference to a removed target": 144,
+        "section: authorship": 63,
+        "section: sec-type supplementary-material": 4
+      },
+      "kept_words": 3773
+    },
+    "PMC9493452": {
+      "blocks": 28,
+      "dropped_words": {
+        "citation markers": 53,
+        "fig": 21,
+        "reference to a removed target": 13,
+        "section: authorship": 59,
+        "section: ethics and consent": 40,
+        "section: sec-type COI-statement": 30,
+        "section: sec-type data-availability": 27,
+        "section: sec-type disclaimer": 60,
+        "section: sec-type funding-information": 10,
+        "table-wrap": 736
+      },
+      "kept_words": 3804
+    },
+    "PMC9529309": {
+      "blocks": 54,
+      "dropped_words": {
+        "citation markers": 23,
+        "fig": 90,
+        "reference to a removed target": 24,
+        "table-wrap": 521
+      },
+      "kept_words": 3629
+    },
+    "PMC9572274": {
+      "blocks": 27,
+      "dropped_words": {
+        "citation markers": 101,
+        "reference to a removed target": 30
+      },
+      "kept_words": 4134
+    },
+    "PMC9602632": {
+      "blocks": 34,
+      "dropped_words": {
+        "citation markers": 162,
+        "reference to a removed target": 4
+      },
+      "kept_words": 4620
+    },
+    "PMC9608341": {
+      "blocks": 45,
+      "dropped_words": {
+        "citation markers": 54,
+        "disp-formula": 42,
+        "fig": 391,
+        "reference to a removed target": 59,
+        "section: authorship": 50,
+        "section: sec-type data-availability": 25,
+        "table-wrap": 1099
+      },
+      "kept_words": 6561
+    },
+    "PMC9608711": {
+      "blocks": 28,
+      "dropped_words": {
+        "citation markers": 78,
+        "label": 3,
+        "reference to a removed target": 20
+      },
+      "kept_words": 4254
+    },
+    "PMC9622419": {
+      "blocks": 27,
+      "dropped_words": {
+        "citation markers": 53,
+        "fig": 231,
+        "reference to a removed target": 17,
+        "section: funding": 41,
+        "section: sec-type COI-statement": 159,
+        "section: sec-type data-availability": 96,
+        "summary box": 374,
+        "table-wrap": 459
+      },
+      "kept_words": 4650
+    },
+    "PMC9630190": {
+      "blocks": 34,
+      "dropped_words": {
+        "citation markers": 146,
+        "fig": 283,
+        "graphic": 0,
+        "reference to a removed target": 5,
+        "section: data and supplements": 23,
+        "section: sec-type supplementary-material": 8,
+        "table-wrap": 501
+      },
+      "kept_words": 4470
+    },
+    "PMC9651897": {
+      "blocks": 37,
+      "dropped_words": {
+        "citation markers": 58,
+        "fig": 22,
+        "inline-formula": 87,
+        "reference to a removed target": 13,
+        "section: ethics and consent": 92,
+        "table-wrap": 2456
+      },
+      "kept_words": 6046
+    },
+    "PMC9675215": {
+      "blocks": 41,
+      "dropped_words": {
+        "citation markers": 89,
+        "fig": 162,
+        "reference to a removed target": 14,
+        "table-wrap": 877
+      },
+      "kept_words": 5364
+    },
+    "PMC9694049": {
+      "blocks": 27,
+      "dropped_words": {
+        "citation markers": 76,
+        "reference to a removed target": 66
+      },
+      "kept_words": 4537
+    },
+    "PMC9695465": {
+      "blocks": 42,
+      "dropped_words": {
+        "citation markers": 98,
+        "reference to a removed target": 14
+      },
+      "kept_words": 3717
+    },
+    "PMC9697255": {
+      "blocks": 26,
+      "dropped_words": {
+        "citation markers": 109,
+        "reference to a removed target": 92
+      },
+      "kept_words": 4482
+    },
+    "PMC9698799": {
+      "blocks": 113,
+      "dropped_words": {
+        "citation markers": 331,
+        "fig": 137,
+        "reference to a removed target": 62
+      },
+      "kept_words": 14459
+    },
+    "PMC9699496": {
+      "blocks": 43,
+      "dropped_words": {
+        "citation markers": 155,
+        "reference to a removed target": 18
+      },
+      "kept_words": 4310
+    },
+    "PMC9733765": {
+      "blocks": 66,
+      "dropped_words": {
+        "citation markers": 265,
+        "fig": 205,
+        "reference to a removed target": 24,
+        "table-wrap": 1665
+      },
+      "kept_words": 10321
+    },
+    "PMC9773836": {
+      "blocks": 42,
+      "dropped_words": {
+        "citation markers": 90,
+        "fig": 24,
+        "reference to a removed target": 93,
+        "section: sec-type author-contributions": 67,
+        "section: sec-type data-availability": 44,
+        "table-wrap": 1101
+      },
+      "kept_words": 3753
+    },
+    "PMC9861146": {
+      "blocks": 28,
+      "dropped_words": {
+        "citation markers": 54,
+        "reference to a removed target": 62
+      },
+      "kept_words": 5215
+    },
+    "PMC9887780": {
+      "blocks": 35,
+      "dropped_words": {
+        "citation markers": 52,
+        "fig": 133,
+        "reference to a removed target": 20,
+        "table-wrap": 361
+      },
+      "kept_words": 3516
+    },
+    "PMC9892935": {
+      "blocks": 37,
+      "dropped_words": {
+        "citation markers": 50,
+        "fig": 726,
+        "inline-formula": 2,
+        "reference to a removed target": 56,
+        "section: ethics and consent": 74,
+        "section: sec-type author-contributions": 45,
+        "section: sec-type data-availability": 18,
+        "section: sec-type ethics-statement": 42,
+        "table-wrap": 250
+      },
+      "kept_words": 4306
+    },
+    "PMC9916563": {
+      "blocks": 34,
+      "dropped_words": {
+        "citation markers": 53,
+        "reference to a removed target": 28,
+        "section: sec-type supplementary-material": 64,
+        "table-wrap": 1268
+      },
+      "kept_words": 3219
+    },
+    "PMC9921275": {
+      "blocks": 25,
+      "dropped_words": {
+        "citation markers": 59,
+        "reference to a removed target": 33
+      },
+      "kept_words": 3841
+    },
+    "PMC9939291": {
+      "blocks": 35,
+      "dropped_words": {
+        "abstract: teaser": 42,
+        "citation markers": 169,
+        "fig": 243,
+        "reference to a removed target": 60,
+        "section: sec-type supplementary-material": 9,
+        "table-wrap": 645
+      },
+      "kept_words": 3482
+    },
+    "PMC9982694": {
+      "blocks": 24,
+      "dropped_words": {
+        "abstract: key-points": 105,
+        "abstract: teaser": 35,
+        "citation markers": 79,
+        "fig": 225,
+        "reference to a removed target": 26,
+        "table-wrap": 1274
+      },
+      "kept_words": 3821
+    }
+  },
+  "rule_settings": {
+    "author_words": [
+      "al",
+      "da",
+      "de",
+      "del",
+      "den",
+      "der",
+      "du",
+      "et",
+      "la",
+      "le",
+      "press",
+      "van",
+      "von"
+    ],
+    "box_patterns": [
+      "what'?s (?:known|new)",
+      "what is (?:known|new)",
+      "research in context",
+      "highlights",
+      "clinical perspective",
+      "main points",
+      "strengths and limitations of this study",
+      "key (?:messages|points|findings)"
+    ],
+    "citation_types": [
+      "bibr",
+      "ref"
+    ],
+    "drop_sec_types": [
+      "COI-statement",
+      "acknowledgement",
+      "author-contributions",
+      "data-availability",
+      "disclaimer",
+      "ethics-statement",
+      "funding-information",
+      "supplementary-material"
+    ],
+    "drop_titles": {
+      "authorship": [
+        "authors?'? contributions?",
+        "credit authorship contribution statement",
+        "authors?'? information",
+        "statement of authorship",
+        "guarantor"
+      ],
+      "data and supplements": [
+        "data(?: and resource)? availability(?: statement)?",
+        "supplementary (?:information|materials?|data)",
+        "supplemental (?:materials?|data|information)",
+        "supporting information",
+        "electronic supplementary material",
+        "additional files?",
+        "data sharing(?: statement)?"
+      ],
+      "ethics and consent": [
+        "ethics(?: statements?| approval| declarations)?",
+        "ethic statement",
+        "statement of ethics",
+        "ethical (?:approval|statement|considerations?|aspects)",
+        "ethical approval and informed consent",
+        "ethical approval, data availability and reporting",
+        "ethical considerations and trial registration",
+        "informed consent",
+        "consent(?: for publication)?",
+        "ethics and other related issues",
+        "considerations and ethical aspects",
+        "standard protocol approvals, registrations, and (?:patient|participant) consents"
+      ],
+      "funding": [
+        "funding(?: information| sources?)?",
+        "sources? of funding",
+        "role of the funding source"
+      ],
+      "interests": [
+        "conflicts? of interests?(?: statement| disclosure)?",
+        "competing interests?(?: statement)?",
+        "declarations? of (?:competing )?interests?",
+        "disclosures?",
+        "financial disclosures?"
+      ],
+      "publishing notes": [
+        "acknowledge?ments?(?:/disclaimers)?",
+        "disclaimers?",
+        "publisher's note",
+        "(?:list of )?abbreviations",
+        "pre-publication history",
+        "article information",
+        "provenance and peer review",
+        "reporting summary",
+        "declaration of generative ai and ai-assisted technologies in the writing process",
+        "transparency statement",
+        "impact statements?",
+        "impact and implications"
+      ],
+      "registration and involvement": [
+        "clinical trial registration",
+        "research registration unique identifying number \\(uin\\)",
+        "patient and public involvement"
+      ],
+      "summaries": [
+        "highlights",
+        "popular scientific summary"
+      ]
+    },
+    "filler_words": [
+      "additional",
+      "also",
+      "and",
+      "appendix",
+      "as",
+      "c.f",
+      "cf",
+      "data",
+      "e.g",
+      "eg",
+      "esm",
+      "extended",
+      "fig",
+      "figs",
+      "figure",
+      "figures",
+      "file",
+      "files",
+      "for",
+      "from",
+      "given",
+      "i.e",
+      "in",
+      "information",
+      "listed",
+      "material",
+      "materials",
+      "online",
+      "or",
+      "panel",
+      "panels",
+      "presented",
+      "provided",
+      "ref",
+      "reference",
+      "references",
+      "refs",
+      "review",
+      "reviewed",
+      "see",
+      "shown",
+      "supplemental",
+      "supplementary",
+      "supporting",
+      "table",
+      "tables"
+    ],
+    "footnote_types": [
+      "fn",
+      "table-fn"
+    ],
+    "min_clean_words": 300,
+    "removed_elements": [
+      "alternatives",
+      "array",
+      "caption",
+      "chem-struct-wrap",
+      "def-list",
+      "disp-formula",
+      "disp-formula-group",
+      "fig",
+      "fig-group",
+      "fn",
+      "fn-group",
+      "graphic",
+      "hr",
+      "inline-formula",
+      "inline-graphic",
+      "label",
+      "media",
+      "supplementary-material",
+      "table",
+      "table-wrap",
+      "table-wrap-group",
+      "tex-math"
+    ],
+    "removed_target_types": [
+      "app",
+      "disp-formula",
+      "fig",
+      "fn",
+      "media",
+      "supplementary-material",
+      "table",
+      "table-fn",
+      "table-wrap"
+    ],
+    "spaced_elements": [
+      "attrib",
+      "disp-quote",
+      "list-item",
+      "p",
+      "statement",
+      "title"
+    ]
+  },
+  "unreviewed_titles": []
+}

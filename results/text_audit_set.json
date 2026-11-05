@@ -1,0 +1,155 @@
+{
+  "articles": [
+    {
+      "bucket": "meta-analysis-or-systematic-review",
+      "journal": "BMC oral health",
+      "kept_words": 3820,
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13353020/",
+      "pmcid": "PMC13353020",
+      "publisher_prefix": "10.1186",
+      "topic": "fatty-liver-disease",
+      "why": "seeded: fatty-liver-disease / meta-analysis-or-systematic-review"
+    },
+    {
+      "bucket": "other-research-article",
+      "journal": "Scientific reports",
+      "kept_words": 2871,
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5841322/",
+      "pmcid": "PMC5841322",
+      "publisher_prefix": "10.1038",
+      "topic": "fatty-liver-disease",
+      "why": "seeded: fatty-liver-disease / other-research-article"
+    },
+    {
+      "bucket": "randomized-controlled-trial",
+      "journal": "Frontiers in endocrinology",
+      "kept_words": 3236,
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9441565/",
+      "pmcid": "PMC9441565",
+      "publisher_prefix": "10.3389",
+      "topic": "fatty-liver-disease",
+      "why": "seeded: fatty-liver-disease / randomized-controlled-trial"
+    },
+    {
+      "bucket": "review",
+      "journal": "International journal of molecular sciences",
+      "kept_words": 4419,
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4813227/",
+      "pmcid": "PMC4813227",
+      "publisher_prefix": "10.3390",
+      "topic": "fatty-liver-disease",
+      "why": "seeded: fatty-liver-disease / review"
+    },
+    {
+      "bucket": "unspecified",
+      "journal": "Gastroenterology and hepatology from bed to bench",
+      "kept_words": 1568,
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6204249/",
+      "pmcid": "PMC6204249",
+      "publisher_prefix": "(no doi)",
+      "topic": "fatty-liver-disease",
+      "why": "seeded: fatty-liver-disease / unspecified"
+    },
+    {
+      "bucket": "meta-analysis-or-systematic-review",
+      "journal": "PloS one",
+      "kept_words": 2760,
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3695948/",
+      "pmcid": "PMC3695948",
+      "publisher_prefix": "10.1371",
+      "topic": "type-2-diabetes",
+      "why": "seeded: type-2-diabetes / meta-analysis-or-systematic-review"
+    },
+    {
+      "bucket": "other-research-article",
+      "journal": "International journal of dentistry",
+      "kept_words": 3140,
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9167070/",
+      "pmcid": "PMC9167070",
+      "publisher_prefix": "10.1155",
+      "topic": "type-2-diabetes",
+      "why": "seeded: type-2-diabetes / other-research-article"
+    },
+    {
+      "bucket": "randomized-controlled-trial",
+      "journal": "Circulation",
+      "kept_words": 4170,
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11115458/",
+      "pmcid": "PMC11115458",
+      "publisher_prefix": "10.1161",
+      "topic": "type-2-diabetes",
+      "why": "seeded: type-2-diabetes / randomized-controlled-trial"
+    },
+    {
+      "bucket": "review",
+      "journal": "Diabetologia",
+      "kept_words": 4470,
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9630190/",
+      "pmcid": "PMC9630190",
+      "publisher_prefix": "10.1007",
+      "topic": "type-2-diabetes",
+      "why": "seeded: type-2-diabetes / review"
+    },
+    {
+      "bucket": "unspecified",
+      "journal": "Indian journal of pharmacology",
+      "kept_words": 3236,
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2937311/",
+      "pmcid": "PMC2937311",
+      "publisher_prefix": "10.4103",
+      "topic": "type-2-diabetes",
+      "why": "seeded: type-2-diabetes / unspecified"
+    },
+    {
+      "bucket": "meta-analysis-or-systematic-review",
+      "journal": "Frontiers in medicine",
+      "kept_words": 3726,
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9381877/",
+      "pmcid": "PMC9381877",
+      "publisher_prefix": "10.3389",
+      "topic": "fatty-liver-disease",
+      "why": "lowest kept share (35%)"
+    },
+    {
+      "bucket": "review",
+      "journal": "Frontiers in pharmacology",
+      "kept_words": 5509,
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12647100/",
+      "pmcid": "PMC12647100",
+      "publisher_prefix": "10.3389",
+      "topic": "type-2-diabetes",
+      "why": "lowest kept share (40%)"
+    },
+    {
+      "bucket": "meta-analysis-or-systematic-review",
+      "journal": "BMC endocrine disorders",
+      "kept_words": 4030,
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9006550/",
+      "pmcid": "PMC9006550",
+      "publisher_prefix": "10.1186",
+      "topic": "type-2-diabetes",
+      "why": "lowest kept share (44%)"
+    },
+    {
+      "bucket": "review",
+      "journal": "Frontiers in pharmacology",
+      "kept_words": 5749,
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6587894/",
+      "pmcid": "PMC6587894",
+      "publisher_prefix": "10.3389",
+      "topic": "fatty-liver-disease",
+      "why": "lowest kept share (44%)"
+    },
+    {
+      "bucket": "meta-analysis-or-systematic-review",
+      "journal": "Lipids in health and disease",
+      "kept_words": 2660,
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5563043/",
+      "pmcid": "PMC5563043",
+      "publisher_prefix": "10.1186",
+      "topic": "type-2-diabetes",
+      "why": "lowest kept share (45%)"
+    }
+  ],
+  "seed": 2026
+}
