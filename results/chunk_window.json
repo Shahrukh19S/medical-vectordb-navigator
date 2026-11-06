@@ -1,0 +1,13 @@
+{
+  "rule": "expected = probe chunks / probe kept words x corpus kept words; window = expected +- 25 percent",
+  "probe_articles": 10,
+  "probe_chunks": 186,
+  "probe_kept_words": 33690,
+  "corpus_kept_words": 2255452,
+  "expected_total": 12452,
+  "window": [
+    9339,
+    15566
+  ],
+  "token_window_pieces_on_probe": 0
+}

@@ -1,0 +1,108 @@
+{
+  "seed": 2026,
+  "rule": "see navigator/chunks/edges.py (applied in order; probe articles and repeats skipped)",
+  "excluded_probe": [
+    "PMC13353020",
+    "PMC5841322",
+    "PMC9441565",
+    "PMC4813227",
+    "PMC6204249",
+    "PMC3695948",
+    "PMC9167070",
+    "PMC11115458",
+    "PMC9630190",
+    "PMC2937311"
+  ],
+  "entries": [
+    {
+      "criterion": "longest block",
+      "pmcid": "PMC10667098",
+      "value": 3205,
+      "unit": "tokens"
+    },
+    {
+      "criterion": "longest title",
+      "pmcid": "PMC9285982",
+      "value": 74,
+      "unit": "tokens"
+    },
+    {
+      "criterion": "deepest section path",
+      "pmcid": "PMC11591712",
+      "value": 5,
+      "unit": "levels"
+    },
+    {
+      "criterion": "most sub-sections in one top-level section",
+      "pmcid": "PMC11594133",
+      "value": 34,
+      "unit": "sub-sections"
+    },
+    {
+      "criterion": "longest sentence",
+      "pmcid": "PMC9373759",
+      "value": 418,
+      "unit": "words"
+    },
+    {
+      "criterion": "line break inside a paragraph",
+      "pmcid": "PMC11243086",
+      "value": null,
+      "unit": null
+    },
+    {
+      "criterion": "line break inside a paragraph",
+      "pmcid": "PMC4619293",
+      "value": null,
+      "unit": null
+    },
+    {
+      "criterion": "line break inside a paragraph",
+      "pmcid": "PMC8068793",
+      "value": null,
+      "unit": null
+    },
+    {
+      "criterion": "line break inside a paragraph",
+      "pmcid": "PMC11183959",
+      "value": null,
+      "unit": null
+    },
+    {
+      "criterion": "line break inside a paragraph",
+      "pmcid": "PMC12688643",
+      "value": null,
+      "unit": null
+    },
+    {
+      "criterion": "lowest kept share",
+      "pmcid": "PMC9381877",
+      "value": null,
+      "unit": null
+    },
+    {
+      "criterion": "lowest kept share",
+      "pmcid": "PMC12647100",
+      "value": null,
+      "unit": null
+    },
+    {
+      "criterion": "lowest kept share",
+      "pmcid": "PMC9006550",
+      "value": null,
+      "unit": null
+    },
+    {
+      "criterion": "lowest kept share",
+      "pmcid": "PMC6587894",
+      "value": null,
+      "unit": null
+    },
+    {
+      "criterion": "lowest kept share",
+      "pmcid": "PMC5563043",
+      "value": null,
+      "unit": null
+    }
+  ]
+}

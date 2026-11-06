@@ -1,0 +1,186 @@
+{
+  "entries": [
+    {
+      "id": "20c9d91278af9e7ea47f557889356112",
+      "order": 24,
+      "pmcid": "PMC11225442",
+      "why": "seeded (2026)"
+    },
+    {
+      "id": "951a5d21b24d9d88080d6ea2bc21fe75",
+      "order": 24,
+      "pmcid": "PMC13013056",
+      "why": "seeded (2026)"
+    },
+    {
+      "id": "ce3163190388fadbe1c999b042d9db12",
+      "order": 15,
+      "pmcid": "PMC4046086",
+      "why": "seeded (2026)"
+    },
+    {
+      "id": "eed36a3fa9ff8eb8a3dafab825a4ea59",
+      "order": 18,
+      "pmcid": "PMC9695465",
+      "why": "seeded (2026)"
+    },
+    {
+      "id": "8a038544967c70cc118e62c8fbe3d03c",
+      "order": 14,
+      "pmcid": "PMC4359432",
+      "why": "seeded (2026)"
+    },
+    {
+      "id": "cf100a0ba994513c8b98d881f4c961e3",
+      "order": 7,
+      "pmcid": "PMC6587894",
+      "why": "seeded (2026)"
+    },
+    {
+      "id": "86995d69c8a79fc5222c2dc1e796b49c",
+      "order": 0,
+      "pmcid": "PMC9072665",
+      "why": "seeded (2026)"
+    },
+    {
+      "id": "08f686859b21e9d4dbc9c4381264ae5f",
+      "order": 39,
+      "pmcid": "PMC11061375",
+      "why": "seeded (2026)"
+    },
+    {
+      "id": "91d295a7553db562648fe2a3ca03959b",
+      "order": 2,
+      "pmcid": "PMC9214191",
+      "why": "seeded (2026)"
+    },
+    {
+      "id": "b8829cbe63e5413d73d2055e46c11a20",
+      "order": 3,
+      "pmcid": "PMC12194742",
+      "why": "seeded (2026)"
+    },
+    {
+      "id": "c4aa77b080bbf252522145cb7d198b6a",
+      "order": 9,
+      "pmcid": "PMC9301524",
+      "why": "seeded (2026)"
+    },
+    {
+      "id": "c1234af4a9657201c3b1bc43aff79223",
+      "order": 3,
+      "pmcid": "PMC5851426",
+      "why": "seeded (2026)"
+    },
+    {
+      "id": "a3003ebeac55f9a8660f41f01d39b706",
+      "order": 14,
+      "pmcid": "PMC6093015",
+      "why": "seeded (2026)"
+    },
+    {
+      "id": "8892cdc775ddf9c9825f9a4177ac2b48",
+      "order": 0,
+      "pmcid": "PMC5187472",
+      "why": "seeded (2026)"
+    },
+    {
+      "id": "b7f10e688ad0333430b5dc73c1c43c3f",
+      "order": 31,
+      "pmcid": "PMC13707472",
+      "why": "seeded (2026)"
+    },
+    {
+      "id": "a3438673b0ec271dfe196082661ba380",
+      "order": 10,
+      "pmcid": "PMC8235473",
+      "why": "seeded (2026)"
+    },
+    {
+      "id": "969871aa817eb0c8946c2094ae721234",
+      "order": 6,
+      "pmcid": "PMC5439678",
+      "why": "seeded (2026)"
+    },
+    {
+      "id": "90df1995eecb6468ad7cf0c3d7f55f16",
+      "order": 12,
+      "pmcid": "PMC5053538",
+      "why": "seeded (2026)"
+    },
+    {
+      "id": "a17264732d57295f5bff7f1ca59d0e2d",
+      "order": 8,
+      "pmcid": "PMC8878859",
+      "why": "seeded (2026)"
+    },
+    {
+      "id": "e07a97a3373786a8ef6192bab00dfa0d",
+      "order": 11,
+      "pmcid": "PMC7792600",
+      "why": "seeded (2026)"
+    },
+    {
+      "id": "d5da6d0464532ca95f055b84f12af7c6",
+      "order": 1,
+      "pmcid": "PMC3511464",
+      "why": "flag: under 32 tokens"
+    },
+    {
+      "id": "cb27ec54191130a8dae2f46312d00eac",
+      "order": 10,
+      "pmcid": "PMC2705824",
+      "why": "flag: digit or symbol heavy"
+    },
+    {
+      "id": "84e418101d38d6e478b09fb15870dbed",
+      "order": 9,
+      "pmcid": "PMC2937311",
+      "why": "flag: starts mid-sentence"
+    },
+    {
+      "id": "756238a10714fc5ec8eb40f79b87e2ba",
+      "order": 6,
+      "pmcid": "PMC6683046",
+      "why": "flag: has a whole-word cut"
+    },
+    {
+      "id": "cf662efd23cecd21859c2bae187881af",
+      "order": 6,
+      "pmcid": "PMC1858708",
+      "why": "flag: starts inside a paragraph"
+    },
+    {
+      "id": "dbe48f0ebd48a79f8dd00116d483c486",
+      "order": 11,
+      "pmcid": "PMC1858708",
+      "why": "flag: starts inside a paragraph"
+    },
+    {
+      "id": "42d6b509de4a615ff9b448fafe3a2543",
+      "order": 12,
+      "pmcid": "PMC1858708",
+      "why": "flag: starts inside a paragraph"
+    },
+    {
+      "id": "091062a0e42e3e8fee6eefd6b8b5380b",
+      "order": 8,
+      "pmcid": "PMC2948428",
+      "why": "flag: label: +N more"
+    },
+    {
+      "id": "51505ff1532724152be0ed8590e2a19e",
+      "order": 16,
+      "pmcid": "PMC11591712",
+      "why": "flag: label: no section line"
+    },
+    {
+      "id": "146ea16c5a9d8b4bf226d5e5c7cd8056",
+      "order": 0,
+      "pmcid": "PMC6982778",
+      "why": "flag: label: cut title"
+    }
+  ],
+  "rule": "see navigator/chunks/audit.py",
+  "seed": 2026
+}

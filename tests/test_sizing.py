@@ -27,3 +27,9 @@ def test_table_has_one_row_per_candidate_size():
     assert [r["dimensions"] for r in rows] == list(sizing.CANDIDATE_DIMENSIONS)
     # Bigger vectors cost more: storage grows with dimension.
     assert rows[0]["storage_gb"] < rows[1]["storage_gb"] < rows[2]["storage_gb"]
+
+
+def test_measured_sizes_pass_through_to_every_row():
+    rows = sizing.fit_table(chunks=100, text_bytes=1_000, metadata_bytes=200, id_bytes=32)
+    assert [r["record_bytes"] for r in rows] == [32 + 200 + 1_000 + d * 4 for d in sizing.CANDIDATE_DIMENSIONS]
+    assert rows != sizing.fit_table(chunks=100)  # the estimates are no longer used

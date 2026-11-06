@@ -1,0 +1,418 @@
+{
+  "probe_set": {
+    "source": "text_audit_set.json",
+    "pmcids": [
+      "PMC13353020",
+      "PMC5841322",
+      "PMC9441565",
+      "PMC4813227",
+      "PMC6204249",
+      "PMC3695948",
+      "PMC9167070",
+      "PMC11115458",
+      "PMC9630190",
+      "PMC2937311"
+    ]
+  },
+  "versions": {
+    "tokenizers": "0.23.3",
+    "transformers": "5.22.2"
+  },
+  "body_tokens": 384,
+  "models": {
+    "medcpt-article": {
+      "repo_id": "ncbi/MedCPT-Article-Encoder",
+      "revision": "d05a736da4bb84ee4057b7f7999485be6ed85465",
+      "role": "embedding",
+      "input_form": "pair",
+      "limit": 512,
+      "limit_source": "config.json max_position_embeddings, model card (model card usage code passes max_length=512)",
+      "binds": true,
+      "vocab_size": 30522,
+      "vocab_hash": "a13f7d9f01081261",
+      "special_tokens": {
+        "single": 2,
+        "pair": 3
+      }
+    },
+    "bge-small": {
+      "repo_id": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "role": "embedding",
+      "input_form": "single",
+      "limit": 512,
+      "limit_source": "config.json max_position_embeddings, tokenizer_config.json model_max_length, sentence_bert_config.json max_seq_length",
+      "binds": true,
+      "vocab_size": 30522,
+      "vocab_hash": "bd59c6d0c5e87e7f",
+      "special_tokens": {
+        "single": 2,
+        "pair": 3
+      }
+    },
+    "bge-m3": {
+      "repo_id": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "role": "embedding",
+      "input_form": "single",
+      "limit": 8192,
+      "limit_source": "config.json max_position_embeddings, tokenizer_config.json model_max_length, sentence_bert_config.json max_seq_length",
+      "binds": false,
+      "vocab_size": 250002,
+      "vocab_hash": "06d9b09d696c8145",
+      "special_tokens": {
+        "single": 2,
+        "pair": 4
+      }
+    },
+    "medcpt-cross": {
+      "repo_id": "ncbi/MedCPT-Cross-Encoder",
+      "revision": "71caf65d4927987813984f54c284405a13fcca49",
+      "role": "reranker",
+      "input_form": "query_pair",
+      "limit": 512,
+      "limit_source": "config.json max_position_embeddings, model card (model card usage code passes max_length=512)",
+      "binds": true,
+      "vocab_size": 30522,
+      "vocab_hash": "a13f7d9f01081261",
+      "special_tokens": {
+        "single": 2,
+        "pair": 3
+      }
+    },
+    "minilm-cross": {
+      "repo_id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+      "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+      "role": "reranker",
+      "input_form": "query_pair",
+      "limit": 512,
+      "limit_source": "config.json max_position_embeddings, tokenizer_config.json model_max_length",
+      "binds": true,
+      "vocab_size": 30522,
+      "vocab_hash": "bd59c6d0c5e87e7f",
+      "special_tokens": {
+        "single": 2,
+        "pair": 3
+      }
+    }
+  },
+  "binding": [
+    "medcpt-article",
+    "bge-small",
+    "medcpt-cross",
+    "minilm-cross"
+  ],
+  "vocabulary_groups": [
+    {
+      "models": [
+        "medcpt-article",
+        "medcpt-cross"
+      ],
+      "vocab_hash": "a13f7d9f01081261",
+      "identical_counts": true
+    },
+    {
+      "models": [
+        "bge-small",
+        "minilm-cross"
+      ],
+      "vocab_hash": "bd59c6d0c5e87e7f",
+      "identical_counts": true
+    },
+    {
+      "models": [
+        "bge-m3"
+      ],
+      "vocab_hash": "06d9b09d696c8145",
+      "identical_counts": true
+    }
+  ],
+  "summary": {
+    "words": 33690,
+    "blocks": 307,
+    "sections": 55,
+    "tokens_per_word": {
+      "medcpt-article": 1.2991,
+      "bge-small": 1.5262,
+      "bge-m3": 1.6436,
+      "medcpt-cross": 1.2991,
+      "minilm-cross": 1.5262
+    },
+    "rule_tokens": 51421,
+    "rule_tokens_per_word": 1.5263,
+    "block_highest": {
+      "bge-small": 303,
+      "minilm-cross": 303,
+      "medcpt-article": 11,
+      "medcpt-cross": 11
+    },
+    "section_highest": {
+      "bge-small": 55,
+      "minilm-cross": 55
+    },
+    "sections_over_body_budget": 43,
+    "longest_block_rule_tokens": 674
+  },
+  "timing": {
+    "seconds_per_model": {
+      "medcpt-article": 0.099,
+      "bge-small": 0.102,
+      "bge-m3": 0.124,
+      "medcpt-cross": 0.101,
+      "minilm-cross": 0.103
+    },
+    "seconds_one_pass_all_models": 0.529,
+    "corpus_words": 2255452,
+    "estimated_full_run_seconds_two_passes": 70.9
+  },
+  "per_article": [
+    {
+      "pmcid": "PMC13353020",
+      "blocks": 42,
+      "sections": 6,
+      "words": 3820,
+      "tokens": {
+        "medcpt-article": 4754,
+        "bge-small": 5132,
+        "bge-m3": 5886,
+        "medcpt-cross": 4754,
+        "minilm-cross": 5132
+      },
+      "rule_tokens": 5134,
+      "longest_block_rule_tokens": 473,
+      "sections_over_body_budget": 4,
+      "block_highest": {
+        "bge-small": 40,
+        "minilm-cross": 40,
+        "medcpt-article": 8,
+        "medcpt-cross": 8
+      },
+      "section_highest": {
+        "bge-small": 6,
+        "minilm-cross": 6
+      }
+    },
+    {
+      "pmcid": "PMC5841322",
+      "blocks": 27,
+      "sections": 5,
+      "words": 2871,
+      "tokens": {
+        "medcpt-article": 3819,
+        "bge-small": 4846,
+        "bge-m3": 5159,
+        "medcpt-cross": 3819,
+        "minilm-cross": 4846
+      },
+      "rule_tokens": 4846,
+      "longest_block_rule_tokens": 350,
+      "sections_over_body_budget": 4,
+      "block_highest": {
+        "bge-small": 27,
+        "minilm-cross": 27
+      },
+      "section_highest": {
+        "bge-small": 5,
+        "minilm-cross": 5
+      }
+    },
+    {
+      "pmcid": "PMC9441565",
+      "blocks": 26,
+      "sections": 5,
+      "words": 3236,
+      "tokens": {
+        "medcpt-article": 4316,
+        "bge-small": 5150,
+        "bge-m3": 5447,
+        "medcpt-cross": 4316,
+        "minilm-cross": 5150
+      },
+      "rule_tokens": 5150,
+      "longest_block_rule_tokens": 481,
+      "sections_over_body_budget": 5,
+      "block_highest": {
+        "bge-small": 26,
+        "minilm-cross": 26
+      },
+      "section_highest": {
+        "bge-small": 5,
+        "minilm-cross": 5
+      }
+    },
+    {
+      "pmcid": "PMC4813227",
+      "blocks": 30,
+      "sections": 7,
+      "words": 4419,
+      "tokens": {
+        "medcpt-article": 5282,
+        "bge-small": 6370,
+        "bge-m3": 6933,
+        "medcpt-cross": 5282,
+        "minilm-cross": 6370
+      },
+      "rule_tokens": 6371,
+      "longest_block_rule_tokens": 548,
+      "sections_over_body_budget": 5,
+      "block_highest": {
+        "bge-small": 29,
+        "minilm-cross": 29,
+        "medcpt-article": 1,
+        "medcpt-cross": 1
+      },
+      "section_highest": {
+        "bge-small": 7,
+        "minilm-cross": 7
+      }
+    },
+    {
+      "pmcid": "PMC6204249",
+      "blocks": 10,
+      "sections": 1,
+      "words": 1568,
+      "tokens": {
+        "medcpt-article": 1895,
+        "bge-small": 2255,
+        "bge-m3": 2495,
+        "medcpt-cross": 1895,
+        "minilm-cross": 2255
+      },
+      "rule_tokens": 2255,
+      "longest_block_rule_tokens": 344,
+      "sections_over_body_budget": 1,
+      "block_highest": {
+        "bge-small": 10,
+        "minilm-cross": 10
+      },
+      "section_highest": {
+        "bge-small": 1,
+        "minilm-cross": 1
+      }
+    },
+    {
+      "pmcid": "PMC3695948",
+      "blocks": 25,
+      "sections": 5,
+      "words": 2760,
+      "tokens": {
+        "medcpt-article": 4090,
+        "bge-small": 4613,
+        "bge-m3": 4742,
+        "medcpt-cross": 4090,
+        "minilm-cross": 4613
+      },
+      "rule_tokens": 4613,
+      "longest_block_rule_tokens": 383,
+      "sections_over_body_budget": 5,
+      "block_highest": {
+        "bge-small": 25,
+        "minilm-cross": 25,
+        "medcpt-article": 1,
+        "medcpt-cross": 1
+      },
+      "section_highest": {
+        "bge-small": 5,
+        "minilm-cross": 5
+      }
+    },
+    {
+      "pmcid": "PMC9167070",
+      "blocks": 35,
+      "sections": 4,
+      "words": 3140,
+      "tokens": {
+        "medcpt-article": 4050,
+        "bge-small": 4581,
+        "bge-m3": 4895,
+        "medcpt-cross": 4050,
+        "minilm-cross": 4581
+      },
+      "rule_tokens": 4581,
+      "longest_block_rule_tokens": 398,
+      "sections_over_body_budget": 3,
+      "block_highest": {
+        "bge-small": 35,
+        "minilm-cross": 35
+      },
+      "section_highest": {
+        "bge-small": 4,
+        "minilm-cross": 4
+      }
+    },
+    {
+      "pmcid": "PMC11115458",
+      "blocks": 40,
+      "sections": 5,
+      "words": 4170,
+      "tokens": {
+        "medcpt-article": 5699,
+        "bge-small": 6596,
+        "bge-m3": 6944,
+        "medcpt-cross": 5699,
+        "minilm-cross": 6596
+      },
+      "rule_tokens": 6596,
+      "longest_block_rule_tokens": 658,
+      "sections_over_body_budget": 5,
+      "block_highest": {
+        "bge-small": 40,
+        "minilm-cross": 40
+      },
+      "section_highest": {
+        "bge-small": 5,
+        "minilm-cross": 5
+      }
+    },
+    {
+      "pmcid": "PMC9630190",
+      "blocks": 34,
+      "sections": 8,
+      "words": 4470,
+      "tokens": {
+        "medcpt-article": 5821,
+        "bge-small": 6999,
+        "bge-m3": 7567,
+        "medcpt-cross": 5821,
+        "minilm-cross": 6999
+      },
+      "rule_tokens": 7000,
+      "longest_block_rule_tokens": 674,
+      "sections_over_body_budget": 6,
+      "block_highest": {
+        "bge-small": 33,
+        "minilm-cross": 33,
+        "medcpt-article": 1,
+        "medcpt-cross": 1
+      },
+      "section_highest": {
+        "bge-small": 8,
+        "minilm-cross": 8
+      }
+    },
+    {
+      "pmcid": "PMC2937311",
+      "blocks": 38,
+      "sections": 9,
+      "words": 3236,
+      "tokens": {
+        "medcpt-article": 4041,
+        "bge-small": 4875,
+        "bge-m3": 5306,
+        "medcpt-cross": 4041,
+        "minilm-cross": 4875
+      },
+      "rule_tokens": 4875,
+      "longest_block_rule_tokens": 485,
+      "sections_over_body_budget": 5,
+      "block_highest": {
+        "bge-small": 38,
+        "minilm-cross": 38
+      },
+      "section_highest": {
+        "bge-small": 9,
+        "minilm-cross": 9
+      }
+    }
+  ]
+}

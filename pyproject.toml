@@ -6,6 +6,7 @@ requires-python = ">=3.13"
 dependencies = [
     "pinecone>=10.2.0",
     "python-dotenv>=1.2.4",
+    "transformers>=5.22.2",
 ]
 
 [dependency-groups]

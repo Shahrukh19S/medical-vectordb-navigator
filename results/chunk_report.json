@@ -1,0 +1,334 @@
+{
+  "articles": 500,
+  "blocks_over_budget": 1401,
+  "body_tokens_counting_rule": {
+    "max": 384,
+    "mean": 282.5,
+    "median": 304.0,
+    "min": 13
+  },
+  "chunks": 12364,
+  "chunks_by_bucket": {
+    "meta-analysis-or-systematic-review": 1867,
+    "other-research-article": 4581,
+    "randomized-controlled-trial": 1753,
+    "review": 3873,
+    "unspecified": 290
+  },
+  "chunks_by_topic": {
+    "fatty-liver-disease": 6551,
+    "type-2-diabetes": 5813
+  },
+  "chunks_per_article": {
+    "max": 114,
+    "mean": 24.7,
+    "median": 22.0,
+    "min": 4
+  },
+  "chunks_with_token_window_piece": {
+    "count": 19,
+    "share": 0.00154,
+    "stop_above": 0.02
+  },
+  "cuts_inside_a_block": 1827,
+  "flags": {
+    "digit or symbol heavy": {
+      "count": 71,
+      "first": [
+        "cb27ec54191130a8dae2f46312d00eac",
+        "2ad9b0cd9638596358447e6b473dceff",
+        "1055f54a7f030aaef7bd81d734dfd0df",
+        "fb03be088a52e60339d817aaddd5577d",
+        "87da847496808a8162291c84e8a90270"
+      ]
+    },
+    "has a whole-word cut": {
+      "count": 19,
+      "first": [
+        "756238a10714fc5ec8eb40f79b87e2ba",
+        "4e083fccde4ef809cc599f426c6d4ddb",
+        "56d21745acf4ba4cf056278e3e4ffd6d",
+        "afc54584f70ab08cfc925e274b77e15c",
+        "6a31dc7a8bcea3a1211ed8fda8f8012e"
+      ]
+    },
+    "label: +N more": {
+      "count": 908,
+      "first": [
+        "091062a0e42e3e8fee6eefd6b8b5380b",
+        "7a83ba1c4c6371e93575fa83e4238d48",
+        "ec518c280d2551fd44a59e8adb1aede0",
+        "c3c017293644b7eb6adeed0063161f0b",
+        "8e1e5fc46533f81529cbcd148e3c6708"
+      ]
+    },
+    "label: cut title": {
+      "count": 44,
+      "first": [
+        "146ea16c5a9d8b4bf226d5e5c7cd8056",
+        "c569fb8947c599ab475fe14ec9a7449a",
+        "750d082bec2712e25a7a7ef5de8c49e2",
+        "679659f6447b4cbafb23533d4f76e9a6",
+        "5c5bf6c070a7ff5426bd4adc649c3d6e"
+      ]
+    },
+    "label: no section line": {
+      "count": 150,
+      "first": [
+        "51505ff1532724152be0ed8590e2a19e",
+        "706e1f1dde3399266089d1ca7a575526",
+        "f3b3a2da29455cb20892c195b9fa541c",
+        "fea7912875a2a42a450223eea0f86910",
+        "23dc8ca425faf2dc679aed926b035fde"
+      ]
+    },
+    "starts inside a paragraph": {
+      "count": 1827,
+      "first": [
+        "cf662efd23cecd21859c2bae187881af",
+        "dbe48f0ebd48a79f8dd00116d483c486",
+        "42d6b509de4a615ff9b448fafe3a2543",
+        "e296ebea2984517a3bd7aab27d081dd7",
+        "221a681a3c6b57aecb87eb43d00c1ef3"
+      ]
+    },
+    "starts mid-sentence": {
+      "count": 37,
+      "first": [
+        "84e418101d38d6e478b09fb15870dbed",
+        "8b86ae2febb9715396fc0eb9a62595b6",
+        "9044bb63708cb8405c501f99924495b1",
+        "1687f4c2e086bdf9fba0419528cd2292",
+        "66997c4fd92d694bbff8e4d1941d3ea8"
+      ]
+    },
+    "thresholds": {
+      "digit_or_symbol_share": 0.35,
+      "short_tokens": 32
+    },
+    "under 32 tokens": {
+      "count": 34,
+      "first": [
+        "d5da6d0464532ca95f055b84f12af7c6",
+        "a4f9da9f821153a25535f5678adf1d56",
+        "baec730f10f714a539a1bef1427fc7d9",
+        "2501a4515ae9096008963bd1f7571651",
+        "32c4e5be633ebbb6ce1ee38e3e58d66b"
+      ]
+    }
+  },
+  "frozen": {
+    "chunks_jsonl_sha256": "81fc548f389d27cde74117029b3d05fe988499afcfeeae8aa8bb778b6c03c96d",
+    "fingerprint": "8e6f4001160a48f84651b029753c74a0a2942c5e562ee8e66ece578f19e3377d",
+    "settings_sha256": "6fd5e8e5b733b2688478d59ea2427f3b6ad8a4672fd3e95454bc891814971bba"
+  },
+  "header_tokens_counting_rule": {
+    "max": 62,
+    "mean": 36.5,
+    "median": 35.0,
+    "min": 7
+  },
+  "headers": {
+    "cut_titles": 44,
+    "share": 0.0916,
+    "shortened": 1132
+  },
+  "highest_body_count_by_tokenizer": {
+    "bge-small": 12291,
+    "medcpt-article": 121,
+    "medcpt-cross": 121,
+    "minilm-cross": 12291
+  },
+  "input_string": "header, blank line, body (the single text and the reranker passage); MedCPT gets [header, body]",
+  "join_adds_tokens_per_tokenizer": {
+    "bge-m3": 0,
+    "bge-small": 0,
+    "medcpt-article": 0,
+    "medcpt-cross": 0,
+    "minilm-cross": 0
+  },
+  "limits": {
+    "bge-m3": {
+      "binds": false,
+      "limit": 8192,
+      "source": "config.json max_position_embeddings, tokenizer_config.json model_max_length, sentence_bert_config.json max_seq_length",
+      "specials": {
+        "pair": 4,
+        "single": 2
+      }
+    },
+    "bge-small": {
+      "binds": true,
+      "limit": 512,
+      "source": "config.json max_position_embeddings, tokenizer_config.json model_max_length, sentence_bert_config.json max_seq_length",
+      "specials": {
+        "pair": 3,
+        "single": 2
+      }
+    },
+    "medcpt-article": {
+      "binds": true,
+      "limit": 512,
+      "source": "config.json max_position_embeddings, model card (model card usage code passes max_length=512)",
+      "specials": {
+        "pair": 3,
+        "single": 2
+      }
+    },
+    "medcpt-cross": {
+      "binds": true,
+      "limit": 512,
+      "source": "config.json max_position_embeddings, model card (model card usage code passes max_length=512)",
+      "specials": {
+        "pair": 3,
+        "single": 2
+      }
+    },
+    "minilm-cross": {
+      "binds": true,
+      "limit": 512,
+      "source": "config.json max_position_embeddings, tokenizer_config.json model_max_length",
+      "specials": {
+        "pair": 3,
+        "single": 2
+      }
+    }
+  },
+  "over_own_limit_per_model": {
+    "bge-m3": 0,
+    "bge-small": 0,
+    "medcpt-article": 0,
+    "medcpt-cross": 0,
+    "minilm-cross": 0
+  },
+  "pieces": {
+    "block": 17826,
+    "line": 182,
+    "sentence": 16849,
+    "window": 19
+  },
+  "real_input_tokens_per_model": {
+    "bge-m3": {
+      "max": 558,
+      "mean": 355.6,
+      "median": 377.0,
+      "min": 41
+    },
+    "bge-small": {
+      "max": 448,
+      "mean": 321.0,
+      "median": 343.0,
+      "min": 35
+    },
+    "medcpt-article": {
+      "max": 431,
+      "mean": 277.4,
+      "median": 294.0,
+      "min": 31
+    },
+    "medcpt-cross": {
+      "max": 492,
+      "mean": 338.4,
+      "median": 355.0,
+      "min": 92
+    },
+    "minilm-cross": {
+      "max": 510,
+      "mean": 383.0,
+      "median": 405.0,
+      "min": 97
+    }
+  },
+  "repeated_bodies": 0,
+  "short_chunks": {
+    "section_tails": 148,
+    "under_short_tokens": 212,
+    "whole_sections": 32
+  },
+  "sizing": {
+    "id_bytes": 32,
+    "largest_metadata_within_limit": true,
+    "largest_record_bytes": {
+      "384": 4856,
+      "768": 6392,
+      "1024": 7416
+    },
+    "metadata_bytes": {
+      "max": 753,
+      "mean": 439.7,
+      "median": 433.0,
+      "min": 276
+    },
+    "metadata_fields": [
+      "pmcid",
+      "pmid",
+      "doi",
+      "title",
+      "journal",
+      "year",
+      "topic",
+      "bucket",
+      "licence_family",
+      "licence_version",
+      "path",
+      "order"
+    ],
+    "metadata_limit_bytes": 40960,
+    "rows_at_mean_sizes": [
+      {
+        "chunks": 12364,
+        "dimensions": 384,
+        "record_bytes": 3436,
+        "storage_gb": 0.042482704,
+        "storage_share_of_starter": 0.021241352,
+        "write_share_of_month": 0.0212415,
+        "write_units_full_ingest": 42483,
+        "write_units_reingest": 84966
+      },
+      {
+        "chunks": 12364,
+        "dimensions": 768,
+        "record_bytes": 4972,
+        "storage_gb": 0.061473808,
+        "storage_share_of_starter": 0.030736904,
+        "write_share_of_month": 0.030737,
+        "write_units_full_ingest": 61474,
+        "write_units_reingest": 122948
+      },
+      {
+        "chunks": 12364,
+        "dimensions": 1024,
+        "record_bytes": 5996,
+        "storage_gb": 0.074134544,
+        "storage_share_of_starter": 0.037067272,
+        "write_share_of_month": 0.0370675,
+        "write_units_full_ingest": 74135,
+        "write_units_reingest": 148270
+      }
+    ],
+    "sparse_values": "not counted (a keyword vector, if the index adds one, is sized at indexing)",
+    "status": "INFERRED from measured chunk sizes; the metadata field list is an assumption until indexing",
+    "text_bytes": {
+      "max": 2535,
+      "mean": 1428.3,
+      "median": 1484.5,
+      "min": 173
+    }
+  },
+  "smallest_headroom_per_model": {
+    "bge-m3": 7634,
+    "bge-small": 64,
+    "medcpt-article": 81,
+    "medcpt-cross": 20,
+    "minilm-cross": 2
+  },
+  "window": {
+    "allowed": [
+      9339,
+      15566
+    ],
+    "expected": 12452,
+    "total_inside": true,
+    "total_vs_expected_percent": -0.71
+  }
+}

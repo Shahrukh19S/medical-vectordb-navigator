@@ -1,0 +1,54 @@
+{
+  "articles": 15,
+  "chunks": 582,
+  "all checks passed": true,
+  "cut paths reached": {
+    "whole block": 646,
+    "cut at lines": 87,
+    "cut at sentences": 1203,
+    "cut at a token window": 10,
+    "cut inside a block": 145,
+    "short section tail": 6,
+    "short whole section": 1,
+    "shortened header": 185,
+    "cut title": 22,
+    "repeated body": 0
+  },
+  "cut paths never reached": [
+    "repeated body"
+  ],
+  "smallest headroom under each limit": {
+    "medcpt-article": 93,
+    "bge-small": 64,
+    "bge-m3": 7670,
+    "medcpt-cross": 32,
+    "minilm-cross": 2
+  },
+  "tally": {
+    "block": 646,
+    "blocks cut at a token window": 4,
+    "blocks cut at sentences": 94,
+    "blocks over the budget": 97,
+    "chunks": 582,
+    "chunks with a token-window piece": 10,
+    "cut titles": 22,
+    "cuts inside a block": 145,
+    "highest body count: bge-small": 578,
+    "highest body count: medcpt-article": 8,
+    "highest body count: medcpt-cross": 8,
+    "highest body count: minilm-cross": 578,
+    "join adds tokens: bge-m3": 0,
+    "join adds tokens: bge-small": 0,
+    "join adds tokens: medcpt-article": 0,
+    "join adds tokens: medcpt-cross": 0,
+    "join adds tokens: minilm-cross": 0,
+    "line": 87,
+    "repeated bodies": 0,
+    "sections": 98,
+    "sentence": 1203,
+    "short chunks: a section tail": 6,
+    "short chunks: a whole section": 1,
+    "shortened headers": 185,
+    "window": 10
+  }
+}

@@ -83,9 +83,15 @@ def fit_row(dimensions: int, chunks: int = DEFAULT_CHUNKS, **record_kwargs: int)
     )
 
 
-def fit_table(chunks: int = DEFAULT_CHUNKS, dimensions: tuple[int, ...] = CANDIDATE_DIMENSIONS) -> list[dict]:
-    """Return the fit table as plain dicts (ready for a JSON run record), one row per vector size."""
-    return [asdict(fit_row(d, chunks)) for d in dimensions]
+def fit_table(
+    chunks: int = DEFAULT_CHUNKS, dimensions: tuple[int, ...] = CANDIDATE_DIMENSIONS, **record_kwargs: int
+) -> list[dict]:
+    """Return the fit table as plain dicts (ready for a JSON run record), one row per vector size.
+
+    `record_kwargs` (text_bytes, metadata_bytes, id_bytes, sparse_values) pass through to every row, so the
+    table can be re-run with the measured sizes of the real corpus instead of the estimates above.
+    """
+    return [asdict(fit_row(d, chunks, **record_kwargs)) for d in dimensions]
 
 
 if __name__ == "__main__":
