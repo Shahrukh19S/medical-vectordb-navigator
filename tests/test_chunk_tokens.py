@@ -88,3 +88,39 @@ def test_a_section_over_the_body_budget_is_counted():
     article = {"pmcid": "P", "blocks": [{"path": "Results", "text": "x"}, {"path": "Results > A", "text": "y"}]}
     r = probe_article(article, {"m": lambda t: BODY_TOKENS // 2 + 1}, binding=["m"])
     assert r["sections_over_body_budget"] == 1
+
+
+# ---- the probe record goes through the shared writer ------------------------------------------------------------
+def test_the_probe_record_is_written_lf_only_and_never_replaced_silently(tmp_path):
+    import pytest
+
+    from navigator.chunks.probe import write_report
+    from navigator.records import RecordError
+
+    path = tmp_path / "chunk_probe.json"
+    write_report({"summary": {"words": 3}, "nested": [1, 2]}, path)
+    assert 13 not in path.read_bytes()  # no carriage return, on Windows too
+    with pytest.raises(RecordError, match="already exists"):
+        write_report({"summary": {}}, path)
+
+
+def test_the_probe_record_is_leak_scanned(tmp_path):
+    import pytest
+
+    from navigator.chunks.probe import write_report
+    from navigator.records import RecordError
+
+    with pytest.raises(RecordError):
+        write_report({"where": "C:/Users/someone/data"}, tmp_path / "leaky.json")
+    assert not (tmp_path / "leaky.json").exists()
+
+
+def test_the_new_writer_reproduces_the_committed_probe_record_byte_for_byte(tmp_path):
+    import json
+    import pathlib
+
+    from navigator.chunks.probe import PROBE_FILE, write_report
+
+    committed = pathlib.Path(PROBE_FILE).read_bytes()
+    write_report(json.loads(committed), tmp_path / "again.json")
+    assert (tmp_path / "again.json").read_bytes() == committed

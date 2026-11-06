@@ -38,6 +38,8 @@ from importlib.metadata import version
 # pathlib.Path: report and input locations
 from pathlib import Path
 
+# navigator.records: the shared record writer (leak scan, no overwrite without the flag, LF line ends)
+from navigator import records
 from navigator.chunks import BODY_TOKENS, RESULTS_DIR, SECTION_SEPARATOR
 from navigator.chunks.fetch import snapshot_path
 from navigator.chunks.models import CANDIDATES, binds, read_limit
@@ -194,6 +196,13 @@ def run(articles_file: Path = ARTICLES_FILE, audit_file: Path = AUDIT_SET_FILE) 
     }
 
 
+def write_report(report: dict, path: Path = PROBE_FILE, overwrite: bool = False) -> None:
+    """Write the probe record through the shared writer, like every other record: it leak-scans the text,
+    refuses to replace an existing file without `overwrite`, and writes LF line ends on every platform. The JSON
+    layout (2-space indent, keys in insertion order) is the one the committed record already uses."""
+    records.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", path, overwrite)
+
+
 def main(argv: list[str] | None = None) -> int:
     """Run the probe, write the report (no overwrite without the flag), print the headline numbers."""
     sys.stdout.reconfigure(encoding="utf-8")
@@ -204,7 +213,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"{PROBE_FILE.name} exists; pass --overwrite to replace it")
         return 1
     report = run()
-    PROBE_FILE.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    write_report(report, PROBE_FILE, args.overwrite)
     s, t = report["summary"], report["timing"]
     print(f"probe: {len(report['per_article'])} articles, {s['words']} words, {s['blocks']} blocks")
     for key, m in report["models"].items():
