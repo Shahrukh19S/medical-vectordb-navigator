@@ -1,0 +1,183 @@
+{
+  "chars_per_token": 4,
+  "check_item": "one per run: the last item's source passage, sentences reordered, in its second half",
+  "estimated_tokens": {
+    "r01": 89809,
+    "r02": 85024,
+    "r03": 77328,
+    "r04": 85552,
+    "r05": 82990,
+    "r06": 87687,
+    "r07": 65339,
+    "r08": 77365,
+    "r09": 89860,
+    "r10": 80585,
+    "r11": 84056,
+    "r12": 77091,
+    "r13": 89659,
+    "r14": 88658,
+    "r15": 79818,
+    "r16": 78550,
+    "r17": 72199,
+    "r18": 74581,
+    "r19": 46241
+  },
+  "previous_sha256": "a1edfedad5dab6fe264cf77ab8abfd5aad12bd5e27d4f8913e1a041a1cc0fdd2",
+  "prompt_sha256": "033981040525b3f988b8ca8e4197d243d5552adb278165735df0d4cebf550eaa",
+  "run_token_budget": 90000,
+  "runs": {
+    "r01": [
+      "a5nu3z",
+      "a93fab",
+      "ac397x",
+      "acvw05",
+      "arz51h",
+      "aw61k1"
+    ],
+    "r02": [
+      "b177el",
+      "b1nzej",
+      "b60r1y",
+      "bjf76e",
+      "bsq5s2",
+      "bt7hib"
+    ],
+    "r03": [
+      "c6scsy",
+      "c7nas5",
+      "c8c6db",
+      "c8j9l0",
+      "cbk8f9",
+      "cg7dpt"
+    ],
+    "r04": [
+      "ckpwup",
+      "ctdmzi",
+      "czutpp",
+      "d47r8u",
+      "d5nz7p"
+    ],
+    "r05": [
+      "d87g7k",
+      "damk97",
+      "dfn6rs",
+      "dsksf9",
+      "e2y2ff"
+    ],
+    "r06": [
+      "e551fw",
+      "eqmpi1",
+      "et0v08",
+      "eymu9f",
+      "f0ra3o"
+    ],
+    "r07": [
+      "f608u1",
+      "f69fg0",
+      "fkp6rg",
+      "fr8xlb",
+      "fzctnc",
+      "g0b0w5",
+      "g5k5zt"
+    ],
+    "r08": [
+      "ga0md6",
+      "gjw231",
+      "gkmi93",
+      "go9wa3"
+    ],
+    "r09": [
+      "h4cl8k",
+      "hh5hdb",
+      "hs86sk",
+      "hzrbry",
+      "ib9f97",
+      "imtga4",
+      "iub14f"
+    ],
+    "r10": [
+      "iuelpj",
+      "j2fwtt",
+      "j57wmb",
+      "jbwntd",
+      "jcufha",
+      "jn1gvu",
+      "k3vho3",
+      "kqg1ks",
+      "le1n3q",
+      "lek55z",
+      "lmun02",
+      "lo4f2p"
+    ],
+    "r11": [
+      "m43m2t",
+      "mdzgn8",
+      "mwniui",
+      "n59n5x"
+    ],
+    "r12": [
+      "n6z67c",
+      "o21xx6",
+      "obwfg7",
+      "oji7fe",
+      "oqn6sy",
+      "p7pf1z"
+    ],
+    "r13": [
+      "pdzou7",
+      "peh4e5",
+      "ph3igv",
+      "pztnvb",
+      "q8wh8z",
+      "r1wc54",
+      "r2uxh4"
+    ],
+    "r14": [
+      "sb4i92",
+      "sg6k0f",
+      "so70f6",
+      "syf1rg",
+      "szi99o",
+      "tj4t15",
+      "tsot2o",
+      "tyhd7u",
+      "u1qowb"
+    ],
+    "r15": [
+      "u55xr7",
+      "unryge",
+      "v4ikj0",
+      "vddow2",
+      "vfw1dm",
+      "vhabwd"
+    ],
+    "r16": [
+      "vndo6p",
+      "w5yzla",
+      "w9drvl",
+      "wgmcci",
+      "wkoup1",
+      "woon9q"
+    ],
+    "r17": [
+      "x4yr81",
+      "x5inuw",
+      "xcoz0q",
+      "xfs97c",
+      "xhoumb"
+    ],
+    "r18": [
+      "xn3feb",
+      "xugkee",
+      "xvr0kl",
+      "yar026",
+      "yi0840",
+      "yvf4ob"
+    ],
+    "r19": [
+      "ywvfjp",
+      "z13p5x",
+      "z865yf"
+    ]
+  }
+}

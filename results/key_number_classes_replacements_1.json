@@ -1,0 +1,9 @@
+{
+  "classes": {
+    "rg7ws0": "ANSWER"
+  },
+  "input_sha256": "427104c9bd933db2a82f65c9dec0ee9b604def5cd35fc8e741639f0edcce2271",
+  "output_sha256": "2f629d9e507f4103bb357fa2fb2fb5e5ca030d5a044d5dbda527bd26c239af07",
+  "previous_sha256": "f0f0974e285acf27d0309ab6e83c17676c5e8ad700eb8eb6e1120316fe7baa37",
+  "rule": "ANSWER = the number is what the question asks; INCIDENTAL = a full answer can omit it; unsure -> INCIDENTAL"
+}

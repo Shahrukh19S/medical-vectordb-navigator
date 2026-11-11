@@ -1,0 +1,1748 @@
+{
+  "chunks_fingerprint": "8e6f4001160a48f84651b029753c74a0a2942c5e562ee8e66ece578f19e3377d",
+  "confirm_seal_sha256": "f3157b3d4ce3db0704475c53dba788e636bc6c4830a2a804b155a3b57cdce44f",
+  "count": 45,
+  "fingerprint": "fe095f682fbf6e18b08affcd27a679ccde7cf9b0f207651ca9645554cc2f1da3",
+  "group": "extension",
+  "questions": [
+    {
+      "core": {
+        "end": 1007,
+        "sha256": "dcfe277ffcd3003b196ae1aa2f23d2df7d697323c879402554e4d40efcd6735e",
+        "start": 1003
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "b7538480fde52f8a58a313979fb60618",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s001",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.6364,
+        "overlap_without_terms": 0.6364,
+        "tokens": {
+          "medcpt-cross": 22,
+          "medcpt-query": 22,
+          "minilm-cross": 22
+        }
+      },
+      "pmcid": "PMC11046257",
+      "question": "For studies giving meat intake in servings, how many grams was one serving of processed meat taken to be?",
+      "span": {
+        "end": 1060,
+        "sha256": "a85b02df99d3d1288b1dcd8427d247d40e6d9025c53ba5abbe7b4afc108a6ce8",
+        "start": 856
+      },
+      "status": "UNCHECKED",
+      "stratum": "fatty-liver-disease|meta-analysis-or-systematic-review",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 666,
+        "sha256": "7bbd8ff2479ade6e7f958c3199f6cafbe15fb3219f84171227145dd73f651ade",
+        "start": 650
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "48d229f9920edb110dfa82ddc8208207",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s008",
+      "kept_terms": [
+        "dapagliflozin",
+        "pioglitazone"
+      ],
+      "measures": {
+        "kept_share": 0.2,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.6,
+        "overlap_without_terms": 0.5,
+        "tokens": {
+          "medcpt-cross": 18,
+          "medcpt-query": 18,
+          "minilm-cross": 26
+        }
+      },
+      "pmcid": "PMC13429781",
+      "question": "What was the primary outcome when pooling studies of dapagliflozin plus pioglitazone for type 2 diabetes?",
+      "span": {
+        "end": 769,
+        "sha256": "8c4caf52a50fa2cf294ccfb607f2f1c1fbe7c9bac04709f7df78974d87d75cca",
+        "start": 614
+      },
+      "status": "UNCHECKED",
+      "stratum": "fatty-liver-disease|meta-analysis-or-systematic-review",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 1526,
+        "sha256": "94b73b748cd2aa97c2d0ec9f7a6d7b3767b5a2d1b9784e583af1cf8adb039cad",
+        "start": 1472
+      },
+      "flags": [
+        {
+          "code": "repeats_span_number",
+          "detail": "2",
+          "reading": "fine"
+        }
+      ],
+      "gold_also": [],
+      "gold_main": "54bd6033cb91516148a9d95ca9b93b03",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s011",
+      "kept_terms": [
+        "PEI"
+      ],
+      "measures": {
+        "kept_share": 0.125,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.875,
+        "overlap_without_terms": 0.8571,
+        "tokens": {
+          "medcpt-cross": 14,
+          "medcpt-query": 14,
+          "minilm-cross": 18
+        }
+      },
+      "pmcid": "PMC11096239",
+      "question": "Why is PEI discouraged for hepatocellular carcinoma lesions larger than 2 cm?",
+      "span": {
+        "end": 1527,
+        "sha256": "994625a470ac2201139ed1ca2f966c12da0c31c48c2279507a83faaad8696f98",
+        "start": 1380
+      },
+      "status": "UNCHECKED",
+      "stratum": "fatty-liver-disease|meta-analysis-or-systematic-review",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 1443,
+        "sha256": "2e0998fe9699465721d06f8970a2ddd9917cfb188cfb14b1f58d89ec6068d294",
+        "start": 1435
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "b31f0f5737ce2bc135639543d50e4f62",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s015",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.7,
+        "overlap_without_terms": 0.7,
+        "tokens": {
+          "medcpt-cross": 19,
+          "medcpt-query": 19,
+          "minilm-cross": 26
+        }
+      },
+      "pmcid": "PMC11900571",
+      "question": "What fatty liver index cut-off defined liver steatosis in a study of GDF15 and atherosclerosis?",
+      "span": {
+        "end": 1444,
+        "sha256": "b6bd59d0dfba0b8ec82a9d172fda5acfc7c5e59fafc93faff141e5d30593c0fc",
+        "start": 1404
+      },
+      "status": "UNCHECKED",
+      "stratum": "fatty-liver-disease|other-research-article",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 149,
+        "sha256": "526446a925083932075aeaaacf09df4a6e227c2ef42faf20f076045e4e811a39",
+        "start": 122
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "c4aa77b080bbf252522145cb7d198b6a",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s016",
+      "kept_terms": [
+        "NAFLD"
+      ],
+      "measures": {
+        "kept_share": 0.0833,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.75,
+        "overlap_without_terms": 0.7273,
+        "tokens": {
+          "medcpt-cross": 23,
+          "medcpt-query": 23,
+          "minilm-cross": 23
+        }
+      },
+      "pmcid": "PMC9301524",
+      "question": "Which index stood in for insulin resistance when testing whether insulin mediated the link between early famine exposure and NAFLD?",
+      "span": {
+        "end": 257,
+        "sha256": "3659edf3318ce6f78a75802dbb97b40ae298fbfff5316f77a30e8bc18540b5be",
+        "start": 60
+      },
+      "status": "UNCHECKED",
+      "stratum": "fatty-liver-disease|other-research-article",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 1787,
+        "sha256": "ecc0b1812da40cd9e84e8eab8fb628fb8b1e330dae226ebb9edcd10c16755be0",
+        "start": 1782
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "0af639f1d61ff622476064597c5c667b",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s018",
+      "kept_terms": [
+        "BARD"
+      ],
+      "measures": {
+        "kept_share": 0.1111,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.8889,
+        "overlap_without_terms": 0.875,
+        "tokens": {
+          "medcpt-cross": 15,
+          "medcpt-query": 15,
+          "minilm-cross": 15
+        }
+      },
+      "pmcid": "PMC12194742",
+      "question": "Among Spanish women workers, what share of shift workers had high BARD scores?",
+      "span": {
+        "end": 1788,
+        "sha256": "a7a3d9a89af548f07e2249b5da3c487da34e8ead80c9d9aa46bc39837b79224d",
+        "start": 1651
+      },
+      "status": "UNCHECKED",
+      "stratum": "fatty-liver-disease|other-research-article",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 609,
+        "sha256": "47eebd1bcf5d2d7a064512d521d735ee60aa2f2bef5100d1b907a78bb9c0408a",
+        "start": 598
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "39a580d3146a548ad620b990158a6b84",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s024",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.5714,
+        "overlap_without_terms": 0.5714,
+        "tokens": {
+          "medcpt-cross": 15,
+          "medcpt-query": 15,
+          "minilm-cross": 23
+        }
+      },
+      "pmcid": "PMC10161655",
+      "question": "What proportion of people with ataxia-telangiectasia had hepatic steatosis on ultrasound?",
+      "span": {
+        "end": 610,
+        "sha256": "0295e5d62cb42854bd1125da3ef5b86ba8716322f4002780839a4be47cdbef3b",
+        "start": 548
+      },
+      "status": "UNCHECKED",
+      "stratum": "fatty-liver-disease|other-research-article",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 60,
+        "sha256": "7156a150e491ab6fcab92eb24004db629a7eef86adb67f8dd6b7abc0e45b027d",
+        "start": 49
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "c240baeeca54a279fbc763bd2f9c4f2f",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s025",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.9,
+        "overlap_without_terms": 0.9,
+        "tokens": {
+          "medcpt-cross": 18,
+          "medcpt-query": 18,
+          "minilm-cross": 18
+        }
+      },
+      "pmcid": "PMC9861146",
+      "question": "Which genus rose in relative abundance among offspring mice in the high-fat-diet group?",
+      "span": {
+        "end": 80,
+        "sha256": "161c4b63b60942fc0c9961598170249933f4621b64c4e2be1da8e52b2b673bbd",
+        "start": 0
+      },
+      "status": "UNCHECKED",
+      "stratum": "fatty-liver-disease|other-research-article",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 470,
+        "sha256": "b322f5a716ebd783d166094ab1fab818ca782f1c61ab0dd2bff11af2f743bde9",
+        "start": 467
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "1cb319646d32a102477c0f1ec5d1a9d4",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s029",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.625,
+        "overlap_without_terms": 0.625,
+        "tokens": {
+          "medcpt-cross": 14,
+          "medcpt-query": 14,
+          "minilm-cross": 15
+        }
+      },
+      "pmcid": "PMC3511464",
+      "question": "Up to what share of binding sites for transcription factors sit inside introns?",
+      "span": {
+        "end": 595,
+        "sha256": "978e3e52af7e3de1c34658595c3f3e8e4e99841666f7f60c7a4cdbdf4a6837b1",
+        "start": 383
+      },
+      "status": "UNCHECKED",
+      "stratum": "fatty-liver-disease|other-research-article",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 334,
+        "sha256": "782ecce1cf4731f9bd02dc699f00950e8233fa8a05a816a3359b4602b1ec963b",
+        "start": 287
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "43ea66ab9cd7ad8770d51626c372d026",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s031",
+      "kept_terms": [
+        "NAFLD"
+      ],
+      "measures": {
+        "kept_share": 0.0833,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.5,
+        "overlap_without_terms": 0.4545,
+        "tokens": {
+          "medcpt-cross": 20,
+          "medcpt-query": 20,
+          "minilm-cross": 22
+        }
+      },
+      "pmcid": "PMC9921275",
+      "question": "Among female government employees in China, what odds ratio linked three or more healthy lifestyle factors to NAFLD?",
+      "span": {
+        "end": 474,
+        "sha256": "73e00b55e6b5b54df09b9e2db9190f10690b07a7a89fc67618d4275771e35498",
+        "start": 57
+      },
+      "status": "UNCHECKED",
+      "stratum": "fatty-liver-disease|other-research-article",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 1616,
+        "sha256": "ed8da8679ea030ecb576aadee59815361d1eb0fc9e86648d466b11b8060cfce0",
+        "start": 1565
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "bdbea98ee688b2c9ee16a0e88541c808",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s039",
+      "kept_terms": [
+        "NAFLD"
+      ],
+      "measures": {
+        "kept_share": 0.0769,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.4615,
+        "overlap_without_terms": 0.4167,
+        "tokens": {
+          "medcpt-cross": 24,
+          "medcpt-query": 24,
+          "minilm-cross": 28
+        }
+      },
+      "pmcid": "PMC7695656",
+      "question": "Which trait of the cohort could limit how well results on fibre-rich plant diets and NAFLD regression apply to other groups?",
+      "span": {
+        "end": 1678,
+        "sha256": "f5f392b5fd19dce248f8ba4cde276e6bd959c2644d9d94d46da4b302fd6ac15b",
+        "start": 1543
+      },
+      "status": "UNCHECKED",
+      "stratum": "fatty-liver-disease|other-research-article",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 240,
+        "sha256": "1dd851e9023b08b1acd9f81a099271c0e146d17c69b7fb686e49945396d1667f",
+        "start": 234
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "0dff2a4290523f6ebbc9f76db85bda79",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s040",
+      "kept_terms": [
+        "anti-4-HNE",
+        "ALDH2"
+      ],
+      "measures": {
+        "kept_share": 0.3077,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.7692,
+        "overlap_without_terms": 0.6667,
+        "tokens": {
+          "medcpt-cross": 26,
+          "medcpt-query": 26,
+          "minilm-cross": 33
+        }
+      },
+      "pmcid": "PMC10520061",
+      "question": "At what dilution was the rabbit anti-4-HNE antibody used for immunoblots in work on an East-Asian ALDH2 mutation?",
+      "span": {
+        "end": 240,
+        "sha256": "30a5b0342b16f41cf16a297af7c4b9ff4db213353c5ba2ebf33f4808f63ac090",
+        "start": 173
+      },
+      "status": "UNCHECKED",
+      "stratum": "fatty-liver-disease|other-research-article",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 930,
+        "sha256": "a47eb644f6ecae260362e780e5781c1c50c20e583be3f2aaf16f876f23bfaaf6",
+        "start": 902
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "f5794dfcf53b4a0be90ee5ece8166eac",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s042",
+      "kept_terms": [
+        "SFAs"
+      ],
+      "measures": {
+        "kept_share": 0.1111,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.8889,
+        "overlap_without_terms": 0.875,
+        "tokens": {
+          "medcpt-cross": 22,
+          "medcpt-query": 22,
+          "minilm-cross": 27
+        }
+      },
+      "pmcid": "PMC7822481",
+      "question": "Why did total SFAs in serum phospholipids fall on the Mediterranean diet but not on the low-fat one?",
+      "span": {
+        "end": 1048,
+        "sha256": "4ee4421061df2afe75a4093d063afc3df0cdcea397b9e3d4c3c9d6fac038516d",
+        "start": 902
+      },
+      "status": "UNCHECKED",
+      "stratum": "fatty-liver-disease|randomized-controlled-trial",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 650,
+        "sha256": "69677037d9d207a7f9a718326eae6ff0948eb4d45c89a1145ef4d1b8f7d4e271",
+        "start": 620
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "b6a1395eeaaf2028149d6bcc4ca9c13b",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s043",
+      "kept_terms": [
+        "MASLD"
+      ],
+      "measures": {
+        "kept_share": 0.1,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.5,
+        "overlap_without_terms": 0.4444,
+        "tokens": {
+          "medcpt-cross": 18,
+          "medcpt-query": 18,
+          "minilm-cross": 22
+        }
+      },
+      "pmcid": "PMC12830102",
+      "question": "At which times of day might children with MASLD best avoid fructose to limit oxidative stress?",
+      "span": {
+        "end": 710,
+        "sha256": "5f80d4067e2b37f7d3ab1e8235f1be0169fed032f0affcd53d42aa5769914c9a",
+        "start": 531
+      },
+      "status": "UNCHECKED",
+      "stratum": "fatty-liver-disease|randomized-controlled-trial",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 133,
+        "sha256": "35104ff00d3a7e3e69d7ff368bf025d7649ae5dfa3756228db31a978a218f2a0",
+        "start": 127
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "42a0d4989a67e567ae3379362dfaab00",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s051",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.6667,
+        "overlap_without_terms": 0.6667,
+        "tokens": {
+          "medcpt-cross": 12,
+          "medcpt-query": 12,
+          "minilm-cross": 12
+        }
+      },
+      "pmcid": "PMC9264500",
+      "question": "What range of oleic acid content does sesame oil have?",
+      "span": {
+        "end": 170,
+        "sha256": "ec49d2b500b2c75432323eb9cbf0f3de5fe33e2275522d57b22b7a6e32df2c4f",
+        "start": 0
+      },
+      "status": "UNCHECKED",
+      "stratum": "fatty-liver-disease|randomized-controlled-trial",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 1494,
+        "sha256": "e48ef88bed646688249d22717dc698275e0375140aa098b6a914d1d750cc83a7",
+        "start": 1482
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "aad51c4e04aacaa9f76f6060dd148055",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s055",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.6364,
+        "overlap_without_terms": 0.6364,
+        "tokens": {
+          "medcpt-cross": 23,
+          "medcpt-query": 23,
+          "minilm-cross": 27
+        }
+      },
+      "pmcid": "PMC12649868",
+      "question": "What salivary chemerin cut-off gave full sensitivity for colorectal cancer in the work of Waniczek and colleagues?",
+      "span": {
+        "end": 1582,
+        "sha256": "10c0a9bbf4864d4517cedc414a06d762910f80451493cf3ee909e008775b8651",
+        "start": 1287
+      },
+      "status": "UNCHECKED",
+      "stratum": "fatty-liver-disease|review",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 655,
+        "sha256": "259de0dac42d26f4f051aa1151238b41dff5912127898aa85e9ff457a70cee27",
+        "start": 629
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "253ca79d221412d4216c59e2a84160d8",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s056",
+      "kept_terms": [
+        "Ad-36"
+      ],
+      "measures": {
+        "kept_share": 0.2222,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.8889,
+        "overlap_without_terms": 0.8571,
+        "tokens": {
+          "medcpt-cross": 17,
+          "medcpt-query": 17,
+          "minilm-cross": 17
+        }
+      },
+      "pmcid": "PMC8310150",
+      "question": "Which test for Ad-36 infection did most studies in a recent systematic review use?",
+      "span": {
+        "end": 920,
+        "sha256": "8003ba7eb172feb25befff05d8a9dd493728c7ad0e2c76bac878d76cdc7ebb5c",
+        "start": 569
+      },
+      "status": "UNCHECKED",
+      "stratum": "fatty-liver-disease|review",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 208,
+        "sha256": "0db23bbdf9fc7e4df027a95148ca651cc4afe67a6dc38d12eff0de007ce24f79",
+        "start": 182
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "4dc4016d8829fbd313f75d336a61a579",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s060",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.6,
+        "overlap_without_terms": 0.6,
+        "tokens": {
+          "medcpt-cross": 18,
+          "medcpt-query": 18,
+          "minilm-cross": 18
+        }
+      },
+      "pmcid": "PMC8147115",
+      "question": "By World Health Organization figures, roughly how many under-five children had obesity in 2019?",
+      "span": {
+        "end": 259,
+        "sha256": "5ed25e8643a037c3f5d99770ad2a592ab3e9905f30606663967729bff17c0b3d",
+        "start": 138
+      },
+      "status": "UNCHECKED",
+      "stratum": "fatty-liver-disease|review",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 738,
+        "sha256": "d1136958b279f4f99e4e9e99dc561e43861bad4c2ce2d2f959cd56df17a0c725",
+        "start": 730
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "c698e176ef0e0b654a248bf8d751d9fd",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s065",
+      "kept_terms": [
+        "NAFLD/NASH"
+      ],
+      "measures": {
+        "kept_share": 0.25,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.625,
+        "overlap_without_terms": 0.5,
+        "tokens": {
+          "medcpt-cross": 14,
+          "medcpt-query": 14,
+          "minilm-cross": 18
+        }
+      },
+      "pmcid": "PMC6835656",
+      "question": "Which sex have most studies of candidate NAFLD/NASH therapies mainly enrolled?",
+      "span": {
+        "end": 739,
+        "sha256": "bc1887d95eb8694cd4fe39439c1806fb814fb5c9fb64c62c8e1e3868fb928448",
+        "start": 571
+      },
+      "status": "UNCHECKED",
+      "stratum": "fatty-liver-disease|review",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 663,
+        "sha256": "c87a94c9ec329bc52765730cef2725c3fd76d5ef9dee9b6022109670c9b865ed",
+        "start": 636
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "c420ae58273887f0b0a228c894c3cfcb",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s068",
+      "kept_terms": [
+        "NAFLD",
+        "HCC"
+      ],
+      "measures": {
+        "kept_share": 0.4,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.8,
+        "overlap_without_terms": 0.6667,
+        "tokens": {
+          "medcpt-cross": 11,
+          "medcpt-query": 11,
+          "minilm-cross": 14
+        }
+      },
+      "pmcid": "PMC9182636",
+      "question": "Where is NAFLD the fastest-growing cause of HCC?",
+      "span": {
+        "end": 664,
+        "sha256": "8f5baead6423a6ccc1c2a5d5158598d656bc389b593e3d2751f7e37dad2d6799",
+        "start": 553
+      },
+      "status": "UNCHECKED",
+      "stratum": "fatty-liver-disease|review",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 597,
+        "sha256": "8c549acf5fd886b42bdb7a07c75aa7a7e7348ea5b2230718c03bf19065cdd063",
+        "start": 592
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "34c18e2baa5419e5d1bc145a722223e4",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s071",
+      "kept_terms": [
+        "ARREST",
+        "aramchol"
+      ],
+      "measures": {
+        "kept_share": 0.1667,
+        "longest_copied_run": 1,
+        "overlap_with_terms": 0.4167,
+        "overlap_without_terms": 0.3,
+        "tokens": {
+          "medcpt-cross": 22,
+          "medcpt-query": 22,
+          "minilm-cross": 26
+        }
+      },
+      "pmcid": "PMC11783198",
+      "question": "What share of ARREST patients on the higher aramchol dose saw steatohepatitis improve without fibrosis getting worse?",
+      "span": {
+        "end": 676,
+        "sha256": "c42452412f8d6d566f1e108e34456e98c36a760a6b56d33b8aa3cb52a4165061",
+        "start": 506
+      },
+      "status": "UNCHECKED",
+      "stratum": "fatty-liver-disease|review",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 144,
+        "sha256": "c20bde03b62f5fdaa432429758c4e6271ddb89c414cc55c070ac0e15765215b9",
+        "start": 138
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "59ca6359a5dd53a33341135f953dd7c4",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s073",
+      "kept_terms": [
+        "TE",
+        "STEAM"
+      ],
+      "measures": {
+        "kept_share": 0.2,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.8,
+        "overlap_without_terms": 0.75,
+        "tokens": {
+          "medcpt-cross": 22,
+          "medcpt-query": 22,
+          "minilm-cross": 24
+        }
+      },
+      "pmcid": "PMC11497247",
+      "question": "What TE value did the STEAM sequence use to measure acetylcarnitine in the livers of healthy adults?",
+      "span": {
+        "end": 181,
+        "sha256": "419b8597632d519a01674e6c1ae6155e56caf0ea0c6ea644690603840fc7ae03",
+        "start": 0
+      },
+      "status": "UNCHECKED",
+      "stratum": "fatty-liver-disease|unspecified",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 234,
+        "sha256": "f8809aff4d69bece79dabe35be0c708b890d7eafb841f121330667b77d2e2590",
+        "start": 231
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "18558694ff92836a07b2068272584044",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s075",
+      "kept_terms": [
+        "HbA1c",
+        "all-cause mortality"
+      ],
+      "measures": {
+        "kept_share": 0.2308,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.6923,
+        "overlap_without_terms": 0.6,
+        "tokens": {
+          "medcpt-cross": 22,
+          "medcpt-query": 22,
+          "minilm-cross": 28
+        }
+      },
+      "pmcid": "PMC9402721",
+      "question": "Across how many different randomized trials were effect estimates pooled to test HbA1c as a surrogate for all-cause mortality?",
+      "span": {
+        "end": 390,
+        "sha256": "3ec8c39c7cef7d07ddf9fb7fb00cdbb3b6baf6978fc74497a87cb2f9702c7611",
+        "start": 145
+      },
+      "status": "UNCHECKED",
+      "stratum": "type-2-diabetes|meta-analysis-or-systematic-review",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 542,
+        "sha256": "fb51fc27ea64cb31bc0a9c8bba6c822d88ae35be5edbf73fda9f2fdecace16f4",
+        "start": 511
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "2078074bd2520934efe0d8e064e44ed7",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s076",
+      "kept_terms": [
+        "GWAS",
+        "MR-MEGA"
+      ],
+      "measures": {
+        "kept_share": 0.2727,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.7273,
+        "overlap_without_terms": 0.625,
+        "tokens": {
+          "medcpt-cross": 18,
+          "medcpt-query": 18,
+          "minilm-cross": 20
+        }
+      },
+      "pmcid": "PMC5755684",
+      "question": "If contributing GWAS give no allele frequency information, what can MR-MEGA analyses use instead?",
+      "span": {
+        "end": 588,
+        "sha256": "2c2f2c6ee667cbb20b54472d8020cbe5ca72639847ebd755c473db9f2cf979ec",
+        "start": 422
+      },
+      "status": "UNCHECKED",
+      "stratum": "type-2-diabetes|meta-analysis-or-systematic-review",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 628,
+        "sha256": "bc7432b82a5025b0811990dcbaebf92ac5d511e6c51bc48e784ca52e6d6f3c12",
+        "start": 623
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "0cb2d7be59e539617d9fb9c279816681",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s081",
+      "kept_terms": [
+        "T2DM"
+      ],
+      "measures": {
+        "kept_share": 0.0714,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.5,
+        "overlap_without_terms": 0.4615,
+        "tokens": {
+          "medcpt-cross": 20,
+          "medcpt-query": 20,
+          "minilm-cross": 23
+        }
+      },
+      "pmcid": "PMC4297287",
+      "question": "Which ethnic group of T2DM patients showed higher rates of diabetes going into remission following weight-loss surgery?",
+      "span": {
+        "end": 775,
+        "sha256": "5d4fe0f080b20f799a6f59996d70af11125b2b5579bcf158ea07b3acd9f3fd10",
+        "start": 610
+      },
+      "status": "UNCHECKED",
+      "stratum": "type-2-diabetes|meta-analysis-or-systematic-review",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 173,
+        "sha256": "48c1df66f0911c70018e1e71d38dbe1edeeba9b041227c974d20df50715c41c0",
+        "start": 141
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "64230e6b181ef0e9045b1abf75fc0c62",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s084",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.7273,
+        "overlap_without_terms": 0.7273,
+        "tokens": {
+          "medcpt-cross": 19,
+          "medcpt-query": 19,
+          "minilm-cross": 19
+        }
+      },
+      "pmcid": "PMC3150334",
+      "question": "Which two databases were searched for the review of Gulf-state care quality in type 2 diabetes?",
+      "span": {
+        "end": 351,
+        "sha256": "676c28f13861b0ac40905b2d4ffe529b4392f224ad1e15541ef069239b733fb4",
+        "start": 141
+      },
+      "status": "UNCHECKED",
+      "stratum": "type-2-diabetes|meta-analysis-or-systematic-review",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 939,
+        "sha256": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "start": 937
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "0c81d09e3867cacbe675d251d408cf97",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s088",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.7143,
+        "overlap_without_terms": 0.7143,
+        "tokens": {
+          "medcpt-cross": 18,
+          "medcpt-query": 18,
+          "minilm-cross": 21
+        }
+      },
+      "pmcid": "PMC9167070",
+      "question": "Of the periodontal patients screened chairside, how many turned out to have prediabetes?",
+      "span": {
+        "end": 956,
+        "sha256": "ca1a8fc499e51ab4a498bdaa25fdc00db718c6e20940c6b934e70e330afc0a34",
+        "start": 862
+      },
+      "status": "UNCHECKED",
+      "stratum": "type-2-diabetes|other-research-article",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 1218,
+        "sha256": "c26b842135cc59b7edebf360c6e76418d3b08c0e58422033cac5b24cc40ea486",
+        "start": 1212
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "97e855fdaa9ab1cf520d085f71ec4bf3",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s093",
+      "kept_terms": [
+        "ipRGC"
+      ],
+      "measures": {
+        "kept_share": 0.0909,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.7273,
+        "overlap_without_terms": 0.7,
+        "tokens": {
+          "medcpt-cross": 20,
+          "medcpt-query": 20,
+          "minilm-cross": 21
+        }
+      },
+      "pmcid": "PMC5380853",
+      "question": "How long was the light stimulus Feigl and colleagues used to show impaired ipRGC function in diabetes?",
+      "span": {
+        "end": 1369,
+        "sha256": "b73ae53e7147c59e0a5427234f0e54e20257e46fe7e911f07128c27159a116d0",
+        "start": 1206
+      },
+      "status": "UNCHECKED",
+      "stratum": "type-2-diabetes|other-research-article",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 809,
+        "sha256": "fb1cca9bddf8ce42001a1bc4e203b750d12dca15cfacaaf2f59c07a00d7c1520",
+        "start": 804
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "db04bcca066327e347a83742458cb12a",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s094",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 1.0,
+        "overlap_without_terms": 1.0,
+        "tokens": {
+          "medcpt-cross": 13,
+          "medcpt-query": 13,
+          "minilm-cross": 15
+        }
+      },
+      "pmcid": "PMC13315214",
+      "question": "What sensitivity is the validated Ontario Diabetes Dataset algorithm estimated to have?",
+      "span": {
+        "end": 844,
+        "sha256": "c8095450b55271211d622f87b832d2262cdbdec07c7b685bc0fa62c6d5216958",
+        "start": 551
+      },
+      "status": "UNCHECKED",
+      "stratum": "type-2-diabetes|other-research-article",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 499,
+        "sha256": "14be4b45f18e0d8c67b4f719b5144eee88497e413709d11d85b096d8e2346310",
+        "start": 496
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "3c75bbd6070d8b9d2eb0419bbdd0c00b",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s098",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.8,
+        "overlap_without_terms": 0.8,
+        "tokens": {
+          "medcpt-cross": 18,
+          "medcpt-query": 18,
+          "minilm-cross": 19
+        }
+      },
+      "pmcid": "PMC3745954",
+      "question": "What significance level was set for interaction terms in the models of glucose change after vagal blocking?",
+      "span": {
+        "end": 512,
+        "sha256": "338db65417cec2ada1a79fd04394f08f3888e7fa2ef559f8c73c5658dd57d095",
+        "start": 453
+      },
+      "status": "UNCHECKED",
+      "stratum": "type-2-diabetes|other-research-article",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 488,
+        "sha256": "0e286f71bf8d1e5cc13bc4d46e24c1f27dde8f7ec241482ebb16e49bd103f518",
+        "start": 376
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "961e7cfc07d1d03562889bf88a60445b",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s099",
+      "kept_terms": [
+        "T2DM"
+      ],
+      "measures": {
+        "kept_share": 0.1111,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.5556,
+        "overlap_without_terms": 0.5,
+        "tokens": {
+          "medcpt-cross": 22,
+          "medcpt-query": 22,
+          "minilm-cross": 24
+        }
+      },
+      "pmcid": "PMC11058751",
+      "question": "Against which dataset were the kriging-based estimates of T2DM deaths checked in the heatwave study?",
+      "span": {
+        "end": 507,
+        "sha256": "addc2f08b404d6c08b74b56af4f9d39de0f7cbdc4095d311e77a21f8179eb66b",
+        "start": 253
+      },
+      "status": "UNCHECKED",
+      "stratum": "type-2-diabetes|other-research-article",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 1585,
+        "sha256": "2ff1135a35695ca2191dfcb70d5e7b6c6ba1fab0de09677094a26b0916588fd3",
+        "start": 1574
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "c29ad0df6271af113427502146536d55",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s101",
+      "kept_terms": [
+        "NPDR"
+      ],
+      "measures": {
+        "kept_share": 0.1,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.8,
+        "overlap_without_terms": 0.7778,
+        "tokens": {
+          "medcpt-cross": 19,
+          "medcpt-query": 19,
+          "minilm-cross": 23
+        }
+      },
+      "pmcid": "PMC7290313",
+      "question": "Which NPDR phenotype is defined by higher microaneurysm turnover regardless of central retinal thickness?",
+      "span": {
+        "end": 1635,
+        "sha256": "26c1b93209219a7dda03fd6078670bc55bb153bd7b846b0690e388f200bf083f",
+        "start": 1457
+      },
+      "status": "UNCHECKED",
+      "stratum": "type-2-diabetes|other-research-article",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 367,
+        "sha256": "e9c287f0192ba3fd0c5900df9df8a9f1f94f7e0d7f2e863af04d92f65e881dd7",
+        "start": 353
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "04f83039ea7ec531b6cf558ee6b178c5",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s102",
+      "kept_terms": [
+        "CABLES1"
+      ],
+      "measures": {
+        "kept_share": 0.1429,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.7143,
+        "overlap_without_terms": 0.6667,
+        "tokens": {
+          "medcpt-cross": 16,
+          "medcpt-query": 16,
+          "minilm-cross": 21
+        }
+      },
+      "pmcid": "PMC10413912",
+      "question": "What effect did knocking out CABLES1 in human preadipocytes have on adipocyte differentiation?",
+      "span": {
+        "end": 412,
+        "sha256": "1cdd2e8407594d85908f15b9c4ed8b6c3da177d358c97bd3df0c6e9cdacadf69",
+        "start": 153
+      },
+      "status": "UNCHECKED",
+      "stratum": "type-2-diabetes|other-research-article",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 600,
+        "sha256": "6fb504caebb77b7968393854e2a79b15a17e051f23efb6fbf48fcac415c404c3",
+        "start": 590
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "e6f0f190cbc8583e0f61872679f96f16",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s108",
+      "kept_terms": [
+        "INS"
+      ],
+      "measures": {
+        "kept_share": 0.0769,
+        "longest_copied_run": 1,
+        "overlap_with_terms": 0.4615,
+        "overlap_without_terms": 0.4167,
+        "tokens": {
+          "medcpt-cross": 20,
+          "medcpt-query": 20,
+          "minilm-cross": 21
+        }
+      },
+      "pmcid": "PMC4530254",
+      "question": "Which INS promoter allele is tied to larger β-cell reserve capacity when blood glucose is raised directly?",
+      "span": {
+        "end": 737,
+        "sha256": "4f878d7cb61de151323a9b16b9059f7a755b9785d0d503be76c5b3f4459b368b",
+        "start": 575
+      },
+      "status": "UNCHECKED",
+      "stratum": "type-2-diabetes|other-research-article",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 894,
+        "sha256": "e3ac647254d4b2c2e458cd92aa99569b6225bf988866f6c4f9d7ecae7206c2b4",
+        "start": 883
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "c25e7dd416abc761039755b8058cf288",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s116",
+      "kept_terms": [
+        "T2DM",
+        "BALB/c"
+      ],
+      "measures": {
+        "kept_share": 0.2727,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.7273,
+        "overlap_without_terms": 0.625,
+        "tokens": {
+          "medcpt-cross": 18,
+          "medcpt-query": 18,
+          "minilm-cross": 21
+        }
+      },
+      "pmcid": "PMC12838287",
+      "question": "What energy density did the experimental diet built to induce T2DM in BALB/c mice provide?",
+      "span": {
+        "end": 1059,
+        "sha256": "219a15b66567507f83d3e1c2e3508ccd9ad141dfd4df8eecc6c2a5bf08489ce1",
+        "start": 775
+      },
+      "status": "UNCHECKED",
+      "stratum": "type-2-diabetes|other-research-article",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 182,
+        "sha256": "effaa68d28df27c5581213f68e226b03fc406eb04e42013126194a1c06d379ea",
+        "start": 177
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "799996ae727790846c44ed47ddb80e67",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s123",
+      "kept_terms": [
+        "T2DM"
+      ],
+      "measures": {
+        "kept_share": 0.1667,
+        "longest_copied_run": 1,
+        "overlap_with_terms": 0.6667,
+        "overlap_without_terms": 0.6,
+        "tokens": {
+          "medcpt-cross": 13,
+          "medcpt-query": 13,
+          "minilm-cross": 15
+        }
+      },
+      "pmcid": "PMC13490251",
+      "question": "Where does Brazil rank worldwide in the number of people with T2DM?",
+      "span": {
+        "end": 343,
+        "sha256": "aa686f8254a795210ef2c0652c5947b3839005f8e164b33b2d6dd2dc9ac7a18d",
+        "start": 164
+      },
+      "status": "UNCHECKED",
+      "stratum": "type-2-diabetes|randomized-controlled-trial",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 282,
+        "sha256": "de15b8dafd7af99cd5a217aa85fa26ad25b877204e28d715edff7239b4d28459",
+        "start": 277
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "7532ff6f6b621c4b331f25a09101fa6e",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s125",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.5,
+        "overlap_without_terms": 0.5,
+        "tokens": {
+          "medcpt-cross": 21,
+          "medcpt-query": 21,
+          "minilm-cross": 24
+        }
+      },
+      "pmcid": "PMC9214191",
+      "question": "How much fasting blood was taken from each participant before and after an exercise and vitamin D trial in T2DM?",
+      "span": {
+        "end": 311,
+        "sha256": "44ec2336bc54a05693d4220d6b869220f95dcdc32e64dbf516c9f192dd222147",
+        "start": 249
+      },
+      "status": "UNCHECKED",
+      "stratum": "type-2-diabetes|randomized-controlled-trial",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 437,
+        "sha256": "3ef11d388aa029bc5e456f7470788b71195500bb7ed4559b7e3e53e6bbe9b454",
+        "start": 423
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "0926711de8a86e24e4650235d617f56c",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s128",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.8,
+        "overlap_without_terms": 0.8,
+        "tokens": {
+          "medcpt-cross": 19,
+          "medcpt-query": 19,
+          "minilm-cross": 19
+        }
+      },
+      "pmcid": "PMC4473835",
+      "question": "By how much per year did diabetes prevalence among heart failure patients rise in Olmsted County?",
+      "span": {
+        "end": 439,
+        "sha256": "7f7eeea7ff1c93aa7c0080e5fd79b5b748acf46914a6bc4595234c0b0f150c11",
+        "start": 289
+      },
+      "status": "UNCHECKED",
+      "stratum": "type-2-diabetes|randomized-controlled-trial",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 438,
+        "sha256": "82b40509e732dee2eb54a7fe205371cc7b3997398412fcc5a7c44b0e6dcc9ed0",
+        "start": 433
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "232d3987bf297e3ce2c985cfdd05cf30",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s130",
+      "kept_terms": [
+        "kefir"
+      ],
+      "measures": {
+        "kept_share": 0.25,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.75,
+        "overlap_without_terms": 0.6667,
+        "tokens": {
+          "medcpt-cross": 9,
+          "medcpt-query": 9,
+          "minilm-cross": 12
+        }
+      },
+      "pmcid": "PMC11225442",
+      "question": "By what percentage can kefir bind cholesterol?",
+      "span": {
+        "end": 498,
+        "sha256": "fe2890b17f7c9f871fabea6989ac4de0a7c7c52f59d39268ce1f426732adb315",
+        "start": 348
+      },
+      "status": "UNCHECKED",
+      "stratum": "type-2-diabetes|review",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 330,
+        "sha256": "f69fa291de134e3cc5a4ec09c12bccefa66e9c87dbc5516a504757326cec17ce",
+        "start": 324
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "a48775caafe945d20ba58a3757354b21",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s132",
+      "kept_terms": [
+        "T2D"
+      ],
+      "measures": {
+        "kept_share": 0.1,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.8,
+        "overlap_without_terms": 0.7778,
+        "tokens": {
+          "medcpt-cross": 21,
+          "medcpt-query": 21,
+          "minilm-cross": 24
+        }
+      },
+      "pmcid": "PMC6418004",
+      "question": "How long before each meal was the whey protein preload taken in the four-week study in T2D?",
+      "span": {
+        "end": 481,
+        "sha256": "b38eef511debc525bbe2212edd05b5a3f85f380bc8491f22b7ba6a432f52f100",
+        "start": 270
+      },
+      "status": "UNCHECKED",
+      "stratum": "type-2-diabetes|review",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 74,
+        "sha256": "e7fd9c4dda2a52852b2b90b3f46151bb0bfded1453eaae09b978529805eb1759",
+        "start": 66
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "1c47d231a600a8f2988a34b057ef9a92",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s133",
+      "kept_terms": [
+        "MAFA"
+      ],
+      "measures": {
+        "kept_share": 0.1,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.6,
+        "overlap_without_terms": 0.5556,
+        "tokens": {
+          "medcpt-cross": 16,
+          "medcpt-query": 16,
+          "minilm-cross": 17
+        }
+      },
+      "pmcid": "PMC8065646",
+      "question": "Which kinase chiefly drives MAFA breakdown when β-cells face oxidative stress?",
+      "span": {
+        "end": 173,
+        "sha256": "10a4746de91186b9bd24d94ec8428704e4811ef9886c95da0d5ac960c2336fb8",
+        "start": 0
+      },
+      "status": "UNCHECKED",
+      "stratum": "type-2-diabetes|review",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 738,
+        "sha256": "cdbcb6929b604f9509d23a29a627903d11b5614b99c50482af1b5ff207d71320",
+        "start": 683
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "59ac1fbb21f2c6c1687b5fb53944ad2e",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s135",
+      "kept_terms": [
+        "IGF-1"
+      ],
+      "measures": {
+        "kept_share": 0.2222,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.7778,
+        "overlap_without_terms": 0.7143,
+        "tokens": {
+          "medcpt-cross": 14,
+          "medcpt-query": 14,
+          "minilm-cross": 15
+        }
+      },
+      "pmcid": "PMC7096212",
+      "question": "What did human brain imaging link raised peripheral IGF-1 levels to?",
+      "span": {
+        "end": 739,
+        "sha256": "0ceb21d6e88b55403133f99995d5fcf1af82958d910d499d42468a6fc2766983",
+        "start": 577
+      },
+      "status": "UNCHECKED",
+      "stratum": "type-2-diabetes|review",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 714,
+        "sha256": "28f963f96fb70c117806334839818cbc8b987832c6b9399dfb3bc48c64802ed5",
+        "start": 668
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "a7818ae7c5009372efd78ffa9fb247f1",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s142",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 1.0,
+        "overlap_without_terms": 1.0,
+        "tokens": {
+          "medcpt-cross": 11,
+          "medcpt-query": 11,
+          "minilm-cross": 12
+        }
+      },
+      "pmcid": "PMC8653959",
+      "question": "Among which people was compliance with intermittent fasting very high?",
+      "span": {
+        "end": 715,
+        "sha256": "245b82f319201a1d4f849f890ef115dc4d19dcc4e2d9b74f4fbbd1b98228795f",
+        "start": 570
+      },
+      "status": "UNCHECKED",
+      "stratum": "type-2-diabetes|review",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 919,
+        "sha256": "ed679994516572a43d3f234af18f0b6efd3a8a647ed02eb8f424e893db57960a",
+        "start": 902
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "28129b66b84c123d74d1fbf24ff4d0c4",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s145",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.6154,
+        "overlap_without_terms": 0.6154,
+        "tokens": {
+          "medcpt-cross": 18,
+          "medcpt-query": 18,
+          "minilm-cross": 19
+        }
+      },
+      "pmcid": "PMC11437900",
+      "question": "What can deep learning produce from spatial transcript and protein measurements taken across several adipose tissue slices?",
+      "span": {
+        "end": 920,
+        "sha256": "e20a1aa0716013c7c41f144102696b146ab8c47bdf2ed156316d31642925a3ff",
+        "start": 754
+      },
+      "status": "UNCHECKED",
+      "stratum": "type-2-diabetes|review",
+      "verdict": {
+        "source": "unchecked"
+      }
+    },
+    {
+      "core": {
+        "end": 1370,
+        "sha256": "8018003430a25fa0d4e60d53421941a7460fdc26b3d4e555f79b8793c61138a1",
+        "start": 1362
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "2f79db7396bb11913d3598285d79fbcf",
+      "gold_size": 1,
+      "group": "extension",
+      "id": "s149",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.6923,
+        "overlap_without_terms": 0.6923,
+        "tokens": {
+          "medcpt-cross": 22,
+          "medcpt-query": 22,
+          "minilm-cross": 28
+        }
+      },
+      "pmcid": "PMC12392386",
+      "question": "After propensity matching, how many days on average did diabetic and non-diabetic knee replacement patients stay in hospital?",
+      "span": {
+        "end": 1397,
+        "sha256": "45886ac1a0c05bd4038f32a5d56e4724ecf5d6cfc6b2615391a3ef37d7585254",
+        "start": 1196
+      },
+      "status": "UNCHECKED",
+      "stratum": "type-2-diabetes|unspecified",
+      "verdict": {
+        "source": "unchecked"
+      }
+    }
+  ],
+  "status": "UNCHECKED",
+  "verdict_sources": {
+    "unchecked": "extension: not checked (no whole-corpus check, no reading)"
+  }
+}

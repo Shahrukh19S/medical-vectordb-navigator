@@ -98,6 +98,24 @@ CANDIDATES: tuple[ModelSpec, ...] = (
 )
 
 
+# The query side, kept apart from the frozen candidate set: these models read only the QUESTION, never a chunk,
+# so they set the question-length limit and play no part in chunk sizing. MedCPT searches with two encoders: the
+# article encoder above embeds chunks, this one embeds questions. Its settings files are byte-identical to the
+# article encoder's (SHA-256 compared 2026-11-08) and say 512; the model card's usage code encodes queries with
+# max_length=64, the lower cut-off, so 64 is the limit (its 2 special tokens included). Pinned 2026-11-08.
+QUERY_SIDE: tuple[ModelSpec, ...] = (
+    ModelSpec(
+        "medcpt-query",
+        "ncbi/MedCPT-Query-Encoder",
+        "query_encoder",
+        "single",
+        revision="d83a36cc6b8e3a5c5e9d9d6ba156808c1643dcbc",
+        card_limit=64,
+        card_source="model card usage code passes max_length=64",
+    ),
+)
+
+
 class LimitError(Exception):
     """A model's limit could not be read (no settings file gave a usable value)."""
 

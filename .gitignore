@@ -38,4 +38,7 @@ data/runs/
 # clean article text and frozen chunks: full article text, so it stays out of git; only reports are committed
 data/text/
 data/chunks/
+# answer-key working files: drafts, candidates and checker batches carry passage text, and the plant list and its
+# salt must stay unseen until the reveal; committed key records hold ids, offsets and hashes only
+data/key/
 .hf_cache/

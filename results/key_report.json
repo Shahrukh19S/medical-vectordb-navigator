@@ -1,0 +1,415 @@
+{
+  "checkers": {
+    "batches": 9,
+    "catch_rates": {
+      "chatgpt": {
+        "plants_caught": 5,
+        "real_entries_failed": 2,
+        "recheck_agreement": {
+          "pairs": 11,
+          "same_verdict": 11
+        },
+        "route": "chatgpt.com, logged in, temporary chat, unpersonalized; model self-reported GPT-6 (unverified)"
+      },
+      "combined_either_fails": {
+        "plants_caught": 6,
+        "real_entries_failed": 3
+      },
+      "deepseek": {
+        "plants_caught": 5,
+        "real_entries_failed": 1,
+        "recheck_agreement": {
+          "pairs": 11,
+          "same_verdict": 11
+        },
+        "route": "DeepSeek web chat, DeepThink mode, a new chat per batch"
+      },
+      "whole_corpus_reviewer_flag": {
+        "plants_caught": 8
+      }
+    },
+    "disclosures": [
+      "the plant pool's per-stratum counts were shown at the sample stop, so items from a stratum with no plant were knowably real",
+      "at the whole-corpus check, 35 items (plants among them) were discussed in depth with the assistant, who knew the plants; ChatGPT saw 15 of them in temporary chats",
+      "a question seen twice in the batches was knowably real (re-checks are drawn from real questions only)",
+      "each checker's FAIL counts were visible before the reveal, which bounded its catch count",
+      "the plants were revealed before the human review, so no human catch rate exists"
+    ],
+    "human_catch_rate": "not measured: the plants were revealed before the human review",
+    "instructions_sha256": "e3340159360cfb97ec8db9702d28928b4006f475c4cf53ff7a3e693727c68350",
+    "items_by_kind": {
+      "plant": 10,
+      "real": 105,
+      "recheck": 11
+    },
+    "source": "key_seal_reveal.json, key_seal_batches.json",
+    "trust_bar": "8 of 10 plants",
+    "trust_rule_applied": "neither outside checker reached the bar (ChatGPT 5, DeepSeek 5, either 6 of 10); after the plants were revealed, the reading followed the checker that met it, the whole-corpus reviewer (8 of 10): every flagged real question plus the first 20 percent of the rest"
+  },
+  "computed_from_key": {
+    "code_checks": {
+      "copied_runs_of_4_or_more_words_outside_kept_terms": 0,
+      "flags": [
+        {
+          "code": "repeats_span_number",
+          "detail": "2",
+          "group": "extension",
+          "id": "s011",
+          "reading": "fine"
+        }
+      ],
+      "kept_terms_longest_words": 3,
+      "kept_terms_over_4_words": 0,
+      "questions_rechecked_at_freeze": 150,
+      "rejects": "0: the freeze stops on any reject, so every key question passes every code check"
+    },
+    "gold_sets_checked_questions": {
+      "other_chunks": 59,
+      "other_chunks_by_decision": {
+        "added_at_reading": 1,
+        "round1_sheet": 1,
+        "step5_sheet": 57
+      },
+      "other_chunks_by_route": {
+        "article": 54,
+        "question": 51,
+        "span": 55
+      },
+      "other_chunks_found_only_by_article_route": 2,
+      "over_the_limit_kept": [
+        "s023"
+      ],
+      "questions": 105,
+      "sizes": {
+        "1": 68,
+        "2": 21,
+        "3": 11,
+        "4": 4,
+        "5": 1
+      },
+      "with_other_chunks": 37
+    },
+    "per_group": {
+      "extension": {
+        "fingerprint": "fe095f682fbf6e18b08affcd27a679ccde7cf9b0f207651ca9645554cc2f1da3",
+        "gold_sizes": {
+          "1": 45
+        },
+        "kept_term_share": {
+          "max": 0.4,
+          "median": 0.0909,
+          "min": 0.0
+        },
+        "longest_copied_run": {
+          "max": 3,
+          "median": 2,
+          "min": 1
+        },
+        "overlap_with_kept_terms": {
+          "max": 1.0,
+          "median": 0.7143,
+          "min": 0.4167
+        },
+        "overlap_without_kept_terms": {
+          "max": 1.0,
+          "median": 0.6667,
+          "min": 0.3
+        },
+        "per_stratum": {
+          "fatty-liver-disease|meta-analysis-or-systematic-review": 3,
+          "fatty-liver-disease|other-research-article": 9,
+          "fatty-liver-disease|randomized-controlled-trial": 3,
+          "fatty-liver-disease|review": 6,
+          "fatty-liver-disease|unspecified": 1,
+          "type-2-diabetes|meta-analysis-or-systematic-review": 4,
+          "type-2-diabetes|other-research-article": 9,
+          "type-2-diabetes|randomized-controlled-trial": 3,
+          "type-2-diabetes|review": 6,
+          "type-2-diabetes|unspecified": 1
+        },
+        "questions": 45,
+        "replacements": [],
+        "status": "UNCHECKED",
+        "verdict_sources": {
+          "unchecked": 45
+        }
+      },
+      "heldout": {
+        "fingerprint": "6e2df6bf1f00e98dc8a9f984fb857f1cc5795165eee1f48059b06a535bfb2ff5",
+        "gold_sizes": {
+          "1": 11,
+          "2": 3,
+          "3": 3,
+          "4": 3
+        },
+        "kept_term_share": {
+          "max": 0.5,
+          "median": 0.0833,
+          "min": 0.0
+        },
+        "longest_copied_run": {
+          "max": 3,
+          "median": 3,
+          "min": 1
+        },
+        "overlap_with_kept_terms": {
+          "max": 0.9231,
+          "median": 0.7,
+          "min": 0.2857
+        },
+        "overlap_without_kept_terms": {
+          "max": 0.9231,
+          "median": 0.6923,
+          "min": 0.2857
+        },
+        "per_stratum": {
+          "fatty-liver-disease|meta-analysis-or-systematic-review": 2,
+          "fatty-liver-disease|other-research-article": 4,
+          "fatty-liver-disease|randomized-controlled-trial": 2,
+          "fatty-liver-disease|review": 2,
+          "type-2-diabetes|meta-analysis-or-systematic-review": 2,
+          "type-2-diabetes|other-research-article": 4,
+          "type-2-diabetes|randomized-controlled-trial": 2,
+          "type-2-diabetes|review": 2
+        },
+        "questions": 20,
+        "replacements": [
+          "s127r1"
+        ],
+        "status": "CHECKED",
+        "verdict_sources": {
+          "checkers_pass": 16,
+          "joint_reading": 3,
+          "read_directly": 1
+        }
+      },
+      "main": {
+        "fingerprint": "d5391d38b5699c1e6c8524dcb5dea7491b6db8976b3b76e59a77b9a84afa0939",
+        "gold_sizes": {
+          "1": 57,
+          "2": 18,
+          "3": 8,
+          "4": 1,
+          "5": 1
+        },
+        "kept_term_share": {
+          "max": 0.5714,
+          "median": 0.1111,
+          "min": 0.0
+        },
+        "longest_copied_run": {
+          "max": 3,
+          "median": 3,
+          "min": 1
+        },
+        "overlap_with_kept_terms": {
+          "max": 1.0,
+          "median": 0.7143,
+          "min": 0.2308
+        },
+        "overlap_without_kept_terms": {
+          "max": 1.0,
+          "median": 0.6667,
+          "min": 0.0909
+        },
+        "per_stratum": {
+          "fatty-liver-disease|meta-analysis-or-systematic-review": 7,
+          "fatty-liver-disease|other-research-article": 17,
+          "fatty-liver-disease|randomized-controlled-trial": 7,
+          "fatty-liver-disease|review": 10,
+          "fatty-liver-disease|unspecified": 2,
+          "type-2-diabetes|meta-analysis-or-systematic-review": 6,
+          "type-2-diabetes|other-research-article": 17,
+          "type-2-diabetes|randomized-controlled-trial": 7,
+          "type-2-diabetes|review": 10,
+          "type-2-diabetes|unspecified": 2
+        },
+        "questions": 85,
+        "replacements": [
+          "s027r1",
+          "s137r1"
+        ],
+        "status": "CHECKED",
+        "verdict_sources": {
+          "checkers_pass": 58,
+          "joint_reading": 25,
+          "read_directly": 2
+        }
+      }
+    },
+    "plant_ids_in_key": 0
+  },
+  "drafting": {
+    "replacement_round_1": {
+      "attempts_histogram": {
+        "1": 1,
+        "2": 1,
+        "3": 1
+      },
+      "code_check_skips": 0,
+      "content_skips": 0,
+      "first_try": 1,
+      "items": 3,
+      "open": [],
+      "passed": 3
+    },
+    "sampled_150": {
+      "attempts_histogram": {
+        "1": 131,
+        "2": 17,
+        "3": 2
+      },
+      "code_check_skips": 0,
+      "content_skips": 0,
+      "first_try": 131,
+      "items": 150,
+      "open": [],
+      "passed": 150
+    },
+    "source": "key_seal_drafts.json, key_seal_replacements_1.json"
+  },
+  "held_out_rules": [
+    "The 20 held-out questions open only by name (key_loader.load_key('heldout', reason=...)); each opening writes a numbered opening record.",
+    "Held-out results may not inform the evaluation's metric or k, the keyword (BM25) settings, or any prompt: those are fixed on the 85 main questions first.",
+    "Held-out is scored once, after every choice above is fixed, and its result is reported beside main, never used to change a choice."
+  ],
+  "key_files": {
+    "extension": {
+      "count": 45,
+      "fingerprint": "fe095f682fbf6e18b08affcd27a679ccde7cf9b0f207651ca9645554cc2f1da3"
+    },
+    "heldout": {
+      "count": 20,
+      "fingerprint": "6e2df6bf1f00e98dc8a9f984fb857f1cc5795165eee1f48059b06a535bfb2ff5"
+    },
+    "main": {
+      "count": 85,
+      "fingerprint": "d5391d38b5699c1e6c8524dcb5dea7491b6db8976b3b76e59a77b9a84afa0939"
+    }
+  },
+  "readings_that_differed": {
+    "s106": {
+      "code": "",
+      "final": "PASS",
+      "first_reading": "UNSURE",
+      "second_reading": "PASS"
+    },
+    "s107": {
+      "code": "",
+      "final": "PASS",
+      "first_reading": "PASS",
+      "second_reading": "FAIL"
+    },
+    "s137": {
+      "code": "R3",
+      "final": "FAIL",
+      "first_reading": "PASS",
+      "second_reading": "FAIL"
+    }
+  },
+  "replacements": {
+    "counts": {
+      "all_rounds": 3,
+      "limit": 42,
+      "per_stratum_this_round": {
+        "fatty-liver-disease|other-research-article": 1,
+        "type-2-diabetes|randomized-controlled-trial": 1,
+        "type-2-diabetes|review": 1
+      },
+      "this_round": 3
+    },
+    "from_reserve": [],
+    "replaced": {
+      "s027r1": "s027",
+      "s127r1": "s127",
+      "s137r1": "s137"
+    },
+    "round_1_failures": [],
+    "round_cap": 2,
+    "rounds": 1,
+    "source": "key_seal_replacements_1.json, key_seal_confirm.json",
+    "stop_fired": null
+  },
+  "sampled_pass_misses": {
+    "failed_at_reading": 0,
+    "items": [],
+    "sampled": 19
+  },
+  "source_sha256": {
+    "key_candidates.json": "0f0776fe00ca6d6063dbd39d6f28841df35afab0130cdff9c6efde78daad2e16",
+    "key_candidates_filtered.json": "a1edfedad5dab6fe264cf77ab8abfd5aad12bd5e27d4f8913e1a041a1cc0fdd2",
+    "key_candidates_filtered_replacements_1.json": "5372f7e2cb9c1c3f6cde0d36d60df8818afd331f6099cb156b78b41656445cb5",
+    "key_candidates_replacements_1.json": "f0f0974e285acf27d0309ab6e83c17676c5e8ad700eb8eb6e1120316fe7baa37",
+    "key_extension.json": "374bf5e2d3c4fba61df19aac3b1694e276412e6a19278b1a053af7af9d3b29c0",
+    "key_heldout.json": "ad5ee1b8bb26b6481738481534c8ca44a6cfdb0ffa65d7954f3fd950b558864f",
+    "key_main.json": "86fb8cbe0ff6c93a72945251009238115d222cc1ad7a3e1893ad57e2efc8b5bd",
+    "key_review_runs_replacements_1.json": "ad747e26b2e7f1590bcdb66f1c22e1afb53485cede00ac6bcd58d176f2bce5ec",
+    "key_review_runs_v2.json": "05e1cf91e2b699b07d76c2721c9c811cd72b99f2402ac153b44c760ff36275bc",
+    "key_seal_batches.json": "6368ac7bc15aecc9f74dea349c2f820bd7819882dc9d25fe6f1466c67957b35e",
+    "key_seal_confirm.json": "f3157b3d4ce3db0704475c53dba788e636bc6c4830a2a804b155a3b57cdce44f",
+    "key_seal_drafts.json": "ec5d98fb7cba9e429190ce42f1018550a97d1f191b04c110304d0ebb37990709",
+    "key_seal_replacements_1.json": "aab53c45e2f9e13e7255719fcbd9074b7a1a9bdb20df1b9937f2a9f84daffa04",
+    "key_seal_reveal.json": "3b78daffdc0fac7cb71d9a7ef4ab41db6a487db1c36b3c783e9b00e2f47334df",
+    "reading_set.json (private)": "4f9a92b4584861914f9f43c2095a907b119febf1113281cca9d7cb8c69ad356b"
+  },
+  "timing": {
+    "checker_pilot": "not timed: the review was to be timed once, over the full reading set, instead",
+    "drafting_pilot": "median 0.25, max 0.41 minutes per draft (10 drafts, the drafter's wall-clock incl. tool calls)",
+    "review": "not measured: one timing over the full reading set was planned, and none was taken"
+  },
+  "trigger_rule": {
+    "formula": "half-width = 1.96 x sqrt(((b + c) / n - ((b - c) / n) squared) / n), with n = 85 and b, c the two discordant counts (questions one search finds and the other misses)",
+    "if_checked": "the same instructions, fresh plants, the blind rule, the whole-corpus check as run (number filter, blind classification, check-item, the confirm protocol), the step 6 reading; failures DROPPED, never replaced (no drafting after results exist); the final extension n and per-stratum losses reported",
+    "n": 85,
+    "reported_intervals": "the exact McNemar method; the formula above only decides whether to check more",
+    "rule": "After the evaluation's first run on the 85 main questions, the 45 extension questions are checked only if the half-width of the paired difference between the two compared searches is over 0.09.",
+    "threshold": 0.09
+  },
+  "whole_corpus_check": {
+    "decisions": {
+      "added_at_reading": 1,
+      "round1_sheet": {
+        "CONFIRM": 1,
+        "REJECT": 0
+      },
+      "step5_sheet": {
+        "CONFIRM": 57,
+        "REJECT": 3
+      }
+    },
+    "every_run_valid": "each run passed validate2 (every id once, every label real, every quote an exact substring of its candidate, the check-item marked) before its marks were used",
+    "generic_replaced": 0,
+    "gold_exception": {
+      "covers": "gold-set size only",
+      "gold_size": 5,
+      "item": "s023"
+    },
+    "gold_sets_over_limit": {
+      "s023": 5
+    },
+    "replacement_round_1": {
+      "after_number_filter": 112,
+      "candidates_total": 146,
+      "items": 3,
+      "runs": 1
+    },
+    "reviewer_prompt_sha256": "033981040525b3f988b8ca8e4197d243d5552adb278165735df0d4cebf550eaa",
+    "source": "key_candidates*.json, key_candidates_filtered*.json, key_review_runs_v2.json, key_review_runs_replacements_1.json, key_seal_confirm.json",
+    "step5": {
+      "after_number_filter": 3823,
+      "candidates_per_item": {
+        "max": 93,
+        "median": 43,
+        "min": 20
+      },
+      "candidates_total": 5251,
+      "items": 115,
+      "route_hits": {
+        "article": 2781,
+        "question": 2187,
+        "span": 2185
+      },
+      "runs": 19
+    }
+  }
+}

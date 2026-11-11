@@ -1,0 +1,18 @@
+{
+  "candidates_after": 112,
+  "candidates_before": 146,
+  "items": 3,
+  "items_filtered": 1,
+  "items_left_empty": 0,
+  "previous_sha256": "0d3db08118bd8149b884ba3e32c3d678b6edfa03325eecdf146f1f3e326f516a",
+  "removed_per_item": {
+    "g8ko8a": 0,
+    "rg7ws0": 34,
+    "w53z0f": 0
+  },
+  "review_file_sha256": {
+    "g8ko8a": "cdf17d0fe3c3bdca5b6997e175dfac1fcae0f448de657f44691774cd209ec86c",
+    "rg7ws0": "7208b5fbc37e191b76a470885562394fb9c290ef62eb17f1777f06fa5f966b4d",
+    "w53z0f": "c242851337971113e85a5b34a108598702c939173c2680f6961ac2d471d14d66"
+  }
+}

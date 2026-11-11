@@ -15,9 +15,11 @@ from pathlib import Path
 # pytest: tmp_path fixture and raises
 import pytest
 
+from navigator.chunks import QUERY_TOKENS
 from navigator.chunks.models import (
     CANDIDATES,
     DESIGN_LIMIT,
+    QUERY_SIDE,
     LimitError,
     ModelSpec,
     below_design,
@@ -125,3 +127,32 @@ def test_candidate_set_is_the_frozen_five():
 def test_every_candidate_is_pinned_to_a_full_commit():
     # an unpinned or short revision would let a Hub change alter token counts silently
     assert all(c.revision and len(c.revision) == 40 and int(c.revision, 16) >= 0 for c in CANDIDATES)
+
+
+def test_query_side_is_pinned_and_kept_out_of_the_frozen_five():
+    # the query encoder reads only questions, so it must never join the set that sizes chunks
+    assert [q.key for q in QUERY_SIDE] == ["medcpt-query"]
+    assert not {q.repo_id for q in QUERY_SIDE} & {c.repo_id for c in CANDIDATES}
+    assert all(q.revision and len(q.revision) == 40 and int(q.revision, 16) >= 0 for q in QUERY_SIDE)
+    assert all(q.role == "query_encoder" and q.card_limit == 64 for q in QUERY_SIDE)
+
+
+def _query_snapshot() -> Path | None:
+    """The downloaded query-encoder files, or None on a fresh clone (the real-file test then skips)."""
+    try:
+        from navigator.chunks.fetch import snapshot_path
+
+        return snapshot_path(QUERY_SIDE[0])
+    except Exception:  # noqa: BLE001 - any failure to find the files means "not downloaded here": skip
+        return None
+
+
+@pytest.mark.skipif(_query_snapshot() is None, reason="query-encoder files not downloaded (.hf_cache/)")
+def test_real_query_encoder_limit_is_the_card_64_and_a_full_question_fits():
+    result = read_limit(_query_snapshot(), QUERY_SIDE[0])
+    # the settings files say 512; the card's lower cut-off is the one that cuts
+    assert result.considered["config.json max_position_embeddings"] == 512
+    assert result.limit == 64
+    assert "model card" in result.source
+    # a question at the 61-token ceiling plus the two special tokens still fits
+    assert QUERY_TOKENS + 2 <= result.limit

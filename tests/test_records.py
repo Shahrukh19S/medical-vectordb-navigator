@@ -104,3 +104,35 @@ def test_allowlisted_study_name_passes_but_a_real_email_beside_it_is_caught():
     # "Di@bet.es" is a study name in article titles, not an address; a real email in the same text still fails.
     assert records.scan_for_leaks("The Di@bet.es Study; the di@bet.es cohort") == []
     assert records.scan_for_leaks("The Di@bet.es Study, contact someone@example.org") == ["email"]
+
+
+def test_a_write_once_record_is_refused_without_advising_a_flag(tmp_path):
+    """A sealed or chained record is never replaced, so its refusal must not suggest --overwrite."""
+    import pytest
+
+    from navigator.records import RecordError, write_once, write_record
+
+    path = tmp_path / "seal.json"
+    write_once({"a": 1}, path)
+    with pytest.raises(RecordError) as refused:
+        write_once({"a": 2}, path)
+    assert "written once and never replaced" in str(refused.value) and "--overwrite" not in str(refused.value)
+    assert path.read_text(encoding="utf-8") == '{\n  "a": 1\n}\n'
+    # a re-measurable record keeps its advice: there the flag is real
+    with pytest.raises(RecordError, match="--overwrite"):
+        write_record({"a": 2}, path, False)
+
+
+def test_answer_key_commands_write_once_except_the_sample():
+    """Every answer-key writer that can never replace its file uses write_once (only `sample` has --overwrite)."""
+    import re
+    from pathlib import Path
+
+    import navigator.answer_key.__main__ as cli
+
+    source = Path(cli.__file__).read_text(encoding="utf-8")
+    calls = re.findall(r"write_record\(([^()]*(?:\([^()]*\)[^()]*)*)\)", source)
+    assert calls and all("overwrite" in args for args in calls)
+    # the rule, not a count: every overwritable write is the sample's (the only command with a real --overwrite)
+    assert len(calls) == 2 and all("sample_file" in args or "plant_file" in args for args in calls)
+    assert "write_once(" in source

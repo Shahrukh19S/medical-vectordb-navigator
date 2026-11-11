@@ -1,0 +1,956 @@
+{
+  "chunks_fingerprint": "8e6f4001160a48f84651b029753c74a0a2942c5e562ee8e66ece578f19e3377d",
+  "confirm_seal_sha256": "f3157b3d4ce3db0704475c53dba788e636bc6c4830a2a804b155a3b57cdce44f",
+  "count": 20,
+  "fingerprint": "6e2df6bf1f00e98dc8a9f984fb857f1cc5795165eee1f48059b06a535bfb2ff5",
+  "group": "heldout",
+  "questions": [
+    {
+      "core": {
+        "end": 1391,
+        "sha256": "34df53802ea411f12f4e96514a4f96e7f280a53d7ba86173ab3741ad2e840016",
+        "start": 1371
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "e18f19a99002b575799502c5a2105a94",
+      "gold_size": 1,
+      "group": "heldout",
+      "id": "s000",
+      "kept_terms": [
+        "NAFLD"
+      ],
+      "measures": {
+        "kept_share": 0.0909,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.8182,
+        "overlap_without_terms": 0.8,
+        "tokens": {
+          "medcpt-cross": 18,
+          "medcpt-query": 18,
+          "minilm-cross": 21
+        }
+      },
+      "pmcid": "PMC5053538",
+      "question": "Trials of omega-3 fatty acids for NAFLD were graded for methodological quality using which score?",
+      "span": {
+        "end": 1526,
+        "sha256": "a577b5b5c7a961e56e82f004bb246e3ec6a69489aa5ed97cb9beae0babcc4553",
+        "start": 1320
+      },
+      "status": "CHECKED",
+      "stratum": "fatty-liver-disease|meta-analysis-or-systematic-review",
+      "verdict": {
+        "source": "checkers_pass"
+      }
+    },
+    {
+      "core": {
+        "end": 687,
+        "sha256": "270f4b96efbf7ed4a5a60cc55c7f316b852690f868bb6c82546efa3217546fac",
+        "start": 671
+      },
+      "flags": [],
+      "gold_also": [
+        {
+          "chunk_id": "56bda98ca9e3c895b8b9ccc6490b4d93",
+          "decided": "step5_sheet",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "dee97aac30dbfa3ad4a016157a081921",
+          "decided": "step5_sheet",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "gold_main": "f5a3ce8e390ea13486550d8303a26450",
+      "gold_size": 3,
+      "group": "heldout",
+      "id": "s005",
+      "kept_terms": [
+        "low-density lipoprotein cholesterol",
+        "NAFLD"
+      ],
+      "measures": {
+        "kept_share": 0.3333,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.7333,
+        "overlap_without_terms": 0.6,
+        "tokens": {
+          "medcpt-cross": 26,
+          "medcpt-query": 26,
+          "minilm-cross": 36
+        }
+      },
+      "pmcid": "PMC9329390",
+      "question": "Which direction of change in low-density lipoprotein cholesterol came out as a new causal risk factor for NAFLD in a Mendelian randomization analysis?",
+      "span": {
+        "end": 800,
+        "sha256": "7f2ac2815824dba56e7cc5dd27706f1721cb1c2c6cf47e5b39ce458fc5154a0d",
+        "start": 624
+      },
+      "status": "CHECKED",
+      "stratum": "fatty-liver-disease|meta-analysis-or-systematic-review",
+      "verdict": {
+        "source": "checkers_pass"
+      }
+    },
+    {
+      "core": {
+        "end": 922,
+        "sha256": "4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a",
+        "start": 920
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "696b3092a692e89230b0f6eeb17d833a",
+      "gold_size": 1,
+      "group": "heldout",
+      "id": "s020",
+      "kept_terms": [
+        "ATP"
+      ],
+      "measures": {
+        "kept_share": 0.0667,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.5333,
+        "overlap_without_terms": 0.5,
+        "tokens": {
+          "medcpt-cross": 22,
+          "medcpt-query": 22,
+          "minilm-cross": 26
+        }
+      },
+      "pmcid": "PMC12064339",
+      "question": "Once slices failing the ATP viability check were excluded, how many human donor livers remained for the extended hyperthermia exposure?",
+      "span": {
+        "end": 989,
+        "sha256": "48430c67a841f351397b4ebf465d249b711ecec040c51496c5444b0078837a1c",
+        "start": 852
+      },
+      "status": "CHECKED",
+      "stratum": "fatty-liver-disease|other-research-article",
+      "verdict": {
+        "source": "checkers_pass"
+      }
+    },
+    {
+      "core": {
+        "end": 820,
+        "sha256": "dd444cc9a35669ef824299132bf286a5c624b3861df8d61082d7f40d7ba5f573",
+        "start": 807
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "4a4ee4e686aa837e880b645a0951acf8",
+      "gold_size": 1,
+      "group": "heldout",
+      "id": "s021",
+      "kept_terms": [
+        "6-gingerol",
+        "MCD"
+      ],
+      "measures": {
+        "kept_share": 0.25,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.6667,
+        "overlap_without_terms": 0.5556,
+        "tokens": {
+          "medcpt-cross": 22,
+          "medcpt-query": 22,
+          "minilm-cross": 24
+        }
+      },
+      "pmcid": "PMC4344571",
+      "question": "Which daily dose of 6-gingerol eased steatosis and inflammatory damage in MCD-fed mouse livers?",
+      "span": {
+        "end": 893,
+        "sha256": "b131de995ec7ce70174e2918dea3e57dc7a833f27ceda86ed3337343ec2707d6",
+        "start": 795
+      },
+      "status": "CHECKED",
+      "stratum": "fatty-liver-disease|other-research-article",
+      "verdict": {
+        "source": "checkers_pass"
+      }
+    },
+    {
+      "core": {
+        "end": 605,
+        "sha256": "1e59d6781001a836212768fb0644905f1643cee8abc366f1b130486a74c0c014",
+        "start": 589
+      },
+      "flags": [],
+      "gold_also": [
+        {
+          "chunk_id": "7557cdad80c703439796228030f589bb",
+          "decided": "step5_sheet",
+          "routes": [
+            "question",
+            "span"
+          ]
+        },
+        {
+          "chunk_id": "edc08a2b469200c79c641085fcf2dd84",
+          "decided": "step5_sheet",
+          "routes": [
+            "question",
+            "span"
+          ]
+        },
+        {
+          "chunk_id": "ff7309849904309df37bacc4546cb595",
+          "decided": "step5_sheet",
+          "routes": [
+            "question",
+            "span"
+          ]
+        }
+      ],
+      "gold_main": "9119d5d47b46fff8af44daa16ce0f76b",
+      "gold_size": 4,
+      "group": "heldout",
+      "id": "s028",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.7,
+        "overlap_without_terms": 0.7,
+        "tokens": {
+          "medcpt-cross": 17,
+          "medcpt-query": 17,
+          "minilm-cross": 21
+        }
+      },
+      "pmcid": "PMC9406939",
+      "question": "How often do international guidelines advise ultrasound surveillance for people at risk of hepatocellular carcinoma?",
+      "span": {
+        "end": 679,
+        "sha256": "0db59b774b1f9b8751c446c51330cfef62316aece77ae2ac1c01b5f941e72a5a",
+        "start": 441
+      },
+      "status": "CHECKED",
+      "stratum": "fatty-liver-disease|other-research-article",
+      "verdict": {
+        "source": "checkers_pass"
+      }
+    },
+    {
+      "core": {
+        "end": 491,
+        "sha256": "8ec9875e1673c1592e584dcec3348a88fdde1a6da0ea851c4d239fee31d52956",
+        "start": 425
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "8fc8e1117acadc47cd74819f14ab4406",
+      "gold_size": 1,
+      "group": "heldout",
+      "id": "s036",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.6923,
+        "overlap_without_terms": 0.6923,
+        "tokens": {
+          "medcpt-cross": 23,
+          "medcpt-query": 23,
+          "minilm-cross": 32
+        }
+      },
+      "pmcid": "PMC7019437",
+      "question": "What was the primary outcome of the ipragliflozin add-on trial in type 2 diabetes already taking metformin plus pioglitazone?",
+      "span": {
+        "end": 492,
+        "sha256": "f983b9c7434b6e9bb3744ef320aca85737160ea165acfb7cf43195ab74c17b09",
+        "start": 401
+      },
+      "status": "CHECKED",
+      "stratum": "fatty-liver-disease|other-research-article",
+      "verdict": {
+        "source": "checkers_pass"
+      }
+    },
+    {
+      "core": {
+        "end": 640,
+        "sha256": "29a0538adf852056fe0f5db10b7e911a5d23e16d6a76426a8bbe530d5052b6d1",
+        "start": 627
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "e1d410f82c89c382544d8d0c98307924",
+      "gold_size": 1,
+      "group": "heldout",
+      "id": "s046",
+      "kept_terms": [
+        "NAFLD"
+      ],
+      "measures": {
+        "kept_share": 0.0833,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.75,
+        "overlap_without_terms": 0.7273,
+        "tokens": {
+          "medcpt-cross": 19,
+          "medcpt-query": 19,
+          "minilm-cross": 22
+        }
+      },
+      "pmcid": "PMC9892935",
+      "question": "Which group's fasting plasma glucose changed significantly from baseline in the herbal formula trial for NAFLD?",
+      "span": {
+        "end": 651,
+        "sha256": "933ae1a22b0299a1ad7bf36439af8f62af28b788a9df2169c8de819c95466bd8",
+        "start": 455
+      },
+      "status": "CHECKED",
+      "stratum": "fatty-liver-disease|randomized-controlled-trial",
+      "verdict": {
+        "source": "checkers_pass"
+      }
+    },
+    {
+      "core": {
+        "end": 782,
+        "sha256": "d07b91e9f886f97a3271ec3c16fac1b5513f06d8a346f88fae3ee13e04cfea07",
+        "start": 775
+      },
+      "flags": [],
+      "gold_also": [
+        {
+          "chunk_id": "5ef32a94885c0d7cacf43242bd687e7d",
+          "decided": "step5_sheet",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "952d56fa2d8375a96a6fe66ffd78d088",
+          "decided": "step5_sheet",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "c18202d5d92f251282666f45c8ffe269",
+          "decided": "step5_sheet",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "gold_main": "39c7e2984d0431f4f767324c696c98a0",
+      "gold_size": 4,
+      "group": "heldout",
+      "id": "s050",
+      "kept_terms": [
+        "cyanocobalamin",
+        "NAFLD"
+      ],
+      "measures": {
+        "kept_share": 0.2222,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.7778,
+        "overlap_without_terms": 0.7143,
+        "tokens": {
+          "medcpt-cross": 19,
+          "medcpt-query": 19,
+          "minilm-cross": 23
+        }
+      },
+      "pmcid": "PMC9388548",
+      "question": "What daily dose of cyanocobalamin did participants take in the vitamin B12 trial for NAFLD?",
+      "span": {
+        "end": 886,
+        "sha256": "ca94b0cf5b4fb1520bb49fe3f8e059e4a41f4bab2f75038cf064a4bd392abe0a",
+        "start": 726
+      },
+      "status": "CHECKED",
+      "stratum": "fatty-liver-disease|randomized-controlled-trial",
+      "verdict": {
+        "source": "checkers_pass"
+      }
+    },
+    {
+      "core": {
+        "end": 24,
+        "sha256": "e4d638a9160ef46ea9af5c9fcceee588d986e9b6fc30171c3fed816aa118a4a1",
+        "start": 0
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "ab796fe638dda567ae94970b36523f48",
+      "gold_size": 1,
+      "group": "heldout",
+      "id": "s058",
+      "kept_terms": [
+        "MAFLD-related HCCs"
+      ],
+      "measures": {
+        "kept_share": 0.5,
+        "longest_copied_run": 1,
+        "overlap_with_terms": 0.6667,
+        "overlap_without_terms": 0.3333,
+        "tokens": {
+          "medcpt-cross": 13,
+          "medcpt-query": 13,
+          "minilm-cross": 16
+        }
+      },
+      "pmcid": "PMC10572430",
+      "question": "What share of MAFLD-related HCCs arise without cirrhosis?",
+      "span": {
+        "end": 218,
+        "sha256": "2b4a9626119c7716b2e41aac2d91635a008d216ee02ccc3d1353ff83640db59b",
+        "start": 0
+      },
+      "status": "CHECKED",
+      "stratum": "fatty-liver-disease|review",
+      "verdict": {
+        "source": "checkers_pass"
+      }
+    },
+    {
+      "core": {
+        "end": 1575,
+        "sha256": "f229751f43716c5ca830c65af9f46fe3bcabbbecac8c95082e0d4fb5ed924837",
+        "start": 1542
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "86626e67967c002f1ca7db36076af781",
+      "gold_size": 1,
+      "group": "heldout",
+      "id": "s061",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.5833,
+        "overlap_without_terms": 0.5833,
+        "tokens": {
+          "medcpt-cross": 22,
+          "medcpt-query": 22,
+          "minilm-cross": 27
+        }
+      },
+      "pmcid": "PMC7294142",
+      "question": "What is thought to trigger the enhanced SREBP-2 activity linked to free cholesterol build-up in NASH livers?",
+      "span": {
+        "end": 1576,
+        "sha256": "1a09a81d85a3ea9197bf895a8417808203af68a33e4e9cc47f2eb8494dfad638",
+        "start": 1418
+      },
+      "status": "CHECKED",
+      "stratum": "fatty-liver-disease|review",
+      "verdict": {
+        "source": "checkers_pass"
+      }
+    },
+    {
+      "core": {
+        "end": 553,
+        "sha256": "d859f5d413e478773df921c175a93ada9c846bd1d787c9b417df7ff8cc82d285",
+        "start": 535
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "68cb8f9a2ba3899bc723b0a7a4260907",
+      "gold_size": 1,
+      "group": "heldout",
+      "id": "s077",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.9231,
+        "overlap_without_terms": 0.9231,
+        "tokens": {
+          "medcpt-cross": 24,
+          "medcpt-query": 24,
+          "minilm-cross": 24
+        }
+      },
+      "pmcid": "PMC3695948",
+      "question": "About how many cases did the Asian subgroup contain in the meta-analysis of glucose-raising variants and type 2 diabetes?",
+      "span": {
+        "end": 554,
+        "sha256": "ca921dea300561a9eb7a9255971fbd833ed1343154383d43b044c155f051594f",
+        "start": 440
+      },
+      "status": "CHECKED",
+      "stratum": "type-2-diabetes|meta-analysis-or-systematic-review",
+      "verdict": {
+        "source": "checkers_pass"
+      }
+    },
+    {
+      "core": {
+        "end": 1136,
+        "sha256": "fe9bd17e537f5d6c39378c4082cd74fb4054284d8c40969fa9b273af7e2abfea",
+        "start": 1118
+      },
+      "flags": [],
+      "gold_also": [
+        {
+          "chunk_id": "78e36e39ed4f1997525c3196cb1be1c6",
+          "decided": "step5_sheet",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "ce8e356892b68616cb2d4f9ac80fadff",
+          "decided": "step5_sheet",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "d7f68870f858e9d963d76669e4e0c670",
+          "decided": "step5_sheet",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "gold_main": "2de688092b6ff39699e8bb2fb446af51",
+      "gold_size": 4,
+      "group": "heldout",
+      "id": "s082",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.8182,
+        "overlap_without_terms": 0.8182,
+        "tokens": {
+          "medcpt-cross": 17,
+          "medcpt-query": 17,
+          "minilm-cross": 17
+        }
+      },
+      "pmcid": "PMC5732470",
+      "question": "Which taxonomy guided the grouping of outcomes from registered type 2 diabetes trials into core domains?",
+      "span": {
+        "end": 1137,
+        "sha256": "d80de824429cc7c0d9fac6327c1e8e6aba386f89c585d0c85f30511a6697299f",
+        "start": 1028
+      },
+      "status": "CHECKED",
+      "stratum": "type-2-diabetes|meta-analysis-or-systematic-review",
+      "verdict": {
+        "source": "checkers_pass"
+      }
+    },
+    {
+      "core": {
+        "end": 605,
+        "sha256": "e10f857a7d2864895f11f4a593efc52d53884971597df4e717df358e7533c752",
+        "start": 590
+      },
+      "flags": [],
+      "gold_also": [
+        {
+          "chunk_id": "00186501f2e18ae361391cd4e8b79940",
+          "decided": "step5_sheet",
+          "routes": [
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "98bf38726edad949ba5ac876dc8ef68c",
+          "decided": "step5_sheet",
+          "routes": [
+            "article"
+          ]
+        }
+      ],
+      "gold_main": "f8e9684cfbd463c501fca9d930c43898",
+      "gold_size": 3,
+      "group": "heldout",
+      "id": "s091",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.6,
+        "overlap_without_terms": 0.6,
+        "tokens": {
+          "medcpt-cross": 19,
+          "medcpt-query": 19,
+          "minilm-cross": 16
+        }
+      },
+      "pmcid": "PMC3833646",
+      "question": "Which body measure was linked to depression among type 2 diabetes patients in Kathmandu clinics?",
+      "span": {
+        "end": 708,
+        "sha256": "4e9d35e15f2961bd518a9e7b92d7f30be2fae5b606201daed78556769228e1df",
+        "start": 542
+      },
+      "status": "CHECKED",
+      "stratum": "type-2-diabetes|other-research-article",
+      "verdict": {
+        "source": "checkers_pass"
+      }
+    },
+    {
+      "core": {
+        "end": 830,
+        "sha256": "c837649cce43f2729138e72cc315207057ac82599a59be72765a477f22d14a54",
+        "start": 828
+      },
+      "flags": [],
+      "gold_also": [
+        {
+          "chunk_id": "13a6aa10b760ea7fe741f0e3a12d3e81",
+          "decided": "step5_sheet",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "gold_main": "a8ceb84ffac0ee87301d76da5eeb01fd",
+      "gold_size": 2,
+      "group": "heldout",
+      "id": "s095",
+      "kept_terms": [
+        "tRNAThr",
+        "m.15897G>A"
+      ],
+      "measures": {
+        "kept_share": 0.3,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.9,
+        "overlap_without_terms": 0.8571,
+        "tokens": {
+          "medcpt-cross": 22,
+          "medcpt-query": 22,
+          "minilm-cross": 24
+        }
+      },
+      "pmcid": "PMC7011485",
+      "question": "At what average age did diabetes begin in relatives carrying the tRNAThr m.15897G>A mutation?",
+      "span": {
+        "end": 964,
+        "sha256": "1c3b433acfd6653e1fcf754e5ed1f41ebd060576156eda1532fa9353d5dc15ab",
+        "start": 756
+      },
+      "status": "CHECKED",
+      "stratum": "type-2-diabetes|other-research-article",
+      "verdict": {
+        "final": "PASS",
+        "source": "joint_reading"
+      }
+    },
+    {
+      "core": {
+        "end": 372,
+        "sha256": "a07a20c722298e4e7d3dd2ef0053d5a26a78c33299d1215552ca4b7795f1185d",
+        "start": 351
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "083fadb225e68c90e365c39752809573",
+      "gold_size": 1,
+      "group": "heldout",
+      "id": "s106",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.7273,
+        "overlap_without_terms": 0.7273,
+        "tokens": {
+          "medcpt-cross": 20,
+          "medcpt-query": 20,
+          "minilm-cross": 24
+        }
+      },
+      "pmcid": "PMC4046086",
+      "question": "Which retractor lifted the left liver lobe to expose the upper stomach during laparoscopic sleeve gastrectomy?",
+      "span": {
+        "end": 461,
+        "sha256": "a91978861093eff314b7d1c9e0eb117abfa9d64cda70b813c5c7953b6ec0b2b1",
+        "start": 351
+      },
+      "status": "CHECKED",
+      "stratum": "type-2-diabetes|other-research-article",
+      "verdict": {
+        "final": "PASS",
+        "first_reading": "UNSURE",
+        "second_reading": "PASS",
+        "source": "joint_reading"
+      }
+    },
+    {
+      "core": {
+        "end": 94,
+        "sha256": "adfa1ee7a3d167c1907d988abac79a8a3598ac69693f33c86b37b21c7a7ffe03",
+        "start": 86
+      },
+      "flags": [],
+      "gold_also": [
+        {
+          "chunk_id": "e3266ea55b83e70ccb5f76b8ce328cbd",
+          "decided": "step5_sheet",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "gold_main": "b93bee6ece92393e13ec1433a1912ab3",
+      "gold_size": 2,
+      "group": "heldout",
+      "id": "s114",
+      "kept_terms": [],
+      "measures": {
+        "kept_share": 0.0,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.2857,
+        "overlap_without_terms": 0.2857,
+        "tokens": {
+          "medcpt-cross": 14,
+          "medcpt-query": 14,
+          "minilm-cross": 16
+        }
+      },
+      "pmcid": "PMC10084663",
+      "question": "How many women took part in the probiotic trial for prediabetes?",
+      "span": {
+        "end": 165,
+        "sha256": "2a87be94c071362fe0f0942a0126f713fdc59be83d64e256e44adc0f1ba118d2",
+        "start": 0
+      },
+      "status": "CHECKED",
+      "stratum": "type-2-diabetes|other-research-article",
+      "verdict": {
+        "source": "checkers_pass"
+      }
+    },
+    {
+      "core": {
+        "end": 792,
+        "sha256": "24fa7b7a828eafd98b779b78df6ad2bd8ed84edc554f8beb36d01118af17f9f9",
+        "start": 765
+      },
+      "flags": [],
+      "gold_also": [
+        {
+          "chunk_id": "1a7053019b5c68c107a7b726f5ec9137",
+          "decided": "step5_sheet",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "569f104c268d795b97b94d11cdbe09e5",
+          "decided": "step5_sheet",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "gold_main": "ef2679982765131d9f737b1bce4038fd",
+      "gold_size": 3,
+      "group": "heldout",
+      "id": "s119",
+      "kept_terms": [
+        "DSME"
+      ],
+      "measures": {
+        "kept_share": 0.0833,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.5833,
+        "overlap_without_terms": 0.5455,
+        "tokens": {
+          "medcpt-cross": 25,
+          "medcpt-query": 25,
+          "minilm-cross": 26
+        }
+      },
+      "pmcid": "PMC13341371",
+      "question": "How much of the DSME programme did participants need to attend for their distress about diabetes to fall in a clinically meaningful way?",
+      "span": {
+        "end": 897,
+        "sha256": "635ef8e479f6e5b5b2a7552c08fa32faa089b73539b39a1d4668b6633ec4438f",
+        "start": 761
+      },
+      "status": "CHECKED",
+      "stratum": "type-2-diabetes|randomized-controlled-trial",
+      "verdict": {
+        "final": "PASS",
+        "source": "joint_reading"
+      }
+    },
+    {
+      "core": {
+        "end": 194,
+        "sha256": "6a40edf1fc87a29f243a7eefdbed57d19bfe16ab2e039d7ae1a44c097297e2f3",
+        "start": 186
+      },
+      "flags": [],
+      "gold_also": [
+        {
+          "chunk_id": "60dd7ffe632a8578f6ef043783210553",
+          "decided": "added_at_reading",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "gold_main": "9a9d97b7af5dc437a658c2856a19c096",
+      "gold_size": 2,
+      "group": "heldout",
+      "id": "s127r1",
+      "kept_terms": [
+        "Brain Breaks",
+        "T2DM"
+      ],
+      "measures": {
+        "kept_share": 0.2,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.5333,
+        "overlap_without_terms": 0.4167,
+        "tokens": {
+          "medcpt-cross": 26,
+          "medcpt-query": 26,
+          "minilm-cross": 27
+        }
+      },
+      "pmcid": "PMC8430718",
+      "question": "Which mobile messaging app did Malaysian adults living with T2DM have to install to receive Brain Breaks exercise videos in the randomised trial?",
+      "replaces": "s127",
+      "span": {
+        "end": 239,
+        "sha256": "204749bfb4462c75e25e57ad8a3e2e351b357e4ddd65c40dca6bfeafdd746918",
+        "start": 131
+      },
+      "status": "CHECKED",
+      "stratum": "type-2-diabetes|randomized-controlled-trial",
+      "verdict": {
+        "final": "PASS",
+        "source": "read_directly"
+      }
+    },
+    {
+      "core": {
+        "end": 120,
+        "sha256": "bb7b4103df1943f615a93c6ab7d87ce708b9fc1860878d2f894cbd1d7baf7c68",
+        "start": 107
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "51a6ac134c5ef292624fe5777ffb01f2",
+      "gold_size": 1,
+      "group": "heldout",
+      "id": "s134",
+      "kept_terms": [
+        "NNT",
+        "NADPH"
+      ],
+      "measures": {
+        "kept_share": 0.1818,
+        "longest_copied_run": 2,
+        "overlap_with_terms": 0.5455,
+        "overlap_without_terms": 0.4444,
+        "tokens": {
+          "medcpt-cross": 17,
+          "medcpt-query": 17,
+          "minilm-cross": 19
+        }
+      },
+      "pmcid": "PMC10779351",
+      "question": "Which research group showed that NNT running in reverse shapes insulin secretion through mitochondrial NADPH?",
+      "span": {
+        "end": 331,
+        "sha256": "a250dbb790d38db8d4be6de0a1a8ed5df86fedc485526350f945c72835de230b",
+        "start": 98
+      },
+      "status": "CHECKED",
+      "stratum": "type-2-diabetes|review",
+      "verdict": {
+        "source": "checkers_pass"
+      }
+    },
+    {
+      "core": {
+        "end": 259,
+        "sha256": "b5ebc3b7232eb5ad67eaf544a0c13c1e1c95ec774c656d8ed66f731c3c86cf79",
+        "start": 246
+      },
+      "flags": [],
+      "gold_also": [],
+      "gold_main": "0cf9d043b3aadd8facaac03ecf147263",
+      "gold_size": 1,
+      "group": "heldout",
+      "id": "s136",
+      "kept_terms": [
+        "SUA"
+      ],
+      "measures": {
+        "kept_share": 0.0909,
+        "longest_copied_run": 3,
+        "overlap_with_terms": 0.8182,
+        "overlap_without_terms": 0.8,
+        "tokens": {
+          "medcpt-cross": 23,
+          "medcpt-query": 23,
+          "minilm-cross": 25
+        }
+      },
+      "pmcid": "PMC13632354",
+      "question": "With which SGLT2 inhibitor was the smallest SUA reduction reported in a scoping review of gout-related outcomes?",
+      "span": {
+        "end": 358,
+        "sha256": "d70c160b0c6c43258582a452fa0f3723242d2538e8fe1779bb7e3efe140dd21c",
+        "start": 203
+      },
+      "status": "CHECKED",
+      "stratum": "type-2-diabetes|review",
+      "verdict": {
+        "source": "checkers_pass"
+      }
+    }
+  ],
+  "status": "CHECKED",
+  "verdict_sources": {
+    "checkers_pass": "not read by a person: ChatGPT and DeepSeek both PASS, the whole-corpus reviewer no flag",
+    "joint_reading": "read at step 6: a first reading, a second reading, then the first reader's final verdict",
+    "read_directly": "a step 7 replacement, read directly: a first reading, then a second"
+  }
+}

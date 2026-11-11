@@ -1,0 +1,1038 @@
+{
+  "counts": {
+    "added_at_reading": 1,
+    "round1_sheet": {
+      "CONFIRM": 1,
+      "REJECT": 0
+    },
+    "step5_sheet": {
+      "CONFIRM": 57,
+      "REJECT": 3
+    }
+  },
+  "flag_readings": {
+    "s011": {
+      "detail": "2",
+      "final": "fine",
+      "flag": "repeats_span_number"
+    }
+  },
+  "gold": {
+    "s002": {
+      "confirmed": [
+        {
+          "chunk_id": "e9968a9f15235637e9f48eb4b438aad4",
+          "decided": "step5_sheet",
+          "label": "C40",
+          "opaque_id": "szi99o",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s005": {
+      "confirmed": [
+        {
+          "chunk_id": "56bda98ca9e3c895b8b9ccc6490b4d93",
+          "decided": "step5_sheet",
+          "label": "C10",
+          "opaque_id": "le1n3q",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "dee97aac30dbfa3ad4a016157a081921",
+          "decided": "step5_sheet",
+          "label": "C32",
+          "opaque_id": "le1n3q",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s006": {
+      "confirmed": [
+        {
+          "chunk_id": "4ccf66862eba91583a68ce576c4e323e",
+          "decided": "step5_sheet",
+          "label": "C16",
+          "opaque_id": "ac397x",
+          "routes": [
+            "span"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s007": {
+      "confirmed": [
+        {
+          "chunk_id": "6328d4c69cadbc61b1190c62daa37bda",
+          "decided": "step5_sheet",
+          "label": "C17",
+          "opaque_id": "unryge",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "6622e7551f776e7cdbba55ab0c80a1b0",
+          "decided": "step5_sheet",
+          "label": "C19",
+          "opaque_id": "unryge",
+          "routes": [
+            "span",
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "ff290c592e515f58525afc40b1769713",
+          "decided": "step5_sheet",
+          "label": "C40",
+          "opaque_id": "unryge",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": [
+        {
+          "chunk_id": "29983e552a62fc0e892546a86520cac7",
+          "decided": "step5_sheet",
+          "label": "C07",
+          "opaque_id": "unryge",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ]
+    },
+    "s009": {
+      "confirmed": [
+        {
+          "chunk_id": "724b0cba7d308e414d6af5b7d09e0e97",
+          "decided": "step5_sheet",
+          "label": "C18",
+          "opaque_id": "tj4t15",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s014": {
+      "confirmed": [
+        {
+          "chunk_id": "533948f848771a2d4623ac67d74c4e3f",
+          "decided": "step5_sheet",
+          "label": "C09",
+          "opaque_id": "hzrbry",
+          "routes": [
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s022": {
+      "confirmed": [
+        {
+          "chunk_id": "e1864c355f85bd161d48a36385aa3bf1",
+          "decided": "step5_sheet",
+          "label": "C43",
+          "opaque_id": "oqn6sy",
+          "routes": [
+            "question",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s023": {
+      "confirmed": [
+        {
+          "chunk_id": "5c1deca8430ac616793e3d90e67b827e",
+          "decided": "step5_sheet",
+          "label": "C15",
+          "opaque_id": "obwfg7",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "6e1e3c24ee7af6fe902b5590c635848d",
+          "decided": "step5_sheet",
+          "label": "C17",
+          "opaque_id": "obwfg7",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "b695a493fca8338b2a00bfc37435ce1c",
+          "decided": "step5_sheet",
+          "label": "C32",
+          "opaque_id": "obwfg7",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "c765e3c9981760524ce45c2b28e33616",
+          "decided": "step5_sheet",
+          "label": "C33",
+          "opaque_id": "obwfg7",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": [
+        {
+          "chunk_id": "28ae7256f3693f4e16adc7b3fbe1a661",
+          "decided": "step5_sheet",
+          "label": "C05",
+          "opaque_id": "obwfg7",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ]
+    },
+    "s028": {
+      "confirmed": [
+        {
+          "chunk_id": "7557cdad80c703439796228030f589bb",
+          "decided": "step5_sheet",
+          "label": "C25",
+          "opaque_id": "xugkee",
+          "routes": [
+            "question",
+            "span"
+          ]
+        },
+        {
+          "chunk_id": "edc08a2b469200c79c641085fcf2dd84",
+          "decided": "step5_sheet",
+          "label": "C39",
+          "opaque_id": "xugkee",
+          "routes": [
+            "question",
+            "span"
+          ]
+        },
+        {
+          "chunk_id": "ff7309849904309df37bacc4546cb595",
+          "decided": "step5_sheet",
+          "label": "C40",
+          "opaque_id": "xugkee",
+          "routes": [
+            "question",
+            "span"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s030": {
+      "confirmed": [
+        {
+          "chunk_id": "a208a07b286b8074dd4da326af29049e",
+          "decided": "step5_sheet",
+          "label": "C23",
+          "opaque_id": "hh5hdb",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "e728616d687182b36025e161838efa18",
+          "decided": "step5_sheet",
+          "label": "C30",
+          "opaque_id": "hh5hdb",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s032": {
+      "confirmed": [
+        {
+          "chunk_id": "16c809c0c44946b7c0cfde34752c042b",
+          "decided": "step5_sheet",
+          "label": "C03",
+          "opaque_id": "tsot2o",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "d6360ce7920849495bd9a19e1382b1d8",
+          "decided": "step5_sheet",
+          "label": "C32",
+          "opaque_id": "tsot2o",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s033": {
+      "confirmed": [
+        {
+          "chunk_id": "943fa69e307de708770da99689376d6c",
+          "decided": "step5_sheet",
+          "label": "C20",
+          "opaque_id": "pztnvb",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "a8b78697238a8a205cb80c867f303871",
+          "decided": "step5_sheet",
+          "label": "C25",
+          "opaque_id": "pztnvb",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s037": {
+      "confirmed": [
+        {
+          "chunk_id": "00e7bbd073030278e8ab0b8675542d2e",
+          "decided": "step5_sheet",
+          "label": "C01",
+          "opaque_id": "z13p5x",
+          "routes": [
+            "question",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s041": {
+      "confirmed": [
+        {
+          "chunk_id": "6b2aece2175613d256013eb78fa0acf9",
+          "decided": "step5_sheet",
+          "label": "C16",
+          "opaque_id": "fr8xlb",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s048": {
+      "confirmed": [
+        {
+          "chunk_id": "bc5639496f1bb62ad9d72e6dcc7a1e6d",
+          "decided": "step5_sheet",
+          "label": "C34",
+          "opaque_id": "b1nzej",
+          "routes": [
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s050": {
+      "confirmed": [
+        {
+          "chunk_id": "5ef32a94885c0d7cacf43242bd687e7d",
+          "decided": "step5_sheet",
+          "label": "C14",
+          "opaque_id": "fzctnc",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "952d56fa2d8375a96a6fe66ffd78d088",
+          "decided": "step5_sheet",
+          "label": "C28",
+          "opaque_id": "fzctnc",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "c18202d5d92f251282666f45c8ffe269",
+          "decided": "step5_sheet",
+          "label": "C32",
+          "opaque_id": "fzctnc",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s052": {
+      "confirmed": [
+        {
+          "chunk_id": "1b964eab7dd574954f81e1679db076f7",
+          "decided": "step5_sheet",
+          "label": "C09",
+          "opaque_id": "f608u1",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s059": {
+      "confirmed": [
+        {
+          "chunk_id": "0dcf84999153b1d8df41803270b7f49d",
+          "decided": "step5_sheet",
+          "label": "C03",
+          "opaque_id": "c8j9l0",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s066": {
+      "confirmed": [
+        {
+          "chunk_id": "e5f18ee66940debc4db11ddd315c9a1e",
+          "decided": "step5_sheet",
+          "label": "C41",
+          "opaque_id": "wkoup1",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s067": {
+      "confirmed": [
+        {
+          "chunk_id": "6b153ae9a4d5f81cfb1b723ad452e4a3",
+          "decided": "step5_sheet",
+          "label": "C22",
+          "opaque_id": "xhoumb",
+          "routes": [
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s069": {
+      "confirmed": [
+        {
+          "chunk_id": "537726166dcd99b565ac4f59ab1acdfe",
+          "decided": "step5_sheet",
+          "label": "C21",
+          "opaque_id": "sb4i92",
+          "routes": [
+            "question",
+            "span"
+          ]
+        },
+        {
+          "chunk_id": "82d70f7b84d893292efbf9b43aa600c8",
+          "decided": "step5_sheet",
+          "label": "C32",
+          "opaque_id": "sb4i92",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s078": {
+      "confirmed": [
+        {
+          "chunk_id": "1742f2d591be1c84c4e4b5000cae08bd",
+          "decided": "step5_sheet",
+          "label": "C02",
+          "opaque_id": "j57wmb",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "ffe416b0dbf00f3c83fc816de7b2104b",
+          "decided": "step5_sheet",
+          "label": "C42",
+          "opaque_id": "j57wmb",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s080": {
+      "confirmed": [
+        {
+          "chunk_id": "6dda43a8dd3363d6f6e7b610ef34e151",
+          "decided": "step5_sheet",
+          "label": "C10",
+          "opaque_id": "imtga4",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s082": {
+      "confirmed": [
+        {
+          "chunk_id": "78e36e39ed4f1997525c3196cb1be1c6",
+          "decided": "step5_sheet",
+          "label": "C14",
+          "opaque_id": "b60r1y",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "ce8e356892b68616cb2d4f9ac80fadff",
+          "decided": "step5_sheet",
+          "label": "C23",
+          "opaque_id": "b60r1y",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "d7f68870f858e9d963d76669e4e0c670",
+          "decided": "step5_sheet",
+          "label": "C27",
+          "opaque_id": "b60r1y",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s083": {
+      "confirmed": [
+        {
+          "chunk_id": "9ff56e305f4e02808274f6d6ed9d9b7c",
+          "decided": "step5_sheet",
+          "label": "C31",
+          "opaque_id": "hs86sk",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s085": {
+      "confirmed": [
+        {
+          "chunk_id": "23a906fe0d01ee298db18e95f0a6d3d8",
+          "decided": "step5_sheet",
+          "label": "C05",
+          "opaque_id": "f69fg0",
+          "routes": [
+            "span",
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "9ad7a231e2f6a70324002d4eada53f61",
+          "decided": "step5_sheet",
+          "label": "C17",
+          "opaque_id": "f69fg0",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s089": {
+      "confirmed": [
+        {
+          "chunk_id": "911e6649ea4402452fbc8a9ea8555918",
+          "decided": "step5_sheet",
+          "label": "C20",
+          "opaque_id": "woon9q",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s091": {
+      "confirmed": [
+        {
+          "chunk_id": "00186501f2e18ae361391cd4e8b79940",
+          "decided": "step5_sheet",
+          "label": "C01",
+          "opaque_id": "ib9f97",
+          "routes": [
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "98bf38726edad949ba5ac876dc8ef68c",
+          "decided": "step5_sheet",
+          "label": "C33",
+          "opaque_id": "ib9f97",
+          "routes": [
+            "article"
+          ]
+        }
+      ],
+      "rejected": [
+        {
+          "chunk_id": "2ad9b0cd9638596358447e6b473dceff",
+          "decided": "step5_sheet",
+          "label": "C12",
+          "opaque_id": "ib9f97",
+          "routes": [
+            "article"
+          ]
+        }
+      ]
+    },
+    "s095": {
+      "confirmed": [
+        {
+          "chunk_id": "13a6aa10b760ea7fe741f0e3a12d3e81",
+          "decided": "step5_sheet",
+          "label": "C02",
+          "opaque_id": "fkp6rg",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s103": {
+      "confirmed": [
+        {
+          "chunk_id": "85db24636684e158896034d629e2c555",
+          "decided": "step5_sheet",
+          "label": "C18",
+          "opaque_id": "jcufha",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "f4b1ba897574991e1c30b2bfd094be14",
+          "decided": "step5_sheet",
+          "label": "C31",
+          "opaque_id": "jcufha",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s110": {
+      "confirmed": [
+        {
+          "chunk_id": "6f7586fd44115769d17623b493547eec",
+          "decided": "step5_sheet",
+          "label": "C14",
+          "opaque_id": "c6scsy",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s114": {
+      "confirmed": [
+        {
+          "chunk_id": "e3266ea55b83e70ccb5f76b8ce328cbd",
+          "decided": "step5_sheet",
+          "label": "C48",
+          "opaque_id": "z865yf",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s115": {
+      "confirmed": [
+        {
+          "chunk_id": "1af5290641d347214fc754b0ef2508f1",
+          "decided": "step5_sheet",
+          "label": "C04",
+          "opaque_id": "iub14f",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "4281a9e1b5b19fa9acf026b8e563d262",
+          "decided": "step5_sheet",
+          "label": "C05",
+          "opaque_id": "iub14f",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s119": {
+      "confirmed": [
+        {
+          "chunk_id": "1a7053019b5c68c107a7b726f5ec9137",
+          "decided": "step5_sheet",
+          "label": "C03",
+          "opaque_id": "v4ikj0",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        },
+        {
+          "chunk_id": "569f104c268d795b97b94d11cdbe09e5",
+          "decided": "step5_sheet",
+          "label": "C14",
+          "opaque_id": "v4ikj0",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s127r1": {
+      "confirmed": [
+        {
+          "chunk_id": "60dd7ffe632a8578f6ef043783210553",
+          "decided": "added_at_reading",
+          "label": "C05",
+          "opaque_id": "w53z0f",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s137r1": {
+      "confirmed": [
+        {
+          "chunk_id": "3457542a581ce92c8258f8cc42e3301e",
+          "decided": "round1_sheet",
+          "label": "C16",
+          "opaque_id": "g8ko8a",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    "s147": {
+      "confirmed": [
+        {
+          "chunk_id": "e660e4836620cac3ffaf30307223d6f7",
+          "decided": "step5_sheet",
+          "label": "C47",
+          "opaque_id": "d5nz7p",
+          "routes": [
+            "question",
+            "span",
+            "article"
+          ]
+        }
+      ],
+      "rejected": []
+    }
+  },
+  "gold_exception": {
+    "covers": "gold-set size only",
+    "gold_size": 5,
+    "item": "s023"
+  },
+  "gold_limit": 4,
+  "gold_sizes_over_limit": {
+    "s023": 5
+  },
+  "inputs_sha256": {
+    "flag_readings": "90d7df098aaf2ff094732f91229eccdfebb57c1798a8b2718ce63ae64fe080f9",
+    "round1_confirm_sheet": "624b88829c2cbcd13a93bcd19d5bde99b1216d3e130f0e437b6ec48be8ce2e80",
+    "round1_decisions": "4d232cd691b2908b77efdd45870e2e361ec6c100b589c863e6f2b23ad8cab209",
+    "step5_confirm_sheet": "54aec10870c7a8f480c0634b379fe97f07bb664c735baca5f95f239484cf21f3",
+    "step6_decisions": "2f417d91597f434ebfc9a55c34e57ac4a60121e01a34cbf948d7f6add2a4c79b"
+  },
+  "previous_sha256": "ad747e26b2e7f1590bcdb66f1c22e1afb53485cede00ac6bcd58d176f2bce5ec",
+  "verdicts": {
+    "round1_reading": {
+      "s027r1": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s127r1": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s137r1": {
+        "code": "",
+        "final": "PASS"
+      }
+    },
+    "step6_joint_reading": {
+      "s003": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s004": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s009": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s013": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s027": {
+        "code": "R3",
+        "final": "FAIL"
+      },
+      "s035": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s037": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s041": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s044": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s053": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s054": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s059": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s063": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s080": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s083": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s085": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s087": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s090": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s095": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s097": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s100": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s106": {
+        "code": "",
+        "final": "PASS",
+        "first_reading": "UNSURE",
+        "second_reading": "PASS"
+      },
+      "s107": {
+        "code": "",
+        "final": "PASS",
+        "first_reading": "PASS",
+        "second_reading": "FAIL"
+      },
+      "s109": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s118": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s119": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s126": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s127": {
+        "code": "R3",
+        "final": "FAIL"
+      },
+      "s137": {
+        "code": "R3",
+        "final": "FAIL",
+        "first_reading": "PASS",
+        "second_reading": "FAIL"
+      },
+      "s143": {
+        "code": "",
+        "final": "PASS"
+      },
+      "s144": {
+        "code": "",
+        "final": "PASS"
+      }
+    }
+  }
+}

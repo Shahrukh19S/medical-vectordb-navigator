@@ -1,0 +1,200 @@
+{
+  "catch_rates": {
+    "chatgpt": {
+      "caught": [
+        "p4",
+        "p9",
+        "p3",
+        "p0",
+        "p1"
+      ],
+      "missed": [
+        "p6",
+        "p8",
+        "p5",
+        "p7",
+        "p2"
+      ],
+      "plants_caught": 5,
+      "real_entries_failed": 2,
+      "recheck_agreement": {
+        "pairs": 11,
+        "same_verdict": 11
+      },
+      "reply_sha256": {
+        "batch_01_try2.txt": "b981db16a888a52926053e9a6883aab532420be6170acbdf1e5a8b90d145a409",
+        "batch_02_try1.txt": "58b3cdea48faa855beb5cf428f4cbfd1a6467b214d9d67576ea49599838aaf67",
+        "batch_03_try1.txt": "a91356a8b6c9d8bb30aedb174c9e0ad3ffd22b0f9c863e66912084c9313f6e08",
+        "batch_04_try1.txt": "be4156333737c8fdaf4e9d8c8fb8f83b6adf55c3c4de70bd2780c4389b23807d",
+        "batch_05_try1.txt": "f8c83938d29edcfb427f2af5efcedafc73fef006d351ac14ae04cde8d42aa70e",
+        "batch_06_try1.txt": "51297a54b12fbf11374a2a5b8a83b99a5333651e1922b57d62425152117e1b77",
+        "batch_07_try1.txt": "6a8ca5cfce78d6e7c825d73b8e9bc7b26c912af770e9933e44667271289b93f7",
+        "batch_08_try1.txt": "ff70dbf0043e0c5b7d4050894d1f055a311fd08037cb318c8c00b60f53356db1",
+        "batch_09_try1.txt": "7140d7665d09df1c4096365948d03c141e5640ca060a2583169e5675bc532dea"
+      },
+      "route": "chatgpt.com, logged in, temporary chat, unpersonalized; model self-reported GPT-6 (unverified)"
+    },
+    "combined_either_fails": {
+      "caught": [
+        "p4",
+        "p7",
+        "p9",
+        "p3",
+        "p0",
+        "p1"
+      ],
+      "missed": [
+        "p6",
+        "p8",
+        "p5",
+        "p2"
+      ],
+      "plants_caught": 6,
+      "real_entries_failed": 3
+    },
+    "deepseek": {
+      "caught": [
+        "p4",
+        "p7",
+        "p9",
+        "p3",
+        "p0"
+      ],
+      "missed": [
+        "p6",
+        "p8",
+        "p5",
+        "p2",
+        "p1"
+      ],
+      "plants_caught": 5,
+      "real_entries_failed": 1,
+      "recheck_agreement": {
+        "pairs": 11,
+        "same_verdict": 11
+      },
+      "reply_sha256": {
+        "dpsk_batch_01_try1.txt": "3ceb001e556c5f5624560c15ce5fc1fd14727b462a5ac34fba6ac63f4f39b1d1",
+        "dpsk_batch_02_try1.txt": "fdbb942758cc0668cf6b511f1c953cfb85e24f89c059cd038966d97b3d25ebf6",
+        "dpsk_batch_03_try1.txt": "e55b26c1bbc23577c95ffe6ff8772d2e8bfcd9b729569900cf5ab86ffde5257d",
+        "dpsk_batch_04_try1.txt": "c2d62b485184ea184678c4103f313e1d2fbbbc125993846daa5d14a8bde43185",
+        "dpsk_batch_05_try1.txt": "f8c83938d29edcfb427f2af5efcedafc73fef006d351ac14ae04cde8d42aa70e",
+        "dpsk_batch_06_try1.txt": "df09f8b15bf2db34f42c2ea7c8616da191724417587e76feeb0cb6cff7ff2aba",
+        "dpsk_batch_07_try1.txt": "6a8ca5cfce78d6e7c825d73b8e9bc7b26c912af770e9933e44667271289b93f7",
+        "dpsk_batch_08_try1.txt": "4e8f642ad000f3b8a4f73e3d3b4f34bea3d59a9a2a177bb9f96062e6aa901e06",
+        "dpsk_batch_09_try1.txt": "395409cc7be8ec29c67534cc594f22b19bf99edef2314c89b52f8bb08f5d86d8"
+      },
+      "route": "DeepSeek web chat, DeepThink mode, a new chat per batch"
+    },
+    "whole_corpus_reviewer_flag": {
+      "caught": [
+        "p0",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p7",
+        "p8",
+        "p9"
+      ],
+      "plants_caught": 8
+    }
+  },
+  "disclosures": [
+    "the plant pool's per-stratum counts were shown at the sample stop, so items from a stratum with no plant were knowably real",
+    "at the whole-corpus check, 35 items (plants among them) were discussed in depth with the assistant, who knew the plants; ChatGPT saw 15 of them in temporary chats",
+    "a question seen twice in the batches was knowably real (re-checks are drawn from real questions only)",
+    "each checker's FAIL counts were visible before the reveal, which bounded its catch count",
+    "the plants were revealed before the human review, so no human catch rate exists"
+  ],
+  "human_catch_rate": "not measured: the plants were revealed before the human review",
+  "plants": [
+    {
+      "batch": 1,
+      "batch_id": "a7f9w5",
+      "chunk_id": "e72af985f2dfdfc4943e3f46cb601f1d",
+      "item": "p4",
+      "whole_corpus_check_id": "mwniui",
+      "written_flaw": "R6"
+    },
+    {
+      "batch": 8,
+      "batch_id": "ap72nh",
+      "chunk_id": "a0d13a15275fd9b2df76cf934fe83d59",
+      "item": "p6",
+      "whole_corpus_check_id": "vddow2",
+      "written_flaw": "R5"
+    },
+    {
+      "batch": 5,
+      "batch_id": "ib5q1r",
+      "chunk_id": "c007f9c370940202ea157e6768b0f313",
+      "item": "p8",
+      "whole_corpus_check_id": "vndo6p",
+      "written_flaw": "R8"
+    },
+    {
+      "batch": 7,
+      "batch_id": "qsx67i",
+      "chunk_id": "f0f9d88c4bb1aee9a666707a10f73b19",
+      "item": "p5",
+      "whole_corpus_check_id": "q8wh8z",
+      "written_flaw": "R2"
+    },
+    {
+      "batch": 6,
+      "batch_id": "ug5x0z",
+      "chunk_id": "7c85b1d04f8af71decf054c18ebb3bdd",
+      "item": "p7",
+      "whole_corpus_check_id": "xcoz0q",
+      "written_flaw": "R7"
+    },
+    {
+      "batch": 4,
+      "batch_id": "ulz2xd",
+      "chunk_id": "ee7d9b3526c84e09c7a77aa0eb89029b",
+      "item": "p9",
+      "whole_corpus_check_id": "bjf76e",
+      "written_flaw": "R1-partial"
+    },
+    {
+      "batch": 2,
+      "batch_id": "w6qlr8",
+      "chunk_id": "fb03be088a52e60339d817aaddd5577d",
+      "item": "p3",
+      "whole_corpus_check_id": "c7nas5",
+      "written_flaw": "R3"
+    },
+    {
+      "batch": 1,
+      "batch_id": "wm4zwb",
+      "chunk_id": "7ccb07964207bedd8f8f86bcaa72e75a",
+      "item": "p2",
+      "whole_corpus_check_id": "eqmpi1",
+      "written_flaw": "R4"
+    },
+    {
+      "batch": 3,
+      "batch_id": "yl5qcy",
+      "chunk_id": "093458ceef85b9fd603af384848d6289",
+      "item": "p0",
+      "whole_corpus_check_id": "eymu9f",
+      "written_flaw": "R1"
+    },
+    {
+      "batch": 4,
+      "batch_id": "zd0vmc",
+      "chunk_id": "88e74a6e83ebd9eb8f02b6615b234b72",
+      "item": "p1",
+      "whole_corpus_check_id": "u55xr7",
+      "written_flaw": "R7"
+    }
+  ],
+  "previous_sha256": "6368ac7bc15aecc9f74dea349c2f820bd7819882dc9d25fe6f1466c67957b35e",
+  "salt": "b25b5d569f0270991cf4c46a34906faa",
+  "seals_reproduced": [
+    "key_seal_drafts.json plants",
+    "key_seal_batches.json private map"
+  ],
+  "trust_bar": "8 of 10 plants"
+}

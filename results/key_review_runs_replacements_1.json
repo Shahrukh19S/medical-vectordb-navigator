@@ -1,0 +1,17 @@
+{
+  "chars_per_token": 4,
+  "check_item": "one per run: the last item's source passage, sentences reordered, in its second half",
+  "estimated_tokens": {
+    "x1r01": 45887
+  },
+  "previous_sha256": "5372f7e2cb9c1c3f6cde0d36d60df8818afd331f6099cb156b78b41656445cb5",
+  "prompt_sha256": "033981040525b3f988b8ca8e4197d243d5552adb278165735df0d4cebf550eaa",
+  "run_token_budget": 90000,
+  "runs": {
+    "x1r01": [
+      "g8ko8a",
+      "rg7ws0",
+      "w53z0f"
+    ]
+  }
+}

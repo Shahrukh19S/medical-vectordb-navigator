@@ -3,7 +3,8 @@
 Two rules protect anything this project writes into `results/` or `manifest/`:
 - No secrets or personal data: a record is scanned for API keys, service hosts, local paths, email
   addresses and ORCID identifiers BEFORE it is written; any hit aborts the write.
-- No silent overwrite: an existing record is a measurement; replacing it needs an explicit `overwrite`.
+- No silent overwrite: an existing record is a measurement; replacing it needs an explicit `overwrite`, and a
+  write-once record (`write_once`) can never be replaced at all.
 
 Both the Pinecone smoke script and the corpus pipeline import these, so the rules live in one place.
 """
@@ -78,3 +79,16 @@ def write_text(text: str, path: Path, overwrite: bool, error_cls: type[Exception
 def write_record(record: dict | list, path: Path, overwrite: bool, error_cls: type[Exception] = RecordError) -> None:
     """Serialise `record` as JSON and write it through `write_text` (leak scan + overwrite refusal)."""
     write_text(serialise(record), path, overwrite, error_cls)
+
+
+def write_once(record: dict | list, path: Path, error_cls: type[Exception] = RecordError) -> None:
+    """Write a record that no command may ever replace (a seal, a chained record, a reviewer file).
+
+    `write_record` with overwrite=False refuses too, but its message advises "--overwrite", a flag that
+    exists only on commands allowed to re-measure. For a write-once record that advice is wrong twice over:
+    no such flag works, and replacing a sealed record is exactly what must not happen. So the refusal here
+    says what is true and names no flag.
+    """
+    if path.exists():
+        raise error_cls(f"{path.name} already exists: this record is written once and never replaced")
+    write_record(record, path, False, error_cls)

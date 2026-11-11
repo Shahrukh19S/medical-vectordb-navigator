@@ -1,0 +1,67 @@
+{
+  "batch_size": 15,
+  "batches": [
+    {
+      "items": 15,
+      "message_sha256": "240705fd5c693cbaab2e86e45a38f4b958e6dac2d100bf8fa2bb3894f6174942",
+      "number": 1
+    },
+    {
+      "items": 15,
+      "message_sha256": "28a28a57fed99efdfbb7143eed58ad9c19f8b9a226437373e4283e3d7d469b89",
+      "number": 2
+    },
+    {
+      "items": 15,
+      "message_sha256": "8f7bf87d42178f10055f52f30ea03134318899d330b95d97a872ca7f14f788ed",
+      "number": 3
+    },
+    {
+      "items": 15,
+      "message_sha256": "f1b286ea4fdf1023b76716641ba6aeeaf26e120486a5f34f4f42b1abae43578a",
+      "number": 4
+    },
+    {
+      "items": 15,
+      "message_sha256": "08911622ebab6e49ab4c49ec0b1a8c2b49a2bce0c78a7e763497c98644950650",
+      "number": 5
+    },
+    {
+      "items": 15,
+      "message_sha256": "88a5acd583806b2e50d8d536a596d72bb7e66ba838125755ccc2ad3e8d017617",
+      "number": 6
+    },
+    {
+      "items": 15,
+      "message_sha256": "758b3caf55cd1b2df1c90d934dd9db71d69fa75a27ddfc56c0927b6d0d83408e",
+      "number": 7
+    },
+    {
+      "items": 15,
+      "message_sha256": "b3e00881bf67e9ee85ae0a00ba7d851b52d39328963b53116d6fec5021b66f75",
+      "number": 8
+    },
+    {
+      "items": 6,
+      "message_sha256": "1b96695a70bea2f4fdbff9b90201ad9c86747f679fd5086b61fb7b55bd83091c",
+      "number": 9
+    }
+  ],
+  "confirm_sheet_sha256": "54aec10870c7a8f480c0634b379fe97f07bb664c735baca5f95f239484cf21f3",
+  "instructions_sha256": "e3340159360cfb97ec8db9702d28928b4006f475c4cf53ff7a3e693727c68350",
+  "items": 126,
+  "items_by_kind": {
+    "plant": 10,
+    "real": 105,
+    "recheck": 11
+  },
+  "order_attempts": 2,
+  "previous_sha256": "05e1cf91e2b699b07d76c2721c9c811cd72b99f2402ac153b44c760ff36275bc",
+  "private_map_salted_sha256": "e02f8d492b26bdf4d454e0ec90e1c6fce7092cbd91f48a634333430323bb108f",
+  "rules": {
+    "ids": "6 characters from a salted generator, none used by the whole-corpus check",
+    "order": "seeded shuffle with the salt; a re-check copy never shares a batch with its original",
+    "reading_sample": "every FAIL; the first 20% of PASS items in the sealed sample order (every PASS if the checker caught fewer than 8 of the 10 controls); every re-check pair whose verdicts disagree",
+    "rechecks": "11 real questions, seeded from the split seed and the salt; never a plant"
+  }
+}

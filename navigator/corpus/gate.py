@@ -46,7 +46,7 @@ from pathlib import Path
 from navigator.corpus import buckets, jats, licences, sample, sources, topics
 from navigator.corpus.fetch import Fetcher, FetchError
 
-MIN_BODY_WORDS = 300  # minimum body length; a real article is far longer (the shortest included is 422)
+MIN_BODY_WORDS = 300  # minimum body length; a real article is far longer (the shortest included is 880)
 OFF_TOPIC_MAX_MENTIONS = 2  # body mentions at or below this, with the topic absent from the title = off topic
 
 # Articles excluded by hand after manual review of the manifest, each with its evidence. Checked before anything
