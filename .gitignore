@@ -41,4 +41,6 @@ data/chunks/
 # answer-key working files: drafts, candidates and checker batches carry passage text, and the plant list and its
 # salt must stay unseen until the reveal; committed key records hold ids, offsets and hashes only
 data/key/
+# embedding vectors for the frozen chunks: large and rebuilt from pinned model revisions; only reports are committed
+data/embeddings/
 .hf_cache/

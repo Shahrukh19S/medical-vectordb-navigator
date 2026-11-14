@@ -1,0 +1,60 @@
+{
+  "chunks": {
+    "chunks_jsonl_sha256": "81fc548f389d27cde74117029b3d05fe988499afcfeeae8aa8bb778b6c03c96d",
+    "count": 12364,
+    "fingerprint": "8e6f4001160a48f84651b029753c74a0a2942c5e562ee8e66ece578f19e3377d",
+    "ids_sha256_in_row_order": "405f27d1f38a0b639a39eea25ae49480635a01f83237ce9caf482d8031e48d35",
+    "tokens": 3429576
+  },
+  "encoder": {
+    "key": "medcpt-article",
+    "repo": "ncbi/MedCPT-Article-Encoder",
+    "revision": "d05a736da4bb84ee4057b7f7999485be6ed85465",
+    "rule": {
+      "normalised": false,
+      "pair_input": true,
+      "pooling": "cls"
+    },
+    "weight_file": "model.safetensors",
+    "weight_sha256": "a5d5ffe4d8666c1d0aa15f371b94fc3492ca8f927e5621abd4b3ee9fc845b0f3"
+  },
+  "machine": {
+    "compute_capability": "7.5",
+    "cuda_runtime": "12.8",
+    "device": "cuda",
+    "gpu_memory_gib": 4.0,
+    "torch": "2.11.0+cu128",
+    "transformers": "5.22.2"
+  },
+  "run": {
+    "batch_size": 16,
+    "chunks_per_second": 14.28,
+    "date": "2026-11-14",
+    "embedding_seconds": 866.0,
+    "excluded_from_timing": {
+      "load_seconds": 3.4,
+      "weight_check_seconds": 1.0
+    },
+    "order": "longest first, rows restored to chunk-file order",
+    "peak_gpu_memory_gib": 0.64,
+    "precision": "float32",
+    "tokens_per_second": 3960.1
+  },
+  "spot_check": {
+    "chunks": 5,
+    "min_cosine_alone_vs_saved": 1.0,
+    "seed": 20261114
+  },
+  "vectors": {
+    "dtype": "float32",
+    "file": "data/embeddings/medcpt-article.npy",
+    "norm_max": 9.7993,
+    "norm_min": 8.1273,
+    "sha256": "db7ffa0eb3a7e21e32e53fdcfc28bad39dc230d1d8515b740783772676b55a5e",
+    "shape": [
+      12364,
+      768
+    ]
+  },
+  "what": "chunk vectors for one encoder: every frozen chunk, one row each, rows in chunk-file order"
+}

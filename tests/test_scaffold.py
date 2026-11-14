@@ -39,4 +39,12 @@ def test_env_example_is_not_ignored():
 
 def test_private_handoff_folder_is_ignored():
     # Build-internal notes live in _handoff/ and never reach the public repo.
-    assert _git_ignores("_handoff/BUILD-PLAN.md")
+    assert _git_ignores("_handoff/PINECONE-FACTS.md")
+
+
+def test_embedding_vectors_are_ignored_but_embedding_code_is_not():
+    # The two folders share a name on purpose: data/embeddings/ holds the large vector files (rebuilt from
+    # pinned model revisions, so never committed) and navigator/embeddings/ holds the code that builds them.
+    # Checking both proves the ignore rule is anchored to data/ and cannot swallow the package by accident.
+    assert _git_ignores("data/embeddings/medcpt-article.npy")
+    assert not _git_ignores("navigator/embeddings/__init__.py")

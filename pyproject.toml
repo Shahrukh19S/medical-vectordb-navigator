@@ -4,8 +4,10 @@ version = "0.1.0"
 description = "Cited, filterable hybrid search over open-licensed biomedical literature on Pinecone."
 requires-python = ">=3.13"
 dependencies = [
+    "numpy>=2.5.4",
     "pinecone>=10.2.0",
     "python-dotenv>=1.2.4",
+    "torch==2.11.0",
     "transformers>=5.22.2",
 ]
 
@@ -14,6 +16,17 @@ dev = [
     "pytest>=9.2.0",
     "ruff>=0.17.3",
 ]
+
+# PyTorch's own wheel index for CUDA 12.8 builds. Marked explicit so it serves ONLY the
+# packages pointed at it below; every other dependency still comes from PyPI.
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+# Route torch to the CUDA index above (PyPI's Windows torch wheel is CPU-only).
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
 
 [build-system]
 requires = ["uv_build>=0.11,<0.12"]

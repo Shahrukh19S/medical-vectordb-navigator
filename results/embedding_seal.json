@@ -1,0 +1,198 @@
+{
+  "body": {
+    "feasibility": {
+      "assumed_busiest_month": {
+        "demo_read_units": 1000,
+        "evaluation_runs": 20,
+        "full_ingests": 1,
+        "full_reingests": 2,
+        "questions": 105,
+        "searches_per_question": 2
+      },
+      "per_dimensions": {
+        "1024": {
+          "busiest_month_read_share": 0.0021,
+          "busiest_month_read_units": 2050.0,
+          "busiest_month_write_share": 0.1853,
+          "busiest_month_write_units": 370675,
+          "fits_starter": true,
+          "read_units_per_search": 0.25,
+          "storage_gb": 0.074,
+          "write_units_per_ingest": 74135
+        },
+        "384": {
+          "busiest_month_read_share": 0.0021,
+          "busiest_month_read_units": 2050.0,
+          "busiest_month_write_share": 0.1062,
+          "busiest_month_write_units": 212415,
+          "fits_starter": true,
+          "read_units_per_search": 0.25,
+          "storage_gb": 0.042,
+          "write_units_per_ingest": 42483
+        },
+        "768": {
+          "busiest_month_read_share": 0.0021,
+          "busiest_month_read_units": 2050.0,
+          "busiest_month_write_share": 0.1537,
+          "busiest_month_write_units": 307370,
+          "fits_starter": true,
+          "read_units_per_search": 0.25,
+          "storage_gb": 0.061,
+          "write_units_per_ingest": 61474
+        }
+      },
+      "starter_month": {
+        "read_units": 1000000,
+        "write_units": 2000000
+      },
+      "status": "INFERRED: the run counts are assumptions for stages not yet planned",
+      "use": "a checked cost line for the winner, never a tie-break"
+    },
+    "inputs": {
+      "chunks": {
+        "chunks_jsonl_sha256": "81fc548f389d27cde74117029b3d05fe988499afcfeeae8aa8bb778b6c03c96d",
+        "fingerprint": "8e6f4001160a48f84651b029753c74a0a2942c5e562ee8e66ece578f19e3377d"
+      },
+      "records": {
+        "results/chunk_report.json": "18700d6871cc63cee245ceb6917f249aa307426528922125ba10f0ebfcd9b4c6",
+        "results/key_main.json": "86fb8cbe0ff6c93a72945251009238115d222cc1ad7a3e1893ad57e2efc8b5bd",
+        "results/key_report.json": "9cebb3de6e056cc4d2b3da5f82281153035f11ae8cd59d4e416b6d8aac3253e1"
+      },
+      "runs": {
+        "bge-m3": {
+          "dimensions": 1024,
+          "embedding_seconds": 3631.4,
+          "ids_sha256_in_row_order": "405f27d1f38a0b639a39eea25ae49480635a01f83237ce9caf482d8031e48d35",
+          "record": "results/embedding_run_bge-m3.json",
+          "record_sha256": "0504327d1d62244bc0cddcaa86b2edcd6d53e8a3fd0a61f5bfec1d215de5b787",
+          "vector_file": "data/embeddings/bge-m3.npy",
+          "vector_sha256": "2df9ccd2f84e8d5d8a176c97ce03782b22979e0a3ab43cf9aa9e0f33aee9d0a8"
+        },
+        "bge-small": {
+          "dimensions": 384,
+          "embedding_seconds": 288.6,
+          "ids_sha256_in_row_order": "405f27d1f38a0b639a39eea25ae49480635a01f83237ce9caf482d8031e48d35",
+          "record": "results/embedding_run_bge-small.json",
+          "record_sha256": "8164263349a2877e89232c8329410cb502cfafe737f75cfb8d3523f06d74215f",
+          "vector_file": "data/embeddings/bge-small.npy",
+          "vector_sha256": "90547b86328148721a2cc60088dd51dcbed1223f5f0ee3a3ba7e0d26317de89c"
+        },
+        "medcpt-article": {
+          "dimensions": 768,
+          "embedding_seconds": 866.0,
+          "ids_sha256_in_row_order": "405f27d1f38a0b639a39eea25ae49480635a01f83237ce9caf482d8031e48d35",
+          "record": "results/embedding_run_medcpt-article.json",
+          "record_sha256": "32a0d89a6d5a8542592e3fccbba95260fe61574c736bb5260b721f604d8fe1e9",
+          "vector_file": "data/embeddings/medcpt-article.npy",
+          "vector_sha256": "db7ffa0eb3a7e21e32e53fdcfc28bad39dc230d1d8515b740783772676b55a5e"
+        }
+      }
+    },
+    "judged_ids": {
+      "file": "results/key_judged_ids.json",
+      "sha256": "8a74dbc36d849df8b7e96cf3ab9b0299bfdb9a256d68036834161fa1e906c128"
+    },
+    "rules": {
+      "held_out": "the 20 held-out questions are not opened at this stage; they open once, after every later choice",
+      "k": {
+        "fixed_without": "no model was scored on any key question before k was fixed, and no pooled number was used",
+        "max_stored_depth": 50,
+        "single_dense_depth": true,
+        "source": {
+          "commit": "84ab7ae",
+          "file": "src/adaptive_rag/config.py",
+          "line": 91,
+          "repository": "adaptive-rag-docs",
+          "text": "DENSE_POOL = 30  # passages the meaning search contributes before merging"
+        },
+        "stands_for": "the dense candidate list: how many passages the meaning search hands to the later merge (with keyword search) and reranking stages, so a passage the model ranks below this depth can never reach an answer",
+        "value": 30
+      },
+      "metrics": {
+        "descriptive": {
+          "article_hit": "a question counts when any top-30 chunk comes from an article that holds one of its gold chunks; generous by design, descriptive only",
+          "hit_at": [
+            5,
+            10,
+            50
+          ],
+          "mrr": "mean over questions of 1 / rank of the first gold chunk, 0 when none is in the top 10",
+          "mrr_depth": 10,
+          "unjudged_share": "per question, the share of the top 30 ids that no reviewer was shown for that question (key_judged_ids.json); reported as the mean over questions"
+        },
+        "exact_ties": "hit counts are whole numbers and MRR is an exact fraction, so a tie is never rounding",
+        "gold": "the main gold chunk plus every confirmed extra gold chunk, as frozen in the main key",
+        "primary": "hit@30: a question counts as found when any of its gold chunks is in the top 30"
+      },
+      "questions": {
+        "bge-m3": "the question alone (its card: no instruction needed)",
+        "bge-small": "the card's instruction in front of each question: 'Represent this sentence for searching relevant passages: '",
+        "medcpt-article": "the MedCPT query encoder; every question at most 64 tokens (its card's limit)",
+        "precision": "float32 for every encoder (measured faster than float16 on this card)",
+        "stored": "question vectors are never written; the scores record holds a SHA-256 of their bytes"
+      },
+      "search": {
+        "control": "BM25 over header, blank line, body; k1 1.2, b 0.75; scored, never chosen",
+        "equal_scores": "ordered by chunk id",
+        "method": "exact dot product of each question vector with every chunk vector, no approximate index",
+        "vectors": "both BGE models unit length (their cards normalise); MedCPT raw (its card's training)"
+      },
+      "statistics": {
+        "difference": {
+          "method": "seeded paired bootstrap, 95% percentile interval",
+          "order": "bge-m3 minus medcpt-article",
+          "resamples": 20000,
+          "seed": 20260914,
+          "values": "per-question hit at k, 1 or 0, over the same 85 question ids"
+        },
+        "naming_note": "the key report's word 'exact' names the McNemar test; McNemar gives a p-value, not an interval",
+        "per_model": "95% Wilson score interval around hit@k",
+        "significance": {
+          "alpha": 0.05,
+          "test": "exact McNemar on the discordant questions, two-sided"
+        }
+      },
+      "trigger": {
+        "depth": 30,
+        "formula": "half-width = 1.96 x sqrt(((b + c) / n - ((b - c) / n) squared) / n)",
+        "if_fired": "the 45 extension questions are checked by a separate, reviewed step before anything is re-scored; no code for that step exists when this seal is written",
+        "n": 85,
+        "pair": [
+          "medcpt-article",
+          "bge-m3"
+        ],
+        "threshold": 0.09
+      },
+      "winner": {
+        "challenger": "bge-small",
+        "control": "bm25",
+        "primary_pair": [
+          "medcpt-article",
+          "bge-m3"
+        ],
+        "steps": [
+          "the higher hit@30 count wins, significant or not; the interval is reported beside it",
+          "on an exact tie: the higher MRR@10",
+          "on a further tie: the lower measured chunk embedding time (copied below from the run records)",
+          "bge-small replaces the winner only when its hit@30 count is HIGHER and the exact McNemar p against the winner is below 0.05 (the test is two-sided, so the direction is checked too)",
+          "the keyword control is never chosen"
+        ]
+      }
+    },
+    "scoring_code": {
+      "navigator/answer_key/bm25.py": "b297700de45909a7923db8649275824f395abe925e21a4866f01390e9281c448",
+      "navigator/embeddings/encoders.py": "05b3776e4d89f252f26119899f1af015d2bd5c410915f04f116087c7e54464d8",
+      "navigator/embeddings/score.py": "413faa74c8b5ba76bdb0984a7db862b3a249d46c58d7d780a1fe522104350c2f",
+      "navigator/embeddings/seal.py": "246f14ae4760e33c542dbcd41ce92617e0d03624abf454a99a72ca64fb552b40",
+      "navigator/embeddings/search.py": "52f3daa170331ac1f221644ef5d4884881bcbfbd137837402ff911be52e7e278",
+      "navigator/embeddings/significance.py": "32837d0923b7907c330647937e5baf17a7467f78190a82fd0116f847a8d9201d"
+    },
+    "tie_break_embedding_seconds": {
+      "bge-m3": 3631.4,
+      "bge-small": 288.6,
+      "medcpt-article": 866.0
+    }
+  },
+  "body_sha256": "066cc4aad33b20732b19d3608544b1724bc95a947db63606e4d7c95cd047b502",
+  "what": "the scoring rules, inputs and code, fixed before any question was scored"
+}

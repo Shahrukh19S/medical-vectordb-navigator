@@ -1,0 +1,60 @@
+{
+  "chunks": {
+    "chunks_jsonl_sha256": "81fc548f389d27cde74117029b3d05fe988499afcfeeae8aa8bb778b6c03c96d",
+    "count": 12364,
+    "fingerprint": "8e6f4001160a48f84651b029753c74a0a2942c5e562ee8e66ece578f19e3377d",
+    "ids_sha256_in_row_order": "405f27d1f38a0b639a39eea25ae49480635a01f83237ce9caf482d8031e48d35",
+    "tokens": 4396147
+  },
+  "encoder": {
+    "key": "bge-m3",
+    "repo": "BAAI/bge-m3",
+    "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "rule": {
+      "normalised": true,
+      "pair_input": false,
+      "pooling": "cls"
+    },
+    "weight_file": "pytorch_model.bin",
+    "weight_sha256": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38"
+  },
+  "machine": {
+    "compute_capability": "7.5",
+    "cuda_runtime": "12.8",
+    "device": "cuda",
+    "gpu_memory_gib": 4.0,
+    "torch": "2.11.0+cu128",
+    "transformers": "5.22.2"
+  },
+  "run": {
+    "batch_size": 16,
+    "chunks_per_second": 3.4,
+    "date": "2026-11-14",
+    "embedding_seconds": 3631.4,
+    "excluded_from_timing": {
+      "load_seconds": 5.2,
+      "weight_check_seconds": 19.1
+    },
+    "order": "longest first, rows restored to chunk-file order",
+    "peak_gpu_memory_gib": 2.5,
+    "precision": "float32",
+    "tokens_per_second": 1210.6
+  },
+  "spot_check": {
+    "chunks": 5,
+    "min_cosine_alone_vs_saved": 1.0,
+    "seed": 20261114
+  },
+  "vectors": {
+    "dtype": "float32",
+    "file": "data/embeddings/bge-m3.npy",
+    "norm_max": 1.0,
+    "norm_min": 1.0,
+    "sha256": "2df9ccd2f84e8d5d8a176c97ce03782b22979e0a3ab43cf9aa9e0f33aee9d0a8",
+    "shape": [
+      12364,
+      1024
+    ]
+  },
+  "what": "chunk vectors for one encoder: every frozen chunk, one row each, rows in chunk-file order"
+}

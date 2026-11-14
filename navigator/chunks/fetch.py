@@ -37,7 +37,7 @@ FILES = (
 )
 
 
-def _require_pin(spec: ModelSpec) -> str:
+def require_pin(spec: ModelSpec) -> str:
     """The pinned commit, or an error: an unpinned download would follow whatever the Hub holds today."""
     if not spec.revision:
         raise ValueError(f"{spec.repo_id}: no pinned revision in models.CANDIDATES")
@@ -47,7 +47,7 @@ def _require_pin(spec: ModelSpec) -> str:
 def download(spec: ModelSpec) -> Path:
     """Fetch the listed files of `spec` at its pinned commit into the cache; return the snapshot folder."""
     return Path(
-        snapshot_download(spec.repo_id, revision=_require_pin(spec), allow_patterns=list(FILES), cache_dir=HF_CACHE_DIR)
+        snapshot_download(spec.repo_id, revision=require_pin(spec), allow_patterns=list(FILES), cache_dir=HF_CACHE_DIR)
     )
 
 
@@ -56,7 +56,7 @@ def snapshot_path(spec: ModelSpec) -> Path:
     return Path(
         snapshot_download(
             spec.repo_id,
-            revision=_require_pin(spec),
+            revision=require_pin(spec),
             allow_patterns=list(FILES),
             cache_dir=HF_CACHE_DIR,
             local_files_only=True,
