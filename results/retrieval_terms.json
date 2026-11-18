@@ -1,0 +1,188 @@
+{
+  "decision": {
+    "fill_reserved_keyword_field": true,
+    "keep_pinecone_word_search": false,
+    "reason": "a check failed: term check"
+  },
+  "ranking_check": {
+    "bm25_hits": 85,
+    "depth": 25,
+    "max_shortfall": 2,
+    "passed": true,
+    "pinecone_hits": 85,
+    "questions": 85
+  },
+  "sample_sha256": "4fe20e69da0c8f552e2c37d4d5a17441cef92a1ca0faa389ad37df1f3a2d7364",
+  "settings": {
+    "keyword_depth": 25,
+    "min_chunks": 3,
+    "ranking_max_shortfall": 2,
+    "rule_shapes": [
+      "greek",
+      "hyphenated",
+      "mixed",
+      "uppercase"
+    ],
+    "seed": 20261117,
+    "term_pass_share": 0.9,
+    "terms_per_shape": 5,
+    "text_field_settings": {
+      "language": "en",
+      "stemming": false,
+      "stop_words": false
+    }
+  },
+  "term_check": {
+    "failing": [
+      "THR-β",
+      "μg/L",
+      "English-language"
+    ],
+    "passed": false,
+    "rule_terms": 20,
+    "rule_terms_passing": 17
+  },
+  "terms": [
+    {
+      "R": 4,
+      "shape": "greek",
+      "share": 1.0,
+      "term": "Aβ42",
+      "true_in_top_R": 4
+    },
+    {
+      "R": 3,
+      "shape": "greek",
+      "share": 1.0,
+      "term": "CaMKKβ",
+      "true_in_top_R": 3
+    },
+    {
+      "R": 3,
+      "shape": "greek",
+      "share": 1.0,
+      "term": "GPIbα",
+      "true_in_top_R": 3
+    },
+    {
+      "R": 8,
+      "shape": "greek",
+      "share": 0.75,
+      "term": "THR-β",
+      "true_in_top_R": 6
+    },
+    {
+      "R": 9,
+      "shape": "greek",
+      "share": 0.6667,
+      "term": "μg/L",
+      "true_in_top_R": 6
+    },
+    {
+      "R": 121,
+      "shape": "hyphenated",
+      "share": 0.9752,
+      "term": "Diet-Fed",
+      "true_in_top_R": 118
+    },
+    {
+      "R": 7,
+      "shape": "hyphenated",
+      "share": 0.4286,
+      "term": "English-language",
+      "true_in_top_R": 3
+    },
+    {
+      "R": 9,
+      "shape": "hyphenated",
+      "share": 1.0,
+      "term": "Six-week-old",
+      "true_in_top_R": 9
+    },
+    {
+      "R": 8,
+      "shape": "hyphenated",
+      "share": 1.0,
+      "term": "WT-NCD",
+      "true_in_top_R": 8
+    },
+    {
+      "R": 3,
+      "shape": "hyphenated",
+      "share": 1.0,
+      "term": "p-IRS-1",
+      "true_in_top_R": 3
+    },
+    {
+      "R": 4,
+      "shape": "mixed",
+      "share": 1.0,
+      "term": "G3A",
+      "true_in_top_R": 4
+    },
+    {
+      "R": 39,
+      "shape": "mixed",
+      "share": 1.0,
+      "term": "GLUT4",
+      "true_in_top_R": 39
+    },
+    {
+      "R": 15,
+      "shape": "mixed",
+      "share": 1.0,
+      "term": "HDL3",
+      "true_in_top_R": 15
+    },
+    {
+      "R": 3,
+      "shape": "mixed",
+      "share": 1.0,
+      "term": "IL18",
+      "true_in_top_R": 3
+    },
+    {
+      "R": 3,
+      "shape": "mixed",
+      "share": 1.0,
+      "term": "NaHCO3",
+      "true_in_top_R": 3
+    },
+    {
+      "R": 16,
+      "shape": "uppercase",
+      "share": 1.0,
+      "term": "EASL",
+      "true_in_top_R": 16
+    },
+    {
+      "R": 4,
+      "shape": "uppercase",
+      "share": 1.0,
+      "term": "GADPH",
+      "true_in_top_R": 4
+    },
+    {
+      "R": 3,
+      "shape": "uppercase",
+      "share": 1.0,
+      "term": "OPTN",
+      "true_in_top_R": 3
+    },
+    {
+      "R": 8,
+      "shape": "uppercase",
+      "share": 1.0,
+      "term": "OTC",
+      "true_in_top_R": 8
+    },
+    {
+      "R": 4,
+      "shape": "uppercase",
+      "share": 1.0,
+      "term": "SDT",
+      "true_in_top_R": 4
+    }
+  ],
+  "what": "keyword checks: Pinecone's word search on sampled corpus terms and on the main questions"
+}

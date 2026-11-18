@@ -1,0 +1,99 @@
+{
+  "date": "2026-11-18",
+  "note": "a few calls each: the order of magnitude only; local times depend on this machine",
+  "prompt": {
+    "fingerprint": "09d65f4bab88",
+    "version": "v2"
+  },
+  "questions": [
+    "s002",
+    "s004",
+    "s009"
+  ],
+  "tiers": {
+    "ollama": {
+      "median_seconds": 37.65,
+      "model": "qwen2.5:7b",
+      "rows": [
+        {
+          "class": "answer",
+          "question": "s002",
+          "seconds": 44.0,
+          "usage": {
+            "input_tokens": 2271,
+            "output_tokens": 60,
+            "thinking_tokens": 0
+          }
+        },
+        {
+          "class": "not_supported",
+          "question": "s004",
+          "seconds": 28.34,
+          "usage": {
+            "input_tokens": 2253,
+            "output_tokens": 11,
+            "thinking_tokens": 0
+          }
+        },
+        {
+          "class": "answer",
+          "question": "s009",
+          "seconds": 37.65,
+          "usage": {
+            "input_tokens": 2298,
+            "output_tokens": 58,
+            "thinking_tokens": 0
+          }
+        }
+      ],
+      "settings": {
+        "base_url": "http://localhost:11434",
+        "num_ctx": 8192
+      },
+      "warm_up_seconds": 139.78
+    },
+    "openrouter": {
+      "median_seconds": 4.28,
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "rows": [
+        {
+          "class": "answer",
+          "question": "s002",
+          "seconds": 3.92,
+          "usage": {
+            "input_tokens": 2244,
+            "output_tokens": 347,
+            "thinking_tokens": 271
+          }
+        },
+        {
+          "class": "not_supported",
+          "question": "s004",
+          "seconds": 7.23,
+          "usage": {
+            "input_tokens": 2255,
+            "output_tokens": 290,
+            "thinking_tokens": 278
+          }
+        },
+        {
+          "class": "answer",
+          "question": "s009",
+          "seconds": 4.28,
+          "usage": {
+            "input_tokens": 2294,
+            "output_tokens": 375,
+            "thinking_tokens": 337
+          }
+        }
+      ],
+      "settings": {
+        "max_retries": 0,
+        "openai_api_base": "https://openrouter.ai/api/v1",
+        "request_timeout": 60.0
+      },
+      "warm_up_seconds": 1.69
+    }
+  },
+  "what": "answer time of each fallback model on three main questions, after one warm-up call each"
+}

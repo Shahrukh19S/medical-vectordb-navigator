@@ -4,9 +4,16 @@ version = "0.1.0"
 description = "Cited, filterable hybrid search over open-licensed biomedical literature on Pinecone."
 requires-python = ">=3.13"
 dependencies = [
+    "langchain>=1.4.0,<2",
+    "langchain-community==0.3.31",
+    "langchain-core>=1.6.1,<2",
+    "langchain-google-genai>=4.4.0,<5",
+    "langchain-ollama>=1.1.0,<2",
+    "langchain-openai>=1.6.0,<2",
     "numpy>=2.5.4",
     "pinecone>=10.2.0",
     "python-dotenv>=1.2.4",
+    "ragas==0.4.3",
     "torch==2.11.0",
     "transformers>=5.22.2",
 ]

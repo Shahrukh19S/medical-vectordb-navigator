@@ -1,0 +1,112 @@
+{
+  "canary": [
+    {
+      "expected": "b6618124a9ffd58e5c2f1c640eb1db1b",
+      "got": "b6618124a9ffd58e5c2f1c640eb1db1b",
+      "row": 0
+    },
+    {
+      "expected": "35dcdc627f920e5053f5231b2547680b",
+      "got": "35dcdc627f920e5053f5231b2547680b",
+      "row": 6181
+    },
+    {
+      "expected": "a67bca3424a0726445f9a98e257b4c4e",
+      "got": "a67bca3424a0726445f9a98e257b4c4e",
+      "row": 12363
+    }
+  ],
+  "date": "2026-11-17",
+  "index": {
+    "deployment": {
+      "cloud": "aws",
+      "deployment_type": "managed",
+      "region": "us-east-1"
+    },
+    "fields": {
+      "dense": {
+        "dimension": 1024,
+        "metric": "dotproduct",
+        "type": "dense_vector"
+      },
+      "passage": {
+        "full_text_search": {
+          "language": "en",
+          "stemming": false,
+          "stop_words": false
+        },
+        "type": "string"
+      },
+      "sparse": {
+        "filled": false,
+        "type": "sparse_vector"
+      }
+    },
+    "metadata_fields": [
+      "pmcid",
+      "path",
+      "order",
+      "start",
+      "end",
+      "pmid",
+      "doi",
+      "title",
+      "journal",
+      "year",
+      "topic",
+      "topics",
+      "bucket",
+      "licence_family",
+      "licence_version",
+      "licence_url",
+      "pmc_url"
+    ],
+    "name": "navigator-bge-m3",
+    "namespace": "articles"
+  },
+  "inputs": {
+    "chunk_ids_sha256_in_row_order": "405f27d1f38a0b639a39eea25ae49480635a01f83237ce9caf482d8031e48d35",
+    "chunks_fingerprint": "8e6f4001160a48f84651b029753c74a0a2942c5e562ee8e66ece578f19e3377d",
+    "manifest": "manifest/manifest.json",
+    "vector_file": "data/embeddings/bge-m3.npy",
+    "vector_sha256": "2df9ccd2f84e8d5d8a176c97ce03782b22979e0a3ab43cf9aa9e0f33aee9d0a8"
+  },
+  "parity": {
+    "depth": 30,
+    "exact_hits": 83,
+    "hosted_hits": 83,
+    "identical_lists": 29,
+    "mean_overlap": 0.9965,
+    "min_overlap": 0.9667,
+    "passed": true,
+    "question_vectors_sha256": "229baa5597e8b21a7906c1a7eb1af16da87e755e58c2edf879007e5c0a7f9597",
+    "questions": 85,
+    "rule": {
+      "min_hits": 82,
+      "min_mean_overlap": 0.95
+    }
+  },
+  "sdk": "pinecone 10.2.0",
+  "timings": {
+    "create_seconds": 3.1,
+    "rest_seconds_to_count": 0.3,
+    "seconds_to_count": 0.3
+  },
+  "upload": {
+    "pilot": {
+      "requests": 14,
+      "seconds": 11.1,
+      "sent": 1000,
+      "upserted": 1000
+    },
+    "rest": {
+      "requests": 159,
+      "seconds": 84.6,
+      "sent": 11364,
+      "upserted": 11364
+    },
+    "total_documents": 12364
+  },
+  "what": "the Pinecone index built from the frozen chunks and the saved bge-m3 vectors, and its parity check",
+  "write_units": "not reported by the SDK for document upserts; read from the console (see the project notes)"
+}

@@ -1,0 +1,247 @@
+{
+  "choice": {
+    "engine": "fallback",
+    "fill_reserved_keyword_field": true,
+    "reason": "both failed the term check; the fallback passed more terms"
+  },
+  "coverage": {
+    "carrying_exact_word_numbers": 12364,
+    "chunks": 12364,
+    "missing": []
+  },
+  "fill": {
+    "chunks": 12364,
+    "requests": 124,
+    "seconds": 117.2,
+    "widest_chunk": 234
+  },
+  "parity": {
+    "disagreements": [
+      {
+        "agree": false,
+        "missing": [],
+        "outside": [
+          "29e5281e880af56e3ee4572a7303d105"
+        ],
+        "query": "s002"
+      },
+      {
+        "agree": false,
+        "missing": [],
+        "outside": [
+          "7ccb07964207bedd8f8f86bcaa72e75a"
+        ],
+        "query": "s014"
+      },
+      {
+        "agree": false,
+        "missing": [],
+        "outside": [
+          "0ab88bb669060211ff406909150928c0"
+        ],
+        "query": "s019"
+      },
+      {
+        "agree": false,
+        "missing": [],
+        "outside": [
+          "c421e0c91dfa3bc805944185bcbad4bc"
+        ],
+        "query": "s026"
+      },
+      {
+        "agree": false,
+        "missing": [],
+        "outside": [
+          "6b153ae9a4d5f81cfb1b723ad452e4a3"
+        ],
+        "query": "s067"
+      },
+      {
+        "agree": false,
+        "missing": [],
+        "outside": [
+          "b92b38874921d7458ea3a35d91cebe8e"
+        ],
+        "query": "s074"
+      },
+      {
+        "agree": false,
+        "missing": [],
+        "outside": [
+          "2af7bccb64885c7aff3a702bdd3cc190"
+        ],
+        "query": "s138"
+      }
+    ],
+    "queries": 105
+  },
+  "ranking_check": {
+    "bm25_hits": 85,
+    "depth": 25,
+    "fallback_hits": 85,
+    "max_shortfall": 2,
+    "passed": true,
+    "questions": 85
+  },
+  "scoring": "the sealed BM25 formula (same idf, k1, b); query weight 1 per distinct word",
+  "splitter": "the sealed BM25 words plus every hyphen-joined term kept whole, lowercased",
+  "term_check": {
+    "failing": [
+      "μg/L",
+      "English-language"
+    ],
+    "passed": false,
+    "rule_terms": 20,
+    "rule_terms_passing": 18
+  },
+  "terms": [
+    {
+      "R": 4,
+      "shape": "greek",
+      "share": 1.0,
+      "term": "Aβ42",
+      "true_in_top_R": 4
+    },
+    {
+      "R": 3,
+      "shape": "greek",
+      "share": 1.0,
+      "term": "CaMKKβ",
+      "true_in_top_R": 3
+    },
+    {
+      "R": 3,
+      "shape": "greek",
+      "share": 1.0,
+      "term": "GPIbα",
+      "true_in_top_R": 3
+    },
+    {
+      "R": 8,
+      "shape": "greek",
+      "share": 1.0,
+      "term": "THR-β",
+      "true_in_top_R": 8
+    },
+    {
+      "R": 9,
+      "shape": "greek",
+      "share": 0.1111,
+      "term": "μg/L",
+      "true_in_top_R": 1
+    },
+    {
+      "R": 121,
+      "shape": "hyphenated",
+      "share": 0.9587,
+      "term": "Diet-Fed",
+      "true_in_top_R": 116
+    },
+    {
+      "R": 7,
+      "shape": "hyphenated",
+      "share": 0.8571,
+      "term": "English-language",
+      "true_in_top_R": 6
+    },
+    {
+      "R": 9,
+      "shape": "hyphenated",
+      "share": 1.0,
+      "term": "Six-week-old",
+      "true_in_top_R": 9
+    },
+    {
+      "R": 8,
+      "shape": "hyphenated",
+      "share": 1.0,
+      "term": "WT-NCD",
+      "true_in_top_R": 8
+    },
+    {
+      "R": 3,
+      "shape": "hyphenated",
+      "share": 1.0,
+      "term": "p-IRS-1",
+      "true_in_top_R": 3
+    },
+    {
+      "R": 4,
+      "shape": "mixed",
+      "share": 1.0,
+      "term": "G3A",
+      "true_in_top_R": 4
+    },
+    {
+      "R": 39,
+      "shape": "mixed",
+      "share": 1.0,
+      "term": "GLUT4",
+      "true_in_top_R": 39
+    },
+    {
+      "R": 15,
+      "shape": "mixed",
+      "share": 1.0,
+      "term": "HDL3",
+      "true_in_top_R": 15
+    },
+    {
+      "R": 3,
+      "shape": "mixed",
+      "share": 1.0,
+      "term": "IL18",
+      "true_in_top_R": 3
+    },
+    {
+      "R": 3,
+      "shape": "mixed",
+      "share": 1.0,
+      "term": "NaHCO3",
+      "true_in_top_R": 3
+    },
+    {
+      "R": 16,
+      "shape": "uppercase",
+      "share": 1.0,
+      "term": "EASL",
+      "true_in_top_R": 16
+    },
+    {
+      "R": 4,
+      "shape": "uppercase",
+      "share": 1.0,
+      "term": "GADPH",
+      "true_in_top_R": 4
+    },
+    {
+      "R": 3,
+      "shape": "uppercase",
+      "share": 1.0,
+      "term": "OPTN",
+      "true_in_top_R": 3
+    },
+    {
+      "R": 8,
+      "shape": "uppercase",
+      "share": 1.0,
+      "term": "OTC",
+      "true_in_top_R": 8
+    },
+    {
+      "R": 4,
+      "shape": "uppercase",
+      "share": 1.0,
+      "term": "SDT",
+      "true_in_top_R": 4
+    }
+  ],
+  "vocabulary": {
+    "file": "data/retrieval/vocabulary.json",
+    "sha256": "9526cf17aad1a22c0d651af34de12a501f77a4879c825d5a4dce82834a7191c0",
+    "words": 54409
+  },
+  "what": "the fallback keyword weights: filled into the sparse field, then checked in Pinecone",
+  "write_units": "read from the console (see the project notes)"
+}

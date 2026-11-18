@@ -1,0 +1,26 @@
+{
+  "depths": {
+    "dense": 30,
+    "keyword": 25
+  },
+  "index": {
+    "name": "navigator-bge-m3",
+    "namespace": "articles"
+  },
+  "questions": 85,
+  "seconds": {
+    "dense": {
+      "median": 0.2176,
+      "p95": 0.2859
+    },
+    "fetch": {
+      "median": 0.2267,
+      "p95": 0.2817
+    },
+    "keyword": {
+      "median": 0.2141,
+      "p95": 0.2829
+    }
+  },
+  "what": "live first-stage time per main question: hosted meaning search, keyword search, passage fetch"
+}

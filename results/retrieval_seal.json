@@ -1,0 +1,173 @@
+{
+  "body": {
+    "embedding_seal": {
+      "body_sha256": "066cc4aad33b20732b19d3608544b1724bc95a947db63606e4d7c95cd047b502",
+      "file": "results/embedding_seal.json"
+    },
+    "inputs": {
+      "chunks": {
+        "file": "data/chunks/chunks.jsonl",
+        "fingerprint": "8e6f4001160a48f84651b029753c74a0a2942c5e562ee8e66ece578f19e3377d",
+        "sha256": "81fc548f389d27cde74117029b3d05fe988499afcfeeae8aa8bb778b6c03c96d"
+      },
+      "first_stage": {
+        "keyword_engine": "own BM25 weights in the sparse field",
+        "keyword_parity_relative_tolerance": 0.002,
+        "question_vectors_sha256": "229baa5597e8b21a7906c1a7eb1af16da87e755e58c2edf879007e5c0a7f9597",
+        "vocabulary_sha256": "9526cf17aad1a22c0d651af34de12a501f77a4879c825d5a4dce82834a7191c0"
+      },
+      "records": {
+        "results/key_judged_ids.json": "8a74dbc36d849df8b7e96cf3ab9b0299bfdb9a256d68036834161fa1e906c128",
+        "results/key_main.json": "86fb8cbe0ff6c93a72945251009238115d222cc1ad7a3e1893ad57e2efc8b5bd",
+        "results/retrieval_index.json": "ddc59fc6342375565b2f9159427c97ad323686b2b81da4cec0427d873c82b569",
+        "results/retrieval_rankings_main.json": "10cd8f824128329410250b37ada59b657656c39e8cdc08c2acdbc66f06ac7cda",
+        "results/retrieval_terms_fallback.json": "e1fc33f40f42313cdeee46856ea4108311c15048f8fb7835db5658ffe0bb2077"
+      },
+      "rerankers": {
+        "medcpt-cross": {
+          "file": "pytorch_model.bin",
+          "sha256": "61d5ccd48869e03500544525fc231641d7daa9ba267b202c82724750038dc1e0",
+          "size": 437998062
+        },
+        "minilm-cross": {
+          "file": "model.safetensors",
+          "sha256": "821d1aa69520101d6e0737f78a042ae25b19e5cb9160701909d10434f4aeb0ae",
+          "size": 90870598
+        }
+      }
+    },
+    "rules": {
+      "depths": {
+        "dense": 30,
+        "fused": 50,
+        "keyword": 25,
+        "rrf_k": 60
+      },
+      "held_out": {
+        "failures": "a question over the MedCPT query encoder's 64-token limit makes that model 'not scored' while every other system is scored; any other failure: a bug fix only, one re-run under a second recorded opening whose reason names the failure, disclosed; a second failure ends the held-out check",
+        "judged_ids": "the held-out questions' judged ids built by the same function that built the main questions' list (navigator/embeddings/seal.py judged_ids), imported unchanged, after the opening",
+        "metrics": "for the embedding comparison, its own primary depth and descriptive depths; for the hosted and pipeline setups, hit@5 plus the descriptive depths above, MRR@10 and the unjudged share; a list 30 deep reports its hit@50 as its hit@30",
+        "opening": "opened once, by name with a reason, after every retrieval and answer choice is fixed; the scoring code is rehearsed on the main questions first and its SHA-256 written in a record just before the opening, which the reason names",
+        "questions": 20,
+        "statistics": "95% Wilson interval per system; n = 20, so a sanity check, not a second selection",
+        "systems": {
+          "chosen_pipeline": "the setup chosen on the main questions under this seal, from a live first stage",
+          "embedding_comparison": "the three embedding models by exact search and the BM25 keyword search, through the earlier comparison's own functions imported unchanged (its question handling, depths and scoring)",
+          "hosted_dense": "the hosted meaning search, top 30",
+          "hybrid": "the merged list with no reranker, from a live first stage"
+        }
+      },
+      "k": {
+        "evidence": "the number of passages the answer model reads, taken from the earlier retrieval pipeline's setting (read at source before this seal); every setup hands on exactly this many",
+        "value": 5
+      },
+      "latency": "the merge and rerank seconds per question are measured here; the live first-stage search time is measured separately by the query command",
+      "metrics": {
+        "descriptive": {
+          "article_hit": "a question counts when any of the 5 comes from an article holding one of its gold chunks; generous by design, descriptive only",
+          "hit_at": [
+            10,
+            25,
+            30,
+            50
+          ],
+          "mrr": "mean over questions of 1 / rank of the first gold chunk in the whole order, 0 below 10",
+          "mrr_depth": 10,
+          "short_lists": "a list shorter than a depth reports its full length there (keyword: 25)",
+          "unjudged_share": "per question, the share of the 5 handed on that no reviewer was shown for that question (key_judged_ids.json); reported as the mean over questions"
+        },
+        "exact_ties": "hit counts are whole numbers and MRR is an exact fraction, so a tie is never rounding",
+        "gold": "the main gold chunk plus every confirmed extra gold chunk, as frozen in the main key",
+        "primary": "hit@5: a question counts as found when any of its gold chunks is among the 5 handed on"
+      },
+      "rerankers": {
+        "input": "the pair [question, passage], the passage being exactly the text the index holds",
+        "max_length": 512,
+        "one_at_a_time": "one reranker on the GPU at a time, released before the next loads",
+        "precision": "float32",
+        "repeatability": "each reranker scores every question twice; the two orders are compared and the number of questions whose order differs is reported; the first pass counts",
+        "too_long_question": "a question too long to leave room for a passage stops the score: never skipped",
+        "truncation": "only the passage is ever cut, never the question; cut pairs are counted and reported"
+      },
+      "setups": {
+        "all": [
+          "dense",
+          "keyword",
+          "hybrid",
+          "hybrid+minilm-cross",
+          "hybrid+medcpt-cross"
+        ],
+        "contestants": [
+          "hybrid",
+          "hybrid+minilm-cross",
+          "hybrid+medcpt-cross"
+        ],
+        "first_stage": "the meaning and keyword lists come from the frozen record of the main questions, so no score depends on a live service",
+        "how": {
+          "dense": "the meaning search's top 30 alone",
+          "hybrid": "both lists merged by reciprocal rank fusion (constant 60) into the top 50, no reranker",
+          "hybrid+medcpt-cross": "the merged 50 re-scored by the MedCPT cross-encoder",
+          "hybrid+minilm-cross": "the merged 50 re-scored by the MiniLM L6 v2 cross-encoder",
+          "keyword": "the keyword search's top 25 alone"
+        },
+        "references": [
+          "dense",
+          "keyword"
+        ]
+      },
+      "statistics": {
+        "difference": {
+          "method": "seeded paired bootstrap, 95% percentile interval",
+          "order": "second minus first, per pair",
+          "resamples": 20000,
+          "seed": 20260914,
+          "values": "per-question hit at 5, 1 or 0, over the same question ids"
+        },
+        "pairs": [
+          [
+            "hybrid",
+            "hybrid+minilm-cross"
+          ],
+          [
+            "hybrid",
+            "hybrid+medcpt-cross"
+          ],
+          [
+            "hybrid+minilm-cross",
+            "hybrid+medcpt-cross"
+          ]
+        ],
+        "per_setup": "95% Wilson score interval around hit@5",
+        "significance": {
+          "alpha": 0.05,
+          "test": "exact McNemar on the discordant questions, two-sided"
+        },
+        "use": "descriptive only: the winner rule above decides, these show how sure the difference is"
+      },
+      "winner": {
+        "contestants": [
+          "hybrid",
+          "hybrid+minilm-cross",
+          "hybrid+medcpt-cross"
+        ],
+        "steps": [
+          "the highest hit@5 count wins, significant or not; its Wilson interval is reported beside it",
+          "on an exact tie: the higher MRR@10",
+          "on a further tie: the lower median seconds per question for the merge and rerank stages, measured in the same run, after each reranker's warm-up call",
+          "on a still further tie: the earlier setup in the contestant order above (fewer moving parts first)",
+          "a reference setup is never chosen"
+        ]
+      }
+    },
+    "scoring_code": {
+      "navigator/retrieval/__init__.py": "ffe2e46afb0da2590a2e847e9cf8cafd3713583cec0363a8e86368d085980acf",
+      "navigator/retrieval/fusion_rrf.py": "fcb0b604de15d92da13de6325ca5fcb12a92edc5d54541da109ed5161ba70afd",
+      "navigator/retrieval/hybrid_pipeline.py": "dd3116f382fb2466ed15ce681dfcfe4575c4b22fcfbcaf78b052212924539cfc",
+      "navigator/retrieval/rerankers.py": "fc89476672d14887c180a2bbefa6d62915f67d451b597b5db5bc15d774db6498",
+      "navigator/retrieval/retrieval_score.py": "8c8752ea36bc65a4e7e9d6edbc913eca5ff6a5f5516187a91ad9589aafbe8858",
+      "navigator/retrieval/retrieval_seal.py": "b687663d12126bf213a982746847b4b911d68610010e41841b6a24d3d0a220f4"
+    }
+  },
+  "body_sha256": "97f1c73c592816ebbda0756085c6cb4f46b363b09b579d5a34b2725191c391d5",
+  "what": "the rules, inputs and code for choosing the retrieval pipeline, fixed before any of it was scored"
+}
