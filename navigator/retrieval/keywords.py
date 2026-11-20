@@ -318,14 +318,19 @@ def query_sparse(query: str, number: dict[str, int]) -> dict:
     return {"indices": indices, "values": [1.0] * len(indices)}
 
 
-def sparse_search(ix: Any, sparse: dict, top_k: int) -> list[tuple[str, float]]:
-    """Pinecone's search over the filled field: (id, score) best first. An empty query returns nothing."""
+def sparse_search(ix: Any, sparse: dict, top_k: int, filter: dict | None = None) -> list[tuple[str, float]]:
+    """Pinecone's search over the filled field: (id, score) best first. An empty query returns nothing.
+
+    `filter` restricts the documents searched; with none, no `filter` argument is sent (the call is unchanged).
+    """
     if not sparse["indices"]:
         return []
+    extra = {} if filter is None else {"filter": filter}
     response = ix.documents.search(
         namespace=cfg.NAMESPACE,
         top_k=top_k,
         score_by=[{"type": "sparse_vector", "field": cfg.SPARSE_FIELD, "sparse_values": sparse}],
+        **extra,
     )
     return [(match.id, float(match.score)) for match in response.matches]
 

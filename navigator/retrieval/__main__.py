@@ -552,7 +552,12 @@ def run_ask(question: str, setup: str | None, answer: bool = False) -> int:
     the hosted model first; a fallback answer is labelled with the model that wrote it).
     """
     from navigator.embeddings.score import encode_questions
-    from navigator.retrieval.citations import EXCERPT_CHARACTERS, cited_search, format_citation
+    from navigator.retrieval.citations import (
+        EXCERPT_CHARACTERS,
+        NON_DIAGNOSTIC_STATEMENT,
+        cited_search,
+        format_citation,
+    )
     from navigator.retrieval.rerankers import Reranker
 
     setup = setup or chosen_setup()
@@ -591,7 +596,7 @@ def run_ask(question: str, setup: str | None, answer: bool = False) -> int:
         print(f"   {excerpt}...")
     print()
     print("Time per stage (s): " + ", ".join(f"{s.name} {s.seconds:.3f}" for s in result.steps))
-    print("Not medical advice: passages from research articles, for reading the evidence, not for diagnosis.")
+    print(NON_DIAGNOSTIC_STATEMENT)
     return 0
 
 
@@ -620,6 +625,96 @@ def run_latency(record_path: str | None) -> int:
         path.write_text(json.dumps(record, indent=1), encoding="utf-8")
     print(f"written: {path.relative_to(index.ROOT).as_posix()}")
     return 0
+
+
+def verify_both_seals() -> None:
+    """Prove both seals and every file they pin are unchanged (raises SealError, which the caller turns into STOP)."""
+    from navigator.embeddings import seal as embedding_seal
+    from navigator.retrieval import retrieval_seal
+
+    embedding_seal.verify_seal()
+    retrieval_seal.verify_seal()
+
+
+def run_filters(preview: bool) -> int:
+    """The live filter checks (or, with --preview, everything that can be said before them, offline).
+
+    The preview reads files only: no service call, no model, nothing written. The live run encodes every main
+    question once, loads the reranker once, runs the four checks, verifies both seals again and writes
+    `results/retrieval_filters.json` once (it refuses to start if that record exists).
+    """
+    from navigator.answer_key.key_loader import load_key
+    from navigator.embeddings import seal as embedding_seal
+    from navigator.retrieval import filter_checks, filters, retrieval_seal
+
+    try:
+        verify_both_seals()
+    except (retrieval_seal.SealError, embedding_seal.SealError) as error:
+        print(f"STOP: {error}")
+        return 2
+    record_path = index.ROOT / filter_checks.RECORD_FILE
+    questions = load_key("main")
+    scores = json.loads((index.ROOT / filter_checks.SCORES_FILE).read_text(encoding="utf-8"))
+    truth = filter_checks.load_truth()
+    if preview:
+        shown = filter_checks.preview(questions, scores, truth)
+        print(f"seed {shown['seed']}; chosen setup {shown['setup']}")
+        print(
+            f"sealed hit at five, re-derived from the final ids: {shown['sealed_hit_at_five_rederived']} of {shown['questions']}"
+        )
+        for case in shown["leak_cases"]:
+            kind = "narrow" if case["narrow"] else "broad"
+            print(
+                f"  leak case {case['name']:52} {case['articles']:3d} articles ({kind})  questions {case['questions']}"
+            )
+        for case in shown["planted_empty"]:
+            print(f"  planted empty {case['name']:12} {case['articles']} articles  {case['filter']}")
+        print(f"identity questions: {shown['identity_questions']}")
+        return 0
+    if record_path.exists():
+        print(
+            f"STOP: {filter_checks.RECORD_FILE} already exists; it is written once (a re-run needs a new record name)."
+        )
+        return 2
+
+    from navigator.embeddings.score import encode_questions
+    from navigator.retrieval import hybrid_pipeline
+    from navigator.retrieval.rerankers import Reranker
+
+    setup, sealed_rows, _ = filter_checks.sealed_hits(scores, questions)
+    vectors, _ = encode_questions("bge-m3", [{"question": q["question"]} for q in questions])  # once, up front
+    vector_of = {q["question"]: vectors[i] for i, q in enumerate(questions)}
+    reranker = Reranker(hybrid_pipeline.SETUPS[setup])
+    reranker.warm()
+    live = filter_checks.Live(
+        ix=connect().index(name=cfg.INDEX_NAME),
+        encode=vector_of.__getitem__,
+        number=load_number(),
+        reranker=reranker,
+        setup=setup,
+        truth=truth,
+    )
+    try:
+        record = filter_checks.run_all(live, questions, sealed_rows, filters.vocabulary(list(truth.articles.values())))
+    finally:
+        reranker.close()
+    try:
+        verify_both_seals()
+    except (retrieval_seal.SealError, embedding_seal.SealError) as error:
+        print(f"STOP: a seal no longer verifies after the run: {error}")
+        return 2
+    index.write_record(record, record_path)
+    own = record["own_filter"]
+    print(f"identity same: {record['identity']['all_same']}")
+    print(
+        f"leaks: {record['leaks']['leaks']} over {record['leaks']['queries']} queries; control blind: {record['leaks']['control_blind_cases']}"
+    )
+    print(
+        f"own filter: sealed hits {own['sealed_hits']}, filtered hits {own['filtered_hits']}, lost {own['lost']}, gained {own['gained']}"
+    )
+    print(f"empty matches passed: {record['empty']['passed']}")
+    print(f"overall passed: {record['passed']}; {record['seconds']} s; {filter_checks.RECORD_FILE} written.")
+    return 0 if record["passed"] else 2
 
 
 def run_heldout(rehearse: bool) -> int:
@@ -707,11 +802,15 @@ def main(argv: list[str] | None = None) -> int:
     ask.add_argument("--answer", action="store_true", help="also write a cited answer from the passages")
     latency = sub.add_parser("latency", help="time the live first stage over the main questions")
     latency.add_argument("--record", help="write the timing record once to this path (default: scratch only)")
+    checks = sub.add_parser("filters", help="the live filter checks (identity, leaks, own filter, empty matches)")
+    checks.add_argument("--preview", action="store_true", help="offline: show the cases and counts, call nothing")
     held = sub.add_parser("heldout", help="the held-out scoring code; only --rehearse (main questions) exists")
     held.add_argument("--rehearse", action="store_true", help="run it on the main questions and check it")
     args = parser.parse_args(argv)
     if args.command == "heldout":
         return run_heldout(args.rehearse)
+    if args.command == "filters":
+        return run_filters(args.preview)
     if args.command == "ask":
         return run_ask(args.question, args.setup, args.answer)
     if args.command == "latency":

@@ -1,0 +1,2736 @@
+{
+  "empty": {
+    "combinations": 6,
+    "passed": true,
+    "rows": [
+      {
+        "case": "empty 1",
+        "fetched": false,
+        "ids": 0,
+        "matching_articles": 0
+      },
+      {
+        "case": "empty 2",
+        "fetched": false,
+        "ids": 0,
+        "matching_articles": 0
+      },
+      {
+        "case": "empty 3",
+        "fetched": false,
+        "ids": 0,
+        "matching_articles": 0
+      },
+      {
+        "case": "empty 4",
+        "fetched": false,
+        "ids": 0,
+        "matching_articles": 0
+      },
+      {
+        "case": "empty 5",
+        "fetched": false,
+        "ids": 0,
+        "matching_articles": 0
+      },
+      {
+        "case": "empty 6",
+        "fetched": false,
+        "ids": 0,
+        "matching_articles": 0
+      }
+    ]
+  },
+  "identity": {
+    "all_same": true,
+    "questions": 5,
+    "rows": [
+      {
+        "got": [
+          "2b54c60f0a27b25e4617724294078d6d",
+          "364c24bed237eebcfbee3431c5e2d99c",
+          "65ed05d9b040b0d08742d527445c2d38",
+          "9e29e3b1fa2f2013d0346219ba8d4faf",
+          "6dda43a8dd3363d6f6e7b610ef34e151"
+        ],
+        "id": "s080",
+        "same": true,
+        "want": [
+          "2b54c60f0a27b25e4617724294078d6d",
+          "364c24bed237eebcfbee3431c5e2d99c",
+          "65ed05d9b040b0d08742d527445c2d38",
+          "9e29e3b1fa2f2013d0346219ba8d4faf",
+          "6dda43a8dd3363d6f6e7b610ef34e151"
+        ]
+      },
+      {
+        "got": [
+          "2599d36817c7ec74980b9a59e85af9d5",
+          "70d2f03b9364792eeae6d5cddd04373b",
+          "4bcb2bb5bbe6a2aa85e180e8580b3310",
+          "87364f5f0e14e1d1e52e7ac836fda7a8",
+          "1bc7e85625b1712e31f28bedb5bd1c2b"
+        ],
+        "id": "s017",
+        "same": true,
+        "want": [
+          "2599d36817c7ec74980b9a59e85af9d5",
+          "70d2f03b9364792eeae6d5cddd04373b",
+          "4bcb2bb5bbe6a2aa85e180e8580b3310",
+          "87364f5f0e14e1d1e52e7ac836fda7a8",
+          "1bc7e85625b1712e31f28bedb5bd1c2b"
+        ]
+      },
+      {
+        "got": [
+          "91a988b5ddbdf8f5ac5aa11ebb6c2a21",
+          "6f4308298fb139d9b655ed357a429835",
+          "98c4a911d2346d8589351b69a6ae3cb3",
+          "2363778024f5aead8dbd723e096f3d63",
+          "a790521b92ad33dbe786e40a85aec037"
+        ],
+        "id": "s049",
+        "same": true,
+        "want": [
+          "91a988b5ddbdf8f5ac5aa11ebb6c2a21",
+          "6f4308298fb139d9b655ed357a429835",
+          "98c4a911d2346d8589351b69a6ae3cb3",
+          "2363778024f5aead8dbd723e096f3d63",
+          "a790521b92ad33dbe786e40a85aec037"
+        ]
+      },
+      {
+        "got": [
+          "65e797e0d7a46b97c6e226230fab56f1",
+          "00e7bbd073030278e8ab0b8675542d2e",
+          "de6e734cd60bcc58988047c80d0bc761",
+          "8eff210306d16bbae65a6ef7f459cae3",
+          "50dd745dfd0cf6280ecab722611f8e97"
+        ],
+        "id": "s037",
+        "same": true,
+        "want": [
+          "65e797e0d7a46b97c6e226230fab56f1",
+          "00e7bbd073030278e8ab0b8675542d2e",
+          "de6e734cd60bcc58988047c80d0bc761",
+          "8eff210306d16bbae65a6ef7f459cae3",
+          "50dd745dfd0cf6280ecab722611f8e97"
+        ]
+      },
+      {
+        "got": [
+          "82dde1e5798942d5f5c8a256d107b164",
+          "4b7f2d603262b930da2a43ca9fcb5314",
+          "ebc2ce145076a1d4e4dc6b709aba166a",
+          "0aa02d7bf75510b4427837319e6b0563",
+          "2e97631f488b6081cffafdd30a327164"
+        ],
+        "id": "s067",
+        "same": true,
+        "want": [
+          "82dde1e5798942d5f5c8a256d107b164",
+          "4b7f2d603262b930da2a43ca9fcb5314",
+          "ebc2ce145076a1d4e4dc6b709aba166a",
+          "0aa02d7bf75510b4427837319e6b0563",
+          "2e97631f488b6081cffafdd30a327164"
+        ]
+      }
+    ]
+  },
+  "leaks": {
+    "combinations": 20,
+    "control_blind_cases": [],
+    "controls": [
+      {
+        "case": "topic fatty-liver-disease",
+        "narrow": true,
+        "share_of_articles": 0.5,
+        "unfiltered_violations": 15
+      },
+      {
+        "case": "topic type-2-diabetes",
+        "narrow": false,
+        "share_of_articles": 0.562,
+        "unfiltered_violations": 38
+      },
+      {
+        "case": "study type meta-analysis-or-systematic-review",
+        "narrow": true,
+        "share_of_articles": 0.16,
+        "unfiltered_violations": 39
+      },
+      {
+        "case": "study type other-research-article",
+        "narrow": true,
+        "share_of_articles": 0.4,
+        "unfiltered_violations": 32
+      },
+      {
+        "case": "study type randomized-controlled-trial",
+        "narrow": true,
+        "share_of_articles": 0.16,
+        "unfiltered_violations": 35
+      },
+      {
+        "case": "study type review",
+        "narrow": true,
+        "share_of_articles": 0.24,
+        "unfiltered_violations": 35
+      },
+      {
+        "case": "study type unspecified",
+        "narrow": true,
+        "share_of_articles": 0.04,
+        "unfiltered_violations": 41
+      },
+      {
+        "case": "years up to 2012",
+        "narrow": true,
+        "share_of_articles": 0.052,
+        "unfiltered_violations": 46
+      },
+      {
+        "case": "years 2013 to 2019",
+        "narrow": true,
+        "share_of_articles": 0.206,
+        "unfiltered_violations": 48
+      },
+      {
+        "case": "years 2020 or later",
+        "narrow": false,
+        "share_of_articles": 0.742,
+        "unfiltered_violations": 9
+      },
+      {
+        "case": "journal most common",
+        "narrow": true,
+        "share_of_articles": 0.074,
+        "unfiltered_violations": 45
+      },
+      {
+        "case": "journal with one article",
+        "narrow": true,
+        "share_of_articles": 0.002,
+        "unfiltered_violations": 48
+      },
+      {
+        "case": "two journals",
+        "narrow": true,
+        "share_of_articles": 0.132,
+        "unfiltered_violations": 39
+      },
+      {
+        "case": "diabetes and trials",
+        "narrow": true,
+        "share_of_articles": 0.086,
+        "unfiltered_violations": 46
+      },
+      {
+        "case": "fatty liver and reviews",
+        "narrow": true,
+        "share_of_articles": 0.12,
+        "unfiltered_violations": 51
+      },
+      {
+        "case": "trials from 2020",
+        "narrow": true,
+        "share_of_articles": 0.112,
+        "unfiltered_violations": 49
+      },
+      {
+        "case": "reviews up to 2019",
+        "narrow": true,
+        "share_of_articles": 0.036,
+        "unfiltered_violations": 32
+      },
+      {
+        "case": "most common journal from 2020",
+        "narrow": true,
+        "share_of_articles": 0.06,
+        "unfiltered_violations": 38
+      },
+      {
+        "case": "diabetes meta-analyses 2015 to 2022",
+        "narrow": true,
+        "share_of_articles": 0.046,
+        "unfiltered_violations": 36
+      },
+      {
+        "case": "fatty liver trials or meta-analyses 2013 to 2019",
+        "narrow": true,
+        "share_of_articles": 0.032,
+        "unfiltered_violations": 33
+      }
+    ],
+    "leaks": 0,
+    "passed": true,
+    "queries": 100,
+    "rows": [
+      {
+        "case": "topic fatty-liver-disease",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s138",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "topic fatty-liver-disease",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s004",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "topic fatty-liver-disease",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s013",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "topic fatty-liver-disease",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s078",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "topic fatty-liver-disease",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s097",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "topic type-2-diabetes",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s030",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "topic type-2-diabetes",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s004",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "topic type-2-diabetes",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s048",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "topic type-2-diabetes",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s113",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "topic type-2-diabetes",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s027r1",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type meta-analysis-or-systematic-review",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s096",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type meta-analysis-or-systematic-review",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s069",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type meta-analysis-or-systematic-review",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s004",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type meta-analysis-or-systematic-review",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s062",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type meta-analysis-or-systematic-review",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s131",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type other-research-article",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s126",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type other-research-article",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s003",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type other-research-article",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s080",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type other-research-article",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s026",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type other-research-article",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s045",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type randomized-controlled-trial",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s022",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type randomized-controlled-trial",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s027r1",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type randomized-controlled-trial",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s148",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type randomized-controlled-trial",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s139",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type randomized-controlled-trial",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s062",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type review",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s006",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type review",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s059",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type review",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s083",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type review",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s121",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type review",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s022",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type unspecified",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s009",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type unspecified",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s053",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type unspecified",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s074",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type unspecified",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s083",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "study type unspecified",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s104",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "years up to 2012",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s096",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "years up to 2012",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s023",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "years up to 2012",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s092",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "years up to 2012",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s032",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "years up to 2012",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s100",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "years 2013 to 2019",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s070",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "years 2013 to 2019",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s112",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "years 2013 to 2019",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s121",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "years 2013 to 2019",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s137r1",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "years 2013 to 2019",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s097",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "years 2020 or later",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s057",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "years 2020 or later",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s086",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "years 2020 or later",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s062",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "years 2020 or later",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s105",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "years 2020 or later",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s083",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "journal most common",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s141",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "journal most common",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s138",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "journal most common",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s041",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "journal most common",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s120",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "journal most common",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s017",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "journal with one article",
+        "counts": {
+          "dense": 26,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s012",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "journal with one article",
+        "counts": {
+          "dense": 26,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s092",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "journal with one article",
+        "counts": {
+          "dense": 26,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s019",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "journal with one article",
+        "counts": {
+          "dense": 26,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s054",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "journal with one article",
+        "counts": {
+          "dense": 26,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s105",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "two journals",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s089",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "two journals",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s054",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "two journals",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s014",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "two journals",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s067",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "two journals",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s144",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "diabetes and trials",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s109",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "diabetes and trials",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s085",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "diabetes and trials",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s037",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "diabetes and trials",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s078",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "diabetes and trials",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s090",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "fatty liver and reviews",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s139",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "fatty liver and reviews",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s006",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "fatty liver and reviews",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s096",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "fatty liver and reviews",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s143",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "fatty liver and reviews",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s004",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "trials from 2020",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s111",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "trials from 2020",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s004",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "trials from 2020",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s023",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "trials from 2020",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s017",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "trials from 2020",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s007",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "reviews up to 2019",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s090",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "reviews up to 2019",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s112",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "reviews up to 2019",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s147",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "reviews up to 2019",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s067",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "reviews up to 2019",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s038",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "most common journal from 2020",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s092",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "most common journal from 2020",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s104",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "most common journal from 2020",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s022",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "most common journal from 2020",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s137r1",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "most common journal from 2020",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s007",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "diabetes meta-analyses 2015 to 2022",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s113",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "diabetes meta-analyses 2015 to 2022",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s010",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "diabetes meta-analyses 2015 to 2022",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s129",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "diabetes meta-analyses 2015 to 2022",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s059",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "diabetes meta-analyses 2015 to 2022",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s137r1",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "fatty liver trials or meta-analyses 2013 to 2019",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s124",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "fatty liver trials or meta-analyses 2013 to 2019",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s085",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "fatty liver trials or meta-analyses 2013 to 2019",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s089",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "fatty liver trials or meta-analyses 2013 to 2019",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s053",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      },
+      {
+        "case": "fatty liver trials or meta-analyses 2013 to 2019",
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "id": "s103",
+        "violating_ids": [],
+        "violations": {
+          "dense": 0,
+          "final": 0,
+          "keyword": 0
+        }
+      }
+    ]
+  },
+  "own_filter": {
+    "filtered_hits": 84,
+    "gained": [
+      "s034"
+    ],
+    "lost": [],
+    "lost_not_by_design": [],
+    "questions": 85,
+    "rows": [
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s002",
+        "matching_articles": 8,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s003",
+        "matching_articles": 4,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": false,
+        "id": "s004",
+        "matching_articles": 8,
+        "sealed_hit": false
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s006",
+        "matching_articles": 3,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s007",
+        "matching_articles": 3,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s009",
+        "matching_articles": 8,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s010",
+        "matching_articles": 8,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s012",
+        "matching_articles": 3,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s013",
+        "matching_articles": 15,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s014",
+        "matching_articles": 13,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s017",
+        "matching_articles": 11,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 25,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s019",
+        "matching_articles": 2,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s022",
+        "matching_articles": 15,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s023",
+        "matching_articles": 15,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s026",
+        "matching_articles": 11,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s027r1",
+        "matching_articles": 11,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s030",
+        "matching_articles": 6,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s032",
+        "matching_articles": 10,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s033",
+        "matching_articles": 11,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s034",
+        "matching_articles": 13,
+        "sealed_hit": false
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s035",
+        "matching_articles": 15,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 25,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s037",
+        "matching_articles": 2,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s038",
+        "matching_articles": 10,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s041",
+        "matching_articles": 15,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s044",
+        "matching_articles": 11,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s045",
+        "matching_articles": 11,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s047",
+        "matching_articles": 7,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s048",
+        "matching_articles": 7,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s049",
+        "matching_articles": 2,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s052",
+        "matching_articles": 3,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s053",
+        "matching_articles": 11,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s054",
+        "matching_articles": 5,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s057",
+        "matching_articles": 8,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s059",
+        "matching_articles": 8,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s062",
+        "matching_articles": 8,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s063",
+        "matching_articles": 8,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s064",
+        "matching_articles": 9,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s066",
+        "matching_articles": 9,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s067",
+        "matching_articles": 8,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s069",
+        "matching_articles": 9,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s070",
+        "matching_articles": 5,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s072",
+        "matching_articles": 1,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 28,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s074",
+        "matching_articles": 2,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s078",
+        "matching_articles": 2,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s079",
+        "matching_articles": 5,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s080",
+        "matching_articles": 8,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s083",
+        "matching_articles": 5,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s085",
+        "matching_articles": 2,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s086",
+        "matching_articles": 4,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s087",
+        "matching_articles": 12,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s089",
+        "matching_articles": 4,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s090",
+        "matching_articles": 17,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s092",
+        "matching_articles": 2,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s096",
+        "matching_articles": 3,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s097",
+        "matching_articles": 12,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s100",
+        "matching_articles": 11,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s103",
+        "matching_articles": 4,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 22,
+          "final": 5,
+          "keyword": 22
+        },
+        "filtered_hit": true,
+        "id": "s104",
+        "matching_articles": 1,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s105",
+        "matching_articles": 6,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s107",
+        "matching_articles": 11,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s109",
+        "matching_articles": 6,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s110",
+        "matching_articles": 18,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s111",
+        "matching_articles": 11,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s112",
+        "matching_articles": 4,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s113",
+        "matching_articles": 12,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s115",
+        "matching_articles": 18,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s117",
+        "matching_articles": 7,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 18,
+          "final": 5,
+          "keyword": 18
+        },
+        "filtered_hit": true,
+        "id": "s118",
+        "matching_articles": 1,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 16,
+          "final": 5,
+          "keyword": 16
+        },
+        "filtered_hit": true,
+        "id": "s120",
+        "matching_articles": 1,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s121",
+        "matching_articles": 3,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s122",
+        "matching_articles": 8,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s124",
+        "matching_articles": 7,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 16,
+          "final": 5,
+          "keyword": 16
+        },
+        "filtered_hit": true,
+        "id": "s126",
+        "matching_articles": 1,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s129",
+        "matching_articles": 9,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s131",
+        "matching_articles": 9,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s137r1",
+        "matching_articles": 8,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s138",
+        "matching_articles": 7,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s139",
+        "matching_articles": 2,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s140",
+        "matching_articles": 9,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s141",
+        "matching_articles": 9,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s143",
+        "matching_articles": 7,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s144",
+        "matching_articles": 4,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 30,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s146",
+        "matching_articles": 16,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 27,
+          "final": 5,
+          "keyword": 25
+        },
+        "filtered_hit": true,
+        "id": "s147",
+        "matching_articles": 1,
+        "sealed_hit": true
+      },
+      {
+        "counts": {
+          "dense": 21,
+          "final": 5,
+          "keyword": 21
+        },
+        "filtered_hit": true,
+        "id": "s148",
+        "matching_articles": 2,
+        "sealed_hit": true
+      }
+    ],
+    "sealed_hits": 83,
+    "unchanged": 84
+  },
+  "passed": true,
+  "rules": {
+    "identity_questions": 5,
+    "module_sha256": "8a39e4375e012f82a6e718cb7e5671d24997e9c2d807aff0c50374cadb3d121c",
+    "narrow_share": 0.5,
+    "pass_empty": "a filter that no article satisfies returns no ids, no passages and fetches nothing",
+    "pass_identity": "an empty filter returns the sealed final five on every seeded question",
+    "pass_leak_control": "unfiltered lists show at least one violation for every narrow filter, else the detector is blind",
+    "pass_leaks": "zero ids outside the filter in the meaning list, the keyword list and the final five",
+    "planted_empty": 6,
+    "questions_per_combination": 5,
+    "report_own_filter": "every question found without its own filter and lost with it is listed with where it was lost",
+    "seed": 20261119
+  },
+  "seconds": 1509.0,
+  "setup": "hybrid+medcpt-cross",
+  "what": "live checks of the filters: identity with no filter, leaks, each question's own filter, empty matches"
+}

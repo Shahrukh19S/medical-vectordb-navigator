@@ -235,12 +235,19 @@ def wait_for_count(ix: Any, expected: int, limit_s: float = 180.0, pause_s: floa
         time.sleep(pause_s)
 
 
-def dense_search(ix: Any, vector: np.ndarray, top_k: int) -> list[str]:
-    """The ids of the top_k chunks by meaning, best first. Requests no fields: ids cost no egress."""
+def dense_search(ix: Any, vector: np.ndarray, top_k: int, filter: dict | None = None) -> list[str]:
+    """The ids of the top_k chunks by meaning, best first. Requests no fields: ids cost no egress.
+
+    `filter` (a metadata filter in Pinecone's syntax) restricts the documents searched. With no filter the call
+    is exactly the one made before filters existed (no `filter` argument is sent at all), so every unfiltered
+    result, including the sealed main scores' frozen lists, is produced the same way.
+    """
+    extra = {} if filter is None else {"filter": filter}
     response = ix.documents.search(
         namespace=cfg.NAMESPACE,
         top_k=top_k,
         score_by=[{"type": "dense_vector", "field": cfg.DENSE_FIELD, "values": [float(x) for x in vector]}],
+        **extra,
     )
     return [match.id for match in response.matches]
 

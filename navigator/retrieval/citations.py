@@ -51,6 +51,16 @@ CITATION_FIELDS = (
     "pmc_url",
 )
 REQUIRED = tuple(name for name in CITATION_FIELDS if name != "pmid")
+
+# The two notices every view of the results carries (the command line, the local page and the hosted page read
+# these constants, so the wording lives in one place and a test can check that no view leaves them out).
+NON_DIAGNOSTIC_STATEMENT = (
+    "Not medical advice: passages from research articles, for reading the evidence, not for diagnosis."
+)
+ATTRIBUTION_LINE = (
+    "Passages come from open-access articles in PubMed Central; each citation names the article, its journal and "
+    "year and its licence, and links to the source."
+)
 FETCH_BATCH = 100  # ids per fetch request
 EXCERPT_CHARACTERS = 300  # how much of each passage the command prints
 
@@ -150,6 +160,28 @@ def fetch_fields(ix: Any, ids: list[str], fields: tuple[str, ...]) -> dict[str, 
     return found
 
 
+class Resident:
+    """A loaded model that stays loaded: `close()` does nothing, so `cited_search` can "release" it per question.
+
+    `cited_search` loads a reranker for each question and releases it afterwards (the command-line path, which
+    keeps the GPU free for the encoder). A long-running caller (the checks, the app) loads the model once and
+    passes this wrapper instead; every other call goes to the wrapped model unchanged. `release()` really frees it.
+    """
+
+    def __init__(self, model: Any) -> None:
+        self._model = model
+
+    def __getattr__(self, name: str) -> Any:
+        return getattr(self._model, name)
+
+    def close(self) -> None:
+        """Keep the model loaded (the point of this wrapper)."""
+
+    def release(self) -> None:
+        """Free the wrapped model for real."""
+        self._model.close()
+
+
 def cited_search(
     question: str,
     setup: str,
@@ -157,24 +189,34 @@ def cited_search(
     encode: Callable[[str], Any],
     number: dict[str, int],
     load_reranker: Callable[[str], Any] | None = None,
+    first_stage: Callable[..., tuple] | None = None,
 ) -> CitedResult:
     """The live query path: encode, search both lists, fetch passages and citations, run the setup.
 
     Args:
-        encode: question text -> its bge-m3 vector; it must release its model before returning, because
-            the reranker loads only after it (a 4 GB card holds one large model at a time).
+        encode: question text -> its bge-m3 vector. The command-line path loads and releases the encoder per
+            call (the reranker loads after it); the app keeps both models loaded, which was measured to fit
+            on the 4 GB card (peak 2.73 GiB), so its encode returns at once.
         number: the keyword vocabulary's word -> position map (the sparse query is built from it).
         load_reranker: reranker key -> a loaded reranker, for setups that use one; the reranker is warmed
-            before its timed call (so the time is the rerank, not the set-up) and released afterwards.
+            before its timed call (so the time is the rerank, not the set-up) and released afterwards (an
+            app passes a resident reranker whose release does nothing).
+        first_stage: (ix, question, vector, number) -> (dense ids, keyword ids, steps). The default is the
+            pipeline's own unfiltered first stage, unchanged; a filtered search passes its own (filters.py).
+            When both lists come back empty (a filter no article matches), no reranker is loaded and the
+            result has no passages: it is never widened into an unfiltered search.
     """
     if setup not in hybrid_pipeline.SETUPS:
         raise ValueError(f"unknown setup {setup!r}: choose one of {', '.join(hybrid_pipeline.SETUPS)}")
+    search = first_stage or hybrid_pipeline.first_stage
     start = time.perf_counter()
     vector = encode(question)
     steps = [hybrid_pipeline.Step("encode", time.perf_counter() - start, 1)]
-    dense, keyword, first = hybrid_pipeline.first_stage(ix, question, vector, number)
+    dense, keyword, first = search(ix, question, vector, number)
     steps += first
     wanted = list(dict.fromkeys(dense + keyword))  # every id either list returned, once, in order
+    if not wanted:
+        return CitedResult(question, setup, [], steps)
     start = time.perf_counter()
     stored = fetch_fields(ix, wanted, (cfg.TEXT_FIELD, *CITATION_FIELDS))
     steps.append(hybrid_pipeline.Step("fetch", time.perf_counter() - start, len(stored)))
