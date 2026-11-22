@@ -1,0 +1,177 @@
+{
+  "date": "2026-11-22",
+  "expected_counts": {
+    "after_chunk_delete": 199,
+    "after_ingest": 218,
+    "after_withdrawal": 200
+  },
+  "index": "navigator-throwaway-check",
+  "passed": true,
+  "real_index_count_after": 12364,
+  "real_index_count_before": 12364,
+  "sample": {
+    "chunks": 218,
+    "chunks_per_article": {
+      "PMC10413912": 26,
+      "PMC10676662": 18,
+      "PMC11225442": 25,
+      "PMC12712416": 15,
+      "PMC13362658": 22,
+      "PMC4900066": 19,
+      "PMC6250730": 10,
+      "PMC8523679": 12,
+      "PMC8741655": 10,
+      "PMC9329390": 19,
+      "PMC9773836": 22,
+      "PMC9921275": 20
+    },
+    "pmcids": [
+      "PMC9329390",
+      "PMC8523679",
+      "PMC13362658",
+      "PMC9921275",
+      "PMC6250730",
+      "PMC9773836",
+      "PMC10676662",
+      "PMC11225442",
+      "PMC8741655",
+      "PMC4900066",
+      "PMC10413912",
+      "PMC12712416"
+    ],
+    "roles": {
+      "chunk_deleted_article": "PMC8523679",
+      "chunk_deleted_by_id": "ebc2ce145076a1d4e4dc6b709aba166a",
+      "licence_correction": "PMC9329390",
+      "withdrawn": "PMC10676662"
+    },
+    "seed": 20261122,
+    "topics": {
+      "fatty-liver-disease": [
+        "PMC9329390",
+        "PMC8523679",
+        "PMC13362658",
+        "PMC9921275",
+        "PMC6250730",
+        "PMC9773836"
+      ],
+      "type-2-diabetes": [
+        "PMC10676662",
+        "PMC11225442",
+        "PMC8741655",
+        "PMC4900066",
+        "PMC10413912",
+        "PMC12712416"
+      ]
+    }
+  },
+  "schema": 1,
+  "seconds": 85.9,
+  "steps": [
+    {
+      "indexes_now": 1,
+      "leftover_throwaway": false,
+      "ok": true,
+      "step": "guards"
+    },
+    {
+      "ok": true,
+      "seconds": 10.6,
+      "step": "create"
+    },
+    {
+      "count": 218,
+      "documents": 218,
+      "fill_requests": 3,
+      "ok": true,
+      "step": "ingest",
+      "upsert_requests": 4
+    },
+    {
+      "comparison": {
+        "documents": 218,
+        "identical": true,
+        "max_dense_difference": 0.0,
+        "max_sparse_relative_difference": 0.0,
+        "problem_count": 0,
+        "problems": []
+      },
+      "count": 218,
+      "ok": true,
+      "step": "ingest_again"
+    },
+    {
+      "comparison": {
+        "documents": 218,
+        "identical": true,
+        "max_dense_difference": 0.0,
+        "max_sparse_relative_difference": 0.0,
+        "problem_count": 0,
+        "problems": []
+      },
+      "ok": true,
+      "step": "equals_real_index"
+    },
+    {
+      "article": "PMC9329390",
+      "chunks": 19,
+      "ok": true,
+      "other_articles_untouched": true,
+      "other_fields_unchanged": true,
+      "seconds_to_land": 8.24,
+      "step": "licence_correction"
+    },
+    {
+      "article": "PMC10676662",
+      "chunks_removed": 18,
+      "count": 200,
+      "expected": 200,
+      "ok": true,
+      "seconds_to_land": 2.85,
+      "step": "withdrawn_paper"
+    },
+    {
+      "count": 199,
+      "expected": 199,
+      "ok": true,
+      "seconds_to_land": 0.5,
+      "step": "chunk_deleted_by_id"
+    },
+    {
+      "described_records": 199,
+      "expected": 199,
+      "ok": true,
+      "seconds_to_empty": 0.26,
+      "step": "namespace"
+    },
+    {
+      "ok": true,
+      "seconds": 0.23,
+      "step": "index_deleted"
+    },
+    {
+      "after": 12364,
+      "before": 12364,
+      "ok": true,
+      "step": "real_index_untouched"
+    }
+  ],
+  "tolerances": {
+    "dense_absolute": 0.0001,
+    "sparse_relative": 0.0001
+  },
+  "write_units_estimated": {
+    "basis": "official write-unit rules applied to the stored size of the sample (INFERRED, not measured)",
+    "share_of_month_percent": 0.38,
+    "steps": {
+      "delete_namespace": 5,
+      "deletes": 311,
+      "licence_correction": 153,
+      "sparse_fill": 1529,
+      "sparse_fill_again": 1742,
+      "upsert": 1315,
+      "upsert_again": 2630
+    },
+    "total": 7685
+  }
+}

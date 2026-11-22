@@ -1,0 +1,5525 @@
+{
+  "date": "2026-11-22",
+  "index": {
+    "name": "the real index (read only)",
+    "records_after": 12364,
+    "records_before": 12364
+  },
+  "machine": {
+    "compute_capability": "7.5",
+    "cuda_runtime": "12.8",
+    "device": "cuda",
+    "gpu_memory_gib": 4.0,
+    "torch": "2.11.0+cu128",
+    "transformers": "5.22.2"
+  },
+  "plan": {
+    "name": "Starter (free)",
+    "verified": "2026-11-21"
+  },
+  "questions": 85,
+  "rows": [
+    {
+      "calls": [
+        {
+          "bytes_returned": 1947,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2636663999874145,
+          "server_ms": 41
+        },
+        {
+          "bytes_returned": 1628,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.29991709999740124,
+          "server_ms": 79
+        },
+        {
+          "bytes_returned": 95977,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.28401879989542067,
+          "server_ms": 55
+        }
+      ],
+      "id": "s002",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 46,
+        "fuse": 46,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 46
+      },
+      "stage_seconds": {
+        "dense": 0.26380049996078014,
+        "encode": 0.027677000034600496,
+        "fetch": 0.2843764000572264,
+        "fuse": 0.0004296000115573406,
+        "keyword": 0.3000044000800699,
+        "load:medcpt-cross": 0.014562400057911873,
+        "rerank:medcpt-cross": 3.196464399807155
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 99552,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.8476022998802364,
+        "server_ms": 175,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 4.087484200019389,
+      "whole_search_seconds": 4.087314700009301
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1953,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.30172770004719496,
+          "server_ms": 83
+        },
+        {
+          "bytes_returned": 1625,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.29355990001931787,
+          "server_ms": 73
+        },
+        {
+          "bytes_returned": 123002,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 6,
+          "seconds": 0.28462060005404055,
+          "server_ms": 52
+        }
+      ],
+      "id": "s003",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 53,
+        "fuse": 50,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 50
+      },
+      "stage_seconds": {
+        "dense": 0.3018904000055045,
+        "encode": 0.02816870016977191,
+        "fetch": 0.2851748999673873,
+        "fuse": 0.0004368000663816929,
+        "keyword": 0.2937248998787254,
+        "load:medcpt-cross": 0.030240500112995505,
+        "rerank:medcpt-cross": 3.724358399864286
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 126580,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 8,
+        "search_calls": 2,
+        "seconds": 0.8799082001205534,
+        "server_ms": 208,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 4.664185399888083,
+      "whole_search_seconds": 4.6639946000650525
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1956,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2992789000272751,
+          "server_ms": 81
+        },
+        {
+          "bytes_returned": 1625,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22287650010548532,
+          "server_ms": 7
+        },
+        {
+          "bytes_returned": 98738,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.28110410016961396,
+          "server_ms": 51
+        }
+      ],
+      "id": "s004",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 46,
+        "fuse": 46,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 46
+      },
+      "stage_seconds": {
+        "dense": 0.2994785001501441,
+        "encode": 0.03301790007390082,
+        "fetch": 0.2818163998890668,
+        "fuse": 0.0003956998698413372,
+        "keyword": 0.22306079999543726,
+        "load:medcpt-cross": 0.02727780002169311,
+        "rerank:medcpt-cross": 3.4915452001150697
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 102319,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.8032595003023744,
+        "server_ms": 139,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 4.356780999805778,
+      "whole_search_seconds": 4.356592300115153
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1955,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.29144910001195967,
+          "server_ms": 73
+        },
+        {
+          "bytes_returned": 1627,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2934455999638885,
+          "server_ms": 76
+        },
+        {
+          "bytes_returned": 86675,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.2403271000366658,
+          "server_ms": 11
+        }
+      ],
+      "id": "s006",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 42,
+        "fuse": 42,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 42
+      },
+      "stage_seconds": {
+        "dense": 0.29165290016680956,
+        "encode": 0.02727670012973249,
+        "fetch": 0.24074049992486835,
+        "fuse": 0.00037320004776120186,
+        "keyword": 0.2936803000047803,
+        "load:medcpt-cross": 0.030465399846434593,
+        "rerank:medcpt-cross": 2.8792189999949187
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 90257,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.825221800012514,
+        "server_ms": 160,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 3.7636019999627024,
+      "whole_search_seconds": 3.763408000115305
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1951,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2946752000134438,
+          "server_ms": 74
+        },
+        {
+          "bytes_returned": 1623,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.3038306999951601,
+          "server_ms": 81
+        },
+        {
+          "bytes_returned": 93891,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.27400410012342036,
+          "server_ms": 40
+        }
+      ],
+      "id": "s007",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 45,
+        "fuse": 45,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 45
+      },
+      "stage_seconds": {
+        "dense": 0.2949020001105964,
+        "encode": 0.02470860001631081,
+        "fetch": 0.27451330004259944,
+        "fuse": 0.0003963001072406769,
+        "keyword": 0.30404099985025823,
+        "load:medcpt-cross": 0.014644099865108728,
+        "rerank:medcpt-cross": 3.1997863999567926
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 97465,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.8725100001320243,
+        "server_ms": 195,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 4.113198099890724,
+      "whole_search_seconds": 4.112991699948907
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1949,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22749090008437634,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 1623,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2496704999357462,
+          "server_ms": 27
+        },
+        {
+          "bytes_returned": 83809,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.28772179991938174,
+          "server_ms": 57
+        }
+      ],
+      "id": "s009",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 41,
+        "fuse": 41,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 41
+      },
+      "stage_seconds": {
+        "dense": 0.2277166999410838,
+        "encode": 0.028509800089523196,
+        "fetch": 0.2881674999371171,
+        "fuse": 0.0003646998666226864,
+        "keyword": 0.24999809986911714,
+        "load:medcpt-cross": 0.03202029992826283,
+        "rerank:medcpt-cross": 3.0062380998861045
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 87381,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.7648831999395043,
+        "server_ms": 93,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 3.833209100179374,
+      "whole_search_seconds": 3.833015199517831
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1959,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22638250002637506,
+          "server_ms": 10
+        },
+        {
+          "bytes_returned": 1630,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22385339997708797,
+          "server_ms": 6
+        },
+        {
+          "bytes_returned": 104694,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.28562400001101196,
+          "server_ms": 46
+        }
+      ],
+      "id": "s010",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 49,
+        "fuse": 49,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 49
+      },
+      "stage_seconds": {
+        "dense": 0.22663450008258224,
+        "encode": 0.02790470002219081,
+        "fetch": 0.28614430013112724,
+        "fuse": 0.0004126999992877245,
+        "keyword": 0.2240963000804186,
+        "load:medcpt-cross": 0.015061599900946021,
+        "rerank:medcpt-cross": 3.1003348999656737
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 108283,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.735859900014475,
+        "server_ms": 62,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 3.8808118000160903,
+      "whole_search_seconds": 3.8805890001822263
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1952,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.231841100146994,
+          "server_ms": 10
+        },
+        {
+          "bytes_returned": 1621,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2901208000257611,
+          "server_ms": 75
+        },
+        {
+          "bytes_returned": 94825,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.24020180013030767,
+          "server_ms": 11
+        }
+      ],
+      "id": "s012",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 48,
+        "fuse": 48,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 48
+      },
+      "stage_seconds": {
+        "dense": 0.23200089996680617,
+        "encode": 0.032898700097575784,
+        "fetch": 0.24039079993963242,
+        "fuse": 0.00038659991696476936,
+        "keyword": 0.2902424999047071,
+        "load:medcpt-cross": 0.013527299975976348,
+        "rerank:medcpt-cross": 3.561440800083801
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 98398,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.7621637003030628,
+        "server_ms": 96,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 4.371119099901989,
+      "whole_search_seconds": 4.370887599885464
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1950,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22957860003225505,
+          "server_ms": 8
+        },
+        {
+          "bytes_returned": 1628,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2433140000794083,
+          "server_ms": 7
+        },
+        {
+          "bytes_returned": 86590,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.2513137999922037,
+          "server_ms": 9
+        }
+      ],
+      "id": "s013",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 42,
+        "fuse": 42,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 42
+      },
+      "stage_seconds": {
+        "dense": 0.22973469994030893,
+        "encode": 0.027133600087836385,
+        "fetch": 0.25177580001764,
+        "fuse": 0.0003692999016493559,
+        "keyword": 0.24347370001487434,
+        "load:medcpt-cross": 0.014403100125491619,
+        "rerank:medcpt-cross": 2.6009332998655736
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 90168,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.724206400103867,
+        "server_ms": 24,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 3.3680175999179482,
+      "whole_search_seconds": 3.3678234999533743
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1951,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.275781000033021,
+          "server_ms": 56
+        },
+        {
+          "bytes_returned": 1627,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.284707099897787,
+          "server_ms": 66
+        },
+        {
+          "bytes_returned": 100087,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.25066439993679523,
+          "server_ms": 11
+        }
+      ],
+      "id": "s014",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 49,
+        "fuse": 49,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 49
+      },
+      "stage_seconds": {
+        "dense": 0.2760048999916762,
+        "encode": 0.0329823000356555,
+        "fetch": 0.251143200090155,
+        "fuse": 0.0004183999262750149,
+        "keyword": 0.284983100136742,
+        "load:medcpt-cross": 0.014902499970048666,
+        "rerank:medcpt-cross": 3.5896196998655796
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 103665,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.8111524998676032,
+        "server_ms": 133,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 4.450255899922922,
+      "whole_search_seconds": 4.450054100016132
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1950,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.24885990004986525,
+          "server_ms": 24
+        },
+        {
+          "bytes_returned": 1623,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2915278999134898,
+          "server_ms": 72
+        },
+        {
+          "bytes_returned": 65049,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 4,
+          "seconds": 0.23848029994405806,
+          "server_ms": 9
+        }
+      ],
+      "id": "s017",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 35,
+        "fuse": 35,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 35
+      },
+      "stage_seconds": {
+        "dense": 0.24905850016511977,
+        "encode": 0.02760420017875731,
+        "fetch": 0.23871039994992316,
+        "fuse": 0.0003207998815923929,
+        "keyword": 0.2917630998417735,
+        "load:medcpt-cross": 0.01448570005595684,
+        "rerank:medcpt-cross": 2.3988633998669684
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 68622,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 6,
+        "search_calls": 2,
+        "seconds": 0.7788680999074131,
+        "server_ms": 105,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 3.2209832000080496,
+      "whole_search_seconds": 3.2208060999400914
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1948,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.9850262000691146,
+          "server_ms": 47
+        },
+        {
+          "bytes_returned": 1627,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2274382000323385,
+          "server_ms": 7
+        },
+        {
+          "bytes_returned": 88956,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.24475159985013306,
+          "server_ms": 9
+        }
+      ],
+      "id": "s019",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 45,
+        "fuse": 45,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 45
+      },
+      "stage_seconds": {
+        "dense": 0.9852337997872382,
+        "encode": 0.03277479996904731,
+        "fetch": 0.24524220009334385,
+        "fuse": 0.0003879999276250601,
+        "keyword": 0.22772199986502528,
+        "load:medcpt-cross": 0.03269610018469393,
+        "rerank:medcpt-cross": 3.3497257998678833
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 92531,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 1.4572159999515861,
+        "server_ms": 63,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 4.874007700011134,
+      "whole_search_seconds": 4.873782699694857
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1951,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.30508279986679554,
+          "server_ms": 81
+        },
+        {
+          "bytes_returned": 1625,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 1.349144299980253,
+          "server_ms": 8
+        },
+        {
+          "bytes_returned": 80094,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 4,
+          "seconds": 2.8903610000852495,
+          "server_ms": 11
+        }
+      ],
+      "id": "s022",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 38,
+        "fuse": 38,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 38
+      },
+      "stage_seconds": {
+        "dense": 0.3052286000456661,
+        "encode": 0.02860990003682673,
+        "fetch": 2.8905062000267208,
+        "fuse": 0.0005747999530285597,
+        "keyword": 1.349287400022149,
+        "load:medcpt-cross": 0.060231200186535716,
+        "rerank:medcpt-cross": 2.7512962999753654
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 83670,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 6,
+        "search_calls": 2,
+        "seconds": 4.544588099932298,
+        "server_ms": 100,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 7.385953099932522,
+      "whole_search_seconds": 7.385734400246292
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1951,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.23472290020436049,
+          "server_ms": 15
+        },
+        {
+          "bytes_returned": 1624,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2254160000011325,
+          "server_ms": 6
+        },
+        {
+          "bytes_returned": 66947,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 4,
+          "seconds": 0.8696330001112074,
+          "server_ms": 9
+        }
+      ],
+      "id": "s023",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 31,
+        "fuse": 31,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 31
+      },
+      "stage_seconds": {
+        "dense": 0.23497399990446866,
+        "encode": 0.028561699902638793,
+        "fetch": 0.869755299994722,
+        "fuse": 0.0003856997936964035,
+        "keyword": 0.22552790003828704,
+        "load:medcpt-cross": 0.012266300152987242,
+        "rerank:medcpt-cross": 3.8280029001180083
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 70522,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 6,
+        "search_calls": 2,
+        "seconds": 1.3297719003167003,
+        "server_ms": 30,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.1996106000151485,
+      "whole_search_seconds": 5.199473799904808
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1953,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2508308000396937,
+          "server_ms": 32
+        },
+        {
+          "bytes_returned": 1620,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2236924001481384,
+          "server_ms": 6
+        },
+        {
+          "bytes_returned": 90287,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 1.0870561997871846,
+          "server_ms": 15
+        }
+      ],
+      "id": "s026",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 44,
+        "fuse": 44,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 44
+      },
+      "stage_seconds": {
+        "dense": 0.2509928001090884,
+        "encode": 0.039872399996966124,
+        "fetch": 1.0878719999454916,
+        "fuse": 0.0007696000393480062,
+        "keyword": 0.22385399998165667,
+        "load:medcpt-cross": 0.019756299909204245,
+        "rerank:medcpt-cross": 5.0122056000400335
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 93860,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 1.5615793999750167,
+        "server_ms": 53,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 6.635554699925706,
+      "whole_search_seconds": 6.6353227000217885
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1950,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 1.152607399970293,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 1622,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21608610008843243,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 94274,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.658199300058186,
+          "server_ms": 17
+        }
+      ],
+      "id": "s027r1",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 47,
+        "fuse": 47,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 47
+      },
+      "stage_seconds": {
+        "dense": 1.1527633001096547,
+        "encode": 0.05474479985423386,
+        "fetch": 0.6586899000685662,
+        "fuse": 0.000480900052934885,
+        "keyword": 0.216208899859339,
+        "load:medcpt-cross": 0.034683499950915575,
+        "rerank:medcpt-cross": 5.220449100015685
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 97846,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 2.0268928001169115,
+        "server_ms": 35,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 7.338227299973369,
+      "whole_search_seconds": 7.338020399911329
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1947,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 1.0904687999282032,
+          "server_ms": 12
+        },
+        {
+          "bytes_returned": 1624,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22287370008416474,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 84755,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.6965306999627501,
+          "server_ms": 11
+        }
+      ],
+      "id": "s030",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 41,
+        "fuse": 41,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 41
+      },
+      "stage_seconds": {
+        "dense": 1.090788000030443,
+        "encode": 0.04023490007966757,
+        "fetch": 0.6969424998387694,
+        "fuse": 0.0005224999040365219,
+        "keyword": 0.2231405999045819,
+        "load:medcpt-cross": 0.03473660000599921,
+        "rerank:medcpt-cross": 4.453064899891615
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 88326,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 2.009873199975118,
+        "server_ms": 32,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 6.539647800149396,
+      "whole_search_seconds": 6.539429999655113
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1955,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.24309070012532175,
+          "server_ms": 14
+        },
+        {
+          "bytes_returned": 1626,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.23376969993114471,
+          "server_ms": 15
+        },
+        {
+          "bytes_returned": 71230,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 4,
+          "seconds": 0.6485556000843644,
+          "server_ms": 9
+        }
+      ],
+      "id": "s032",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 36,
+        "fuse": 36,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 36
+      },
+      "stage_seconds": {
+        "dense": 0.24330600001849234,
+        "encode": 0.03941149986349046,
+        "fetch": 0.6486714999191463,
+        "fuse": 0.0003334998618811369,
+        "keyword": 0.23401829996146262,
+        "load:medcpt-cross": 0.01258899993263185,
+        "rerank:medcpt-cross": 3.8585254999343306
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 74811,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 6,
+        "search_calls": 2,
+        "seconds": 1.1254160001408309,
+        "server_ms": 38,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.037022500066087,
+      "whole_search_seconds": 5.036855299491435
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1949,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.23174580000340939,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 1625,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22128590010106564,
+          "server_ms": 8
+        },
+        {
+          "bytes_returned": 104590,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.43888620007783175,
+          "server_ms": 13
+        }
+      ],
+      "id": "s033",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 49,
+        "fuse": 49,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 49
+      },
+      "stage_seconds": {
+        "dense": 0.23198959999717772,
+        "encode": 0.0505457001272589,
+        "fetch": 0.43936330010183156,
+        "fuse": 0.0004237999673932791,
+        "keyword": 0.22155250003561378,
+        "load:medcpt-cross": 0.014600099995732307,
+        "rerank:medcpt-cross": 4.628387000178918
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 108164,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.8919179001823068,
+        "server_ms": 30,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.587091499939561,
+      "whole_search_seconds": 5.586862000403926
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1957,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2638573001604527,
+          "server_ms": 13
+        },
+        {
+          "bytes_returned": 1629,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.23654259997420013,
+          "server_ms": 13
+        },
+        {
+          "bytes_returned": 82876,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 1.9793791000265628,
+          "server_ms": 12
+        }
+      ],
+      "id": "s034",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 41,
+        "fuse": 41,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 41
+      },
+      "stage_seconds": {
+        "dense": 0.26414520014077425,
+        "encode": 0.03296540002338588,
+        "fetch": 1.979536399943754,
+        "fuse": 0.00037340004928410053,
+        "keyword": 0.23678500019013882,
+        "load:medcpt-cross": 0.027801699936389923,
+        "rerank:medcpt-cross": 4.199800200061873
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 86462,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 2.4797790001612157,
+        "server_ms": 38,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 6.741597100161016,
+      "whole_search_seconds": 6.7414073003456
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1955,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2575602999422699,
+          "server_ms": 12
+        },
+        {
+          "bytes_returned": 1625,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21872400003485382,
+          "server_ms": 6
+        },
+        {
+          "bytes_returned": 94495,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.4605983002111316,
+          "server_ms": 13
+        }
+      ],
+      "id": "s035",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 49,
+        "fuse": 49,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 49
+      },
+      "stage_seconds": {
+        "dense": 0.25786549993790686,
+        "encode": 0.05365889985114336,
+        "fetch": 0.4611464999616146,
+        "fuse": 0.0004167999140918255,
+        "keyword": 0.21906960010528564,
+        "load:medcpt-cross": 0.015183700015768409,
+        "rerank:medcpt-cross": 4.598868500208482
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 98075,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.9368826001882553,
+        "server_ms": 31,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.606463199947029,
+      "whole_search_seconds": 5.606209499994293
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1948,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.23126620007678866,
+          "server_ms": 11
+        },
+        {
+          "bytes_returned": 1625,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21837550005875528,
+          "server_ms": 6
+        },
+        {
+          "bytes_returned": 83892,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.44441189989447594,
+          "server_ms": 9
+        }
+      ],
+      "id": "s037",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 43,
+        "fuse": 43,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 43
+      },
+      "stage_seconds": {
+        "dense": 0.23150249989703298,
+        "encode": 0.034079200122505426,
+        "fetch": 0.44483060017228127,
+        "fuse": 0.0003703001420944929,
+        "keyword": 0.21853680000640452,
+        "load:medcpt-cross": 0.015152700012549758,
+        "rerank:medcpt-cross": 3.915455700131133
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 87465,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.8940536000300199,
+        "server_ms": 26,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 4.86011950019747,
+      "whole_search_seconds": 4.859927800484002
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1952,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2222325000911951,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 1626,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.26237650006078184,
+          "server_ms": 36
+        },
+        {
+          "bytes_returned": 85439,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.4613080001436174,
+          "server_ms": 12
+        }
+      ],
+      "id": "s038",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 44,
+        "fuse": 44,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 44
+      },
+      "stage_seconds": {
+        "dense": 0.22247959999367595,
+        "encode": 0.038557899883016944,
+        "fetch": 0.46147609991021454,
+        "fuse": 0.0003698999062180519,
+        "keyword": 0.26258510001935065,
+        "load:medcpt-cross": 0.013837100006639957,
+        "rerank:medcpt-cross": 4.737335299840197
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 89017,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.9459170002955943,
+        "server_ms": 57,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.736820799997076,
+      "whole_search_seconds": 5.736640999559313
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1949,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.26061600004322827,
+          "server_ms": 10
+        },
+        {
+          "bytes_returned": 1627,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.9078347999602556,
+          "server_ms": 8
+        },
+        {
+          "bytes_returned": 95673,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.4498428001534194,
+          "server_ms": 11
+        }
+      ],
+      "id": "s041",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 47,
+        "fuse": 47,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 47
+      },
+      "stage_seconds": {
+        "dense": 0.26084440015256405,
+        "encode": 0.04004240012727678,
+        "fetch": 0.4499866000842303,
+        "fuse": 0.0004183999262750149,
+        "keyword": 0.9079848998226225,
+        "load:medcpt-cross": 0.012657599989324808,
+        "rerank:medcpt-cross": 4.669740499928594
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 99249,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 1.6182936001569033,
+        "server_ms": 29,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 6.341857000021264,
+      "whole_search_seconds": 6.341674800030887
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1954,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21915360004641116,
+          "server_ms": 10
+        },
+        {
+          "bytes_returned": 1625,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21987830009311438,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 98171,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 3.9817538000643253,
+          "server_ms": 10
+        }
+      ],
+      "id": "s044",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 47,
+        "fuse": 47,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 47
+      },
+      "stage_seconds": {
+        "dense": 0.21933880005963147,
+        "encode": 0.038558100117370486,
+        "fetch": 3.9822509000077844,
+        "fuse": 0.0003651001024991274,
+        "keyword": 0.21996160014532506,
+        "load:medcpt-cross": 0.06456960015930235,
+        "rerank:medcpt-cross": 4.831096899928525
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 101750,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 4.420785700203851,
+        "server_ms": 29,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 9.356337200151756,
+      "whole_search_seconds": 9.356141000520438
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1953,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.23042019992135465,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 1625,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22037460003048182,
+          "server_ms": 13
+        },
+        {
+          "bytes_returned": 86634,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.6516487998887897,
+          "server_ms": 14
+        }
+      ],
+      "id": "s045",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 43,
+        "fuse": 43,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 43
+      },
+      "stage_seconds": {
+        "dense": 0.23060379992239177,
+        "encode": 0.03971590008586645,
+        "fetch": 0.6522940001450479,
+        "fuse": 0.0003829000052064657,
+        "keyword": 0.220501400064677,
+        "load:medcpt-cross": 0.013949200045317411,
+        "rerank:medcpt-cross": 4.270689900033176
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 90212,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 1.1024435998406261,
+        "server_ms": 36,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.428368400083855,
+      "whole_search_seconds": 5.428137100301683
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1953,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2251456999219954,
+          "server_ms": 13
+        },
+        {
+          "bytes_returned": 1626,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.876800199970603,
+          "server_ms": 6
+        },
+        {
+          "bytes_returned": 91739,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 2.1041472000069916,
+          "server_ms": 16
+        }
+      ],
+      "id": "s047",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 44,
+        "fuse": 44,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 44
+      },
+      "stage_seconds": {
+        "dense": 0.225390600040555,
+        "encode": 0.037838000105693936,
+        "fetch": 2.104637899901718,
+        "fuse": 0.0005443999543786049,
+        "keyword": 0.8769634999334812,
+        "load:medcpt-cross": 0.037395100109279156,
+        "rerank:medcpt-cross": 4.460268900031224
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 95318,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 3.20609309989959,
+        "server_ms": 35,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 7.743254599859938,
+      "whole_search_seconds": 7.74303840007633
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1956,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22325439983978868,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 1626,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22179580014199018,
+          "server_ms": 7
+        },
+        {
+          "bytes_returned": 65018,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 4,
+          "seconds": 0.6565050999633968,
+          "server_ms": 12
+        }
+      ],
+      "id": "s048",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 32,
+        "fuse": 32,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 32
+      },
+      "stage_seconds": {
+        "dense": 0.22350550000555813,
+        "encode": 0.040017600171267986,
+        "fetch": 0.6566214999184012,
+        "fuse": 0.0003019000869244337,
+        "keyword": 0.22201390005648136,
+        "load:medcpt-cross": 0.0123585001565516,
+        "rerank:medcpt-cross": 3.305546799907461
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 68600,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 6,
+        "search_calls": 2,
+        "seconds": 1.1015552999451756,
+        "server_ms": 28,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 4.4605369998607785,
+      "whole_search_seconds": 4.460365700302646
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1951,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21885289996862411,
+          "server_ms": 10
+        },
+        {
+          "bytes_returned": 1622,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.24374129995703697,
+          "server_ms": 35
+        },
+        {
+          "bytes_returned": 84993,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.8622948001138866,
+          "server_ms": 17
+        }
+      ],
+      "id": "s049",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 42,
+        "fuse": 42,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 42
+      },
+      "stage_seconds": {
+        "dense": 0.2191053000278771,
+        "encode": 0.05170399998314679,
+        "fetch": 0.8624183998908848,
+        "fuse": 0.00044790003448724747,
+        "keyword": 0.24397259997203946,
+        "load:medcpt-cross": 0.012863900046795607,
+        "rerank:medcpt-cross": 4.397665200056508
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 88566,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 1.3248890000395477,
+        "server_ms": 62,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.788358800113201,
+      "whole_search_seconds": 5.788177300011739
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1946,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.23469819989986718,
+          "server_ms": 12
+        },
+        {
+          "bytes_returned": 1626,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2160694000776857,
+          "server_ms": 8
+        },
+        {
+          "bytes_returned": 101173,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 4.065326200099662,
+          "server_ms": 10
+        }
+      ],
+      "id": "s052",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 49,
+        "fuse": 49,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 49
+      },
+      "stage_seconds": {
+        "dense": 0.23490909999236465,
+        "encode": 0.039281300036236644,
+        "fetch": 4.065880399895832,
+        "fuse": 0.00046479981392621994,
+        "keyword": 0.21619979990646243,
+        "load:medcpt-cross": 0.06097200000658631,
+        "rerank:medcpt-cross": 5.06884970003739
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 104745,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 4.516093800077215,
+        "server_ms": 30,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 9.686770499916747,
+      "whole_search_seconds": 9.686557099688798
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1955,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 1.1361962999217212,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 1627,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21909589995630085,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 103943,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 6,
+          "seconds": 0.852311700116843,
+          "server_ms": 12
+        }
+      ],
+      "id": "s053",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 52,
+        "fuse": 50,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 50
+      },
+      "stage_seconds": {
+        "dense": 1.136426700046286,
+        "encode": 0.03705019992776215,
+        "fetch": 0.8524722000584006,
+        "fuse": 0.00040050013922154903,
+        "keyword": 0.21931950002908707,
+        "load:medcpt-cross": 0.027529200073331594,
+        "rerank:medcpt-cross": 5.4741893000900745
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 107525,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 8,
+        "search_calls": 2,
+        "seconds": 2.207603899994865,
+        "server_ms": 30,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 7.747616099892184,
+      "whole_search_seconds": 7.7473876003641635
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1951,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 1.171178099932149,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 1627,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.23164790007285774,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 87478,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.6945662000216544,
+          "server_ms": 11
+        }
+      ],
+      "id": "s054",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 42,
+        "fuse": 42,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 42
+      },
+      "stage_seconds": {
+        "dense": 1.171385900117457,
+        "encode": 0.03726499993354082,
+        "fetch": 0.695177000015974,
+        "fuse": 0.0003733998164534569,
+        "keyword": 0.23180609988048673,
+        "load:medcpt-cross": 0.03149589989334345,
+        "rerank:medcpt-cross": 4.404335299972445
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 91056,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 2.097392200026661,
+        "server_ms": 29,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 6.572055799886584,
+      "whole_search_seconds": 6.5718385996297
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1963,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.23922710004262626,
+          "server_ms": 14
+        },
+        {
+          "bytes_returned": 1627,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22757420013658702,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 106074,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 6,
+          "seconds": 0.4527125000022352,
+          "server_ms": 14
+        }
+      ],
+      "id": "s057",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 51,
+        "fuse": 50,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 50
+      },
+      "stage_seconds": {
+        "dense": 0.23951170011423528,
+        "encode": 0.03861889988183975,
+        "fetch": 0.4529518000781536,
+        "fuse": 0.00038270000368356705,
+        "keyword": 0.22773350006900728,
+        "load:medcpt-cross": 0.012427599867805839,
+        "rerank:medcpt-cross": 5.179454799974337
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 109664,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 8,
+        "search_calls": 2,
+        "seconds": 0.9195138001814485,
+        "server_ms": 37,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 6.1513052000664175,
+      "whole_search_seconds": 6.1510809999890625
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1949,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 1.4512062999419868,
+          "server_ms": 11
+        },
+        {
+          "bytes_returned": 1627,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2497052000835538,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 93656,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.7804694001097232,
+          "server_ms": 13
+        }
+      ],
+      "id": "s059",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 45,
+        "fuse": 45,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 45
+      },
+      "stage_seconds": {
+        "dense": 1.4514355999417603,
+        "encode": 0.03658489999361336,
+        "fetch": 0.7806046998593956,
+        "fuse": 0.0003869000356644392,
+        "keyword": 0.2498095000628382,
+        "load:medcpt-cross": 0.02752110012806952,
+        "rerank:medcpt-cross": 4.5836573000997305
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 97232,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 2.481380900135264,
+        "server_ms": 33,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 7.130209700204432,
+      "whole_search_seconds": 7.130000000121072
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1959,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.24266220000572503,
+          "server_ms": 10
+        },
+        {
+          "bytes_returned": 1627,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.23608539998531342,
+          "server_ms": 8
+        },
+        {
+          "bytes_returned": 105252,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.26112210005521774,
+          "server_ms": 14
+        }
+      ],
+      "id": "s062",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 50,
+        "fuse": 50,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 50
+      },
+      "stage_seconds": {
+        "dense": 0.24285819986835122,
+        "encode": 0.035811400040984154,
+        "fetch": 0.2613019000273198,
+        "fuse": 0.00048699998296797276,
+        "keyword": 0.23616240010596812,
+        "load:medcpt-cross": 0.01516119996085763,
+        "rerank:medcpt-cross": 4.994814099976793
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 108838,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.7398697000462562,
+        "server_ms": 32,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.786785000003874,
+      "whole_search_seconds": 5.786596199963242
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1949,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 1.0454267000313848,
+          "server_ms": 13
+        },
+        {
+          "bytes_returned": 1628,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22108169994316995,
+          "server_ms": 6
+        },
+        {
+          "bytes_returned": 97257,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.6386194000951946,
+          "server_ms": 13
+        }
+      ],
+      "id": "s063",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 45,
+        "fuse": 45,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 45
+      },
+      "stage_seconds": {
+        "dense": 1.0456155999563634,
+        "encode": 0.03576250001788139,
+        "fetch": 0.6387579999864101,
+        "fuse": 0.000364100094884634,
+        "keyword": 0.2212314000353217,
+        "load:medcpt-cross": 0.020891000051051378,
+        "rerank:medcpt-cross": 4.273138999938965
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 100834,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 1.9051278000697494,
+        "server_ms": 32,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 6.235969400033355,
+      "whole_search_seconds": 6.2357616000808775
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1956,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2131989998742938,
+          "server_ms": 10
+        },
+        {
+          "bytes_returned": 1626,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21025589993223548,
+          "server_ms": 5
+        },
+        {
+          "bytes_returned": 104552,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 6,
+          "seconds": 0.23800669983029366,
+          "server_ms": 12
+        }
+      ],
+      "id": "s064",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 51,
+        "fuse": 50,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 50
+      },
+      "stage_seconds": {
+        "dense": 0.21340789995156229,
+        "encode": 0.03959719999693334,
+        "fetch": 0.2381553000304848,
+        "fuse": 0.0004267001058906317,
+        "keyword": 0.21036130003631115,
+        "load:medcpt-cross": 0.013008200097829103,
+        "rerank:medcpt-cross": 4.695760899921879
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 108134,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 8,
+        "search_calls": 2,
+        "seconds": 0.6614615996368229,
+        "server_ms": 27,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.410904699936509,
+      "whole_search_seconds": 5.4107175001408905
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1950,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21287739998660982,
+          "server_ms": 10
+        },
+        {
+          "bytes_returned": 1627,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2078859000466764,
+          "server_ms": 5
+        },
+        {
+          "bytes_returned": 91697,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.23076019994914532,
+          "server_ms": 14
+        }
+      ],
+      "id": "s066",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 42,
+        "fuse": 42,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 42
+      },
+      "stage_seconds": {
+        "dense": 0.21312949992716312,
+        "encode": 0.036822899943217635,
+        "fetch": 0.23099750000983477,
+        "fuse": 0.0003644998650997877,
+        "keyword": 0.20806480012834072,
+        "load:medcpt-cross": 0.016423100139945745,
+        "rerank:medcpt-cross": 4.264255199814215
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 95274,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.6515234999824315,
+        "server_ms": 29,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 4.970239599933848,
+      "whole_search_seconds": 4.970057499827817
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1947,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22546679992228746,
+          "server_ms": 10
+        },
+        {
+          "bytes_returned": 1627,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2135918999556452,
+          "server_ms": 5
+        },
+        {
+          "bytes_returned": 104172,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 6,
+          "seconds": 0.2528160000219941,
+          "server_ms": 12
+        }
+      ],
+      "id": "s067",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 51,
+        "fuse": 50,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 50
+      },
+      "stage_seconds": {
+        "dense": 0.22577619994990528,
+        "encode": 0.0364030001219362,
+        "fetch": 0.2530279001221061,
+        "fuse": 0.0004124999977648258,
+        "keyword": 0.21380440006032586,
+        "load:medcpt-cross": 0.013776799896731973,
+        "rerank:medcpt-cross": 5.0191979999653995
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 107746,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 8,
+        "search_calls": 2,
+        "seconds": 0.6918746998999268,
+        "server_ms": 27,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.762634299928322,
+      "whole_search_seconds": 5.76239880011417
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1954,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 1.1142080000136048,
+          "server_ms": 16
+        },
+        {
+          "bytes_returned": 1623,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2152176999952644,
+          "server_ms": 6
+        },
+        {
+          "bytes_returned": 96358,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.6392667999025434,
+          "server_ms": 11
+        }
+      ],
+      "id": "s069",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 45,
+        "fuse": 45,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 45
+      },
+      "stage_seconds": {
+        "dense": 1.114553099963814,
+        "encode": 0.036459100199863315,
+        "fetch": 0.6394859999418259,
+        "fuse": 0.0004881999921053648,
+        "keyword": 0.21546809980645776,
+        "load:medcpt-cross": 0.02220780006609857,
+        "rerank:medcpt-cross": 4.793884699931368
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 99935,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 1.9686924999114126,
+        "server_ms": 33,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 6.822759500006214,
+      "whole_search_seconds": 6.822546999901533
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1954,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2202991999220103,
+          "server_ms": 12
+        },
+        {
+          "bytes_returned": 1629,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21478440007194877,
+          "server_ms": 6
+        },
+        {
+          "bytes_returned": 100498,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.23910419992171228,
+          "server_ms": 12
+        }
+      ],
+      "id": "s070",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 49,
+        "fuse": 49,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 49
+      },
+      "stage_seconds": {
+        "dense": 0.22050539986230433,
+        "encode": 0.04010250000283122,
+        "fetch": 0.2394938999786973,
+        "fuse": 0.0004249999765306711,
+        "keyword": 0.21487520006485283,
+        "load:medcpt-cross": 0.03017899999395013,
+        "rerank:medcpt-cross": 4.389850900042802
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 104081,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.6741877999156713,
+        "server_ms": 30,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.135695100063458,
+      "whole_search_seconds": 5.135431899921969
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1954,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2512383998837322,
+          "server_ms": 34
+        },
+        {
+          "bytes_returned": 1626,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22007269994355738,
+          "server_ms": 5
+        },
+        {
+          "bytes_returned": 87535,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.24240750004537404,
+          "server_ms": 11
+        }
+      ],
+      "id": "s072",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 43,
+        "fuse": 43,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 43
+      },
+      "stage_seconds": {
+        "dense": 0.25159820006228983,
+        "encode": 0.037877599941566586,
+        "fetch": 0.24253969988785684,
+        "fuse": 0.00038359989412128925,
+        "keyword": 0.2202959000132978,
+        "load:medcpt-cross": 0.01248150016181171,
+        "rerank:medcpt-cross": 4.609972800128162
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 91115,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.7137185998726636,
+        "server_ms": 50,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.375334999989718,
+      "whole_search_seconds": 5.375149300089106
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1962,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22197220008820295,
+          "server_ms": 13
+        },
+        {
+          "bytes_returned": 1624,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2140299000311643,
+          "server_ms": 5
+        },
+        {
+          "bytes_returned": 105109,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.23421929986216128,
+          "server_ms": 11
+        }
+      ],
+      "id": "s074",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 50,
+        "fuse": 50,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 50
+      },
+      "stage_seconds": {
+        "dense": 0.22238450008444488,
+        "encode": 0.038181599928066134,
+        "fetch": 0.23453889996744692,
+        "fuse": 0.0004025001544505358,
+        "keyword": 0.21427170000970364,
+        "load:medcpt-cross": 0.01702990010380745,
+        "rerank:medcpt-cross": 5.425041199894622
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 108695,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.6702213999815285,
+        "server_ms": 29,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 6.15210449998267,
+      "whole_search_seconds": 6.1518503001425415
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1953,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 1.088545700069517,
+          "server_ms": 8
+        },
+        {
+          "bytes_returned": 1626,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21584279998205602,
+          "server_ms": 7
+        },
+        {
+          "bytes_returned": 74842,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 4,
+          "seconds": 0.6314201999921352,
+          "server_ms": 11
+        }
+      ],
+      "id": "s078",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 36,
+        "fuse": 36,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 36
+      },
+      "stage_seconds": {
+        "dense": 1.088832100154832,
+        "encode": 0.0356610999442637,
+        "fetch": 0.6315501001663506,
+        "fuse": 0.0002981999423354864,
+        "keyword": 0.21608050004579127,
+        "load:medcpt-cross": 0.024321299977600574,
+        "rerank:medcpt-cross": 3.6072887000627816
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 78421,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 6,
+        "search_calls": 2,
+        "seconds": 1.935808700043708,
+        "server_ms": 26,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.604255200130865,
+      "whole_search_seconds": 5.604032000293955
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1948,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22117150016129017,
+          "server_ms": 12
+        },
+        {
+          "bytes_returned": 1626,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21291269990615547,
+          "server_ms": 6
+        },
+        {
+          "bytes_returned": 90503,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.4322449001483619,
+          "server_ms": 12
+        }
+      ],
+      "id": "s079",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 44,
+        "fuse": 44,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 44
+      },
+      "stage_seconds": {
+        "dense": 0.2213806000072509,
+        "encode": 0.03724139998666942,
+        "fetch": 0.4324179000686854,
+        "fuse": 0.00036830012686550617,
+        "keyword": 0.2130198001395911,
+        "load:medcpt-cross": 0.013489100150763988,
+        "rerank:medcpt-cross": 4.754824999952689
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 94077,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.8663291002158076,
+        "server_ms": 30,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.6729128998704255,
+      "whole_search_seconds": 5.672742100432515
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1951,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2174191998783499,
+          "server_ms": 10
+        },
+        {
+          "bytes_returned": 1622,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21247070003300905,
+          "server_ms": 6
+        },
+        {
+          "bytes_returned": 78886,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 4,
+          "seconds": 0.22894920012913644,
+          "server_ms": 12
+        }
+      ],
+      "id": "s080",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 36,
+        "fuse": 36,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 36
+      },
+      "stage_seconds": {
+        "dense": 0.21764470008201897,
+        "encode": 0.03836810006760061,
+        "fetch": 0.22929119993932545,
+        "fuse": 0.0003263999242335558,
+        "keyword": 0.21262239990755916,
+        "load:medcpt-cross": 0.02665539993904531,
+        "rerank:medcpt-cross": 3.8637157999910414
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 82459,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 6,
+        "search_calls": 2,
+        "seconds": 0.6588391000404954,
+        "server_ms": 28,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 4.588793999981135,
+      "whole_search_seconds": 4.5886239998508245
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1954,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21983319986611605,
+          "server_ms": 12
+        },
+        {
+          "bytes_returned": 1626,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21507529984228313,
+          "server_ms": 7
+        },
+        {
+          "bytes_returned": 72122,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 4,
+          "seconds": 0.23323400015942752,
+          "server_ms": 10
+        }
+      ],
+      "id": "s083",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 34,
+        "fuse": 34,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 34
+      },
+      "stage_seconds": {
+        "dense": 0.22007400006987154,
+        "encode": 0.03897839994169772,
+        "fetch": 0.2334374999627471,
+        "fuse": 0.000323600135743618,
+        "keyword": 0.2152914998587221,
+        "load:medcpt-cross": 0.014427599962800741,
+        "rerank:medcpt-cross": 3.55630819988437
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 75702,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 6,
+        "search_calls": 2,
+        "seconds": 0.6681424998678267,
+        "server_ms": 29,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 4.279041900066659,
+      "whole_search_seconds": 4.278840799815953
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1953,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21870199986733496,
+          "server_ms": 10
+        },
+        {
+          "bytes_returned": 1625,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21445100009441376,
+          "server_ms": 7
+        },
+        {
+          "bytes_returned": 79147,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 4,
+          "seconds": 0.22960529988631606,
+          "server_ms": 12
+        }
+      ],
+      "id": "s085",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 38,
+        "fuse": 38,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 38
+      },
+      "stage_seconds": {
+        "dense": 0.21909269993193448,
+        "encode": 0.03720950009301305,
+        "fetch": 0.22998029994778335,
+        "fuse": 0.0003465998452156782,
+        "keyword": 0.21474700001999736,
+        "load:medcpt-cross": 0.02475610002875328,
+        "rerank:medcpt-cross": 4.157773999962956
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 82725,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 6,
+        "search_calls": 2,
+        "seconds": 0.6627582998480648,
+        "server_ms": 29,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 4.884099999908358,
+      "whole_search_seconds": 4.883906199829653
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1960,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21994400001130998,
+          "server_ms": 13
+        },
+        {
+          "bytes_returned": 1628,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21546590002253652,
+          "server_ms": 8
+        },
+        {
+          "bytes_returned": 64599,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 4,
+          "seconds": 0.22725319978781044,
+          "server_ms": 11
+        }
+      ],
+      "id": "s086",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 34,
+        "fuse": 34,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 34
+      },
+      "stage_seconds": {
+        "dense": 0.22013889998197556,
+        "encode": 0.0365400998853147,
+        "fetch": 0.22784489998593926,
+        "fuse": 0.0003214001189917326,
+        "keyword": 0.2155947000719607,
+        "load:medcpt-cross": 0.02323599997907877,
+        "rerank:medcpt-cross": 3.657294400036335
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 68187,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 6,
+        "search_calls": 2,
+        "seconds": 0.6626630998216569,
+        "server_ms": 32,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 4.3811566000804305,
+      "whole_search_seconds": 4.380970400059596
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1958,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22646420006640255,
+          "server_ms": 10
+        },
+        {
+          "bytes_returned": 1625,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.217578100040555,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 82398,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 4,
+          "seconds": 0.2392388000153005,
+          "server_ms": 10
+        }
+      ],
+      "id": "s087",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 39,
+        "fuse": 39,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 39
+      },
+      "stage_seconds": {
+        "dense": 0.22671039984561503,
+        "encode": 0.0367183000780642,
+        "fetch": 0.23955090017989278,
+        "fuse": 0.0003395997919142246,
+        "keyword": 0.2178803998976946,
+        "load:medcpt-cross": 0.02532530017197132,
+        "rerank:medcpt-cross": 3.6387231000699103
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 85981,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 6,
+        "search_calls": 2,
+        "seconds": 0.6832811001222581,
+        "server_ms": 29,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 4.385456699877977,
+      "whole_search_seconds": 4.385248000035062
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1951,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21740819979459047,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 1628,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2112712999805808,
+          "server_ms": 5
+        },
+        {
+          "bytes_returned": 88228,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.22970739984884858,
+          "server_ms": 12
+        }
+      ],
+      "id": "s089",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 41,
+        "fuse": 41,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 41
+      },
+      "stage_seconds": {
+        "dense": 0.2176198000088334,
+        "encode": 0.039917899994179606,
+        "fetch": 0.22993679996579885,
+        "fuse": 0.00041229999624192715,
+        "keyword": 0.21141940006054938,
+        "load:medcpt-cross": 0.01945779984816909,
+        "rerank:medcpt-cross": 4.304604100063443
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 91807,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.6583868996240199,
+        "server_ms": 26,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.023546300129965,
+      "whole_search_seconds": 5.0233680999372154
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1953,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21969490009360015,
+          "server_ms": 12
+        },
+        {
+          "bytes_returned": 1624,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22197739989496768,
+          "server_ms": 15
+        },
+        {
+          "bytes_returned": 70219,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 4,
+          "seconds": 0.22409519995562732,
+          "server_ms": 9
+        }
+      ],
+      "id": "s090",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 32,
+        "fuse": 32,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 32
+      },
+      "stage_seconds": {
+        "dense": 0.21992429997771978,
+        "encode": 0.04043820011429489,
+        "fetch": 0.22419460001401603,
+        "fuse": 0.0003003999590873718,
+        "keyword": 0.22215369995683432,
+        "load:medcpt-cross": 0.012307799886912107,
+        "rerank:medcpt-cross": 3.461438100086525
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 73796,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 6,
+        "search_calls": 2,
+        "seconds": 0.6657674999441952,
+        "server_ms": 36,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 4.180911200121045,
+      "whole_search_seconds": 4.18075709999539
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1954,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2219814001582563,
+          "server_ms": 14
+        },
+        {
+          "bytes_returned": 1627,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21427479991689324,
+          "server_ms": 6
+        },
+        {
+          "bytes_returned": 78148,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 4,
+          "seconds": 0.23015139997005463,
+          "server_ms": 10
+        }
+      ],
+      "id": "s092",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 39,
+        "fuse": 39,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 39
+      },
+      "stage_seconds": {
+        "dense": 0.22222939995117486,
+        "encode": 0.03821619995869696,
+        "fetch": 0.2305153999477625,
+        "fuse": 0.0003442999441176653,
+        "keyword": 0.21456150012090802,
+        "load:medcpt-cross": 0.014021500013768673,
+        "rerank:medcpt-cross": 3.582228400046006
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 81729,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 6,
+        "search_calls": 2,
+        "seconds": 0.6664076000452042,
+        "server_ms": 30,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 4.302315200213343,
+      "whole_search_seconds": 4.3021166999824345
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1957,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21967380004934967,
+          "server_ms": 13
+        },
+        {
+          "bytes_returned": 1632,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21199909993447363,
+          "server_ms": 6
+        },
+        {
+          "bytes_returned": 94941,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.23783540003933012,
+          "server_ms": 13
+        }
+      ],
+      "id": "s096",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 47,
+        "fuse": 47,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 47
+      },
+      "stage_seconds": {
+        "dense": 0.21985329990275204,
+        "encode": 0.038196900160983205,
+        "fetch": 0.23826129990629852,
+        "fuse": 0.0003942998591810465,
+        "keyword": 0.21207849984057248,
+        "load:medcpt-cross": 0.013843300053849816,
+        "rerank:medcpt-cross": 4.9571543000638485
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 98530,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.6695083000231534,
+        "server_ms": 32,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.679960300214589,
+      "whole_search_seconds": 5.679781899787486
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1951,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 1.1373596000485122,
+          "server_ms": 15
+        },
+        {
+          "bytes_returned": 1624,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2852757000364363,
+          "server_ms": 6
+        },
+        {
+          "bytes_returned": 86076,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.6890382000710815,
+          "server_ms": 12
+        }
+      ],
+      "id": "s097",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 42,
+        "fuse": 42,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 42
+      },
+      "stage_seconds": {
+        "dense": 1.1376831999514252,
+        "encode": 0.05189559981226921,
+        "fetch": 0.6893110000528395,
+        "fuse": 0.0003738000523298979,
+        "keyword": 0.28559089987538755,
+        "load:medcpt-cross": 0.02876219991594553,
+        "rerank:medcpt-cross": 4.169636300066486
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 89651,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 2.11167350015603,
+        "server_ms": 33,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 6.363471100106835,
+      "whole_search_seconds": 6.363252999726683
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1952,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.23662689980119467,
+          "server_ms": 10
+        },
+        {
+          "bytes_returned": 1626,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.23546409979462624,
+          "server_ms": 10
+        },
+        {
+          "bytes_returned": 78189,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 4,
+          "seconds": 0.25020150002092123,
+          "server_ms": 13
+        }
+      ],
+      "id": "s100",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 39,
+        "fuse": 39,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 39
+      },
+      "stage_seconds": {
+        "dense": 0.23686710000038147,
+        "encode": 0.03774489997886121,
+        "fetch": 0.25059460010379553,
+        "fuse": 0.00036179996095597744,
+        "keyword": 0.23566469992510974,
+        "load:medcpt-cross": 0.014092399971559644,
+        "rerank:medcpt-cross": 3.9411981001030654
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 81767,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 6,
+        "search_calls": 2,
+        "seconds": 0.7222924996167421,
+        "server_ms": 33,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 4.71675999998115,
+      "whole_search_seconds": 4.716523600043729
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1947,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2541374999564141,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 1626,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.24269600003026426,
+          "server_ms": 7
+        },
+        {
+          "bytes_returned": 97500,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.32769579999148846,
+          "server_ms": 15
+        }
+      ],
+      "id": "s103",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 43,
+        "fuse": 43,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 43
+      },
+      "stage_seconds": {
+        "dense": 0.2543911999091506,
+        "encode": 0.03884589998051524,
+        "fetch": 0.3279397999867797,
+        "fuse": 0.0005182002205401659,
+        "keyword": 0.242858299985528,
+        "load:medcpt-cross": 0.027171000139787793,
+        "rerank:medcpt-cross": 4.715064899995923
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 101073,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.8245292999781668,
+        "server_ms": 31,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.607003499986604,
+      "whole_search_seconds": 5.6067893002182245
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1951,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.238720600027591,
+          "server_ms": 11
+        },
+        {
+          "bytes_returned": 1623,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.23242909996770322,
+          "server_ms": 6
+        },
+        {
+          "bytes_returned": 108657,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 6,
+          "seconds": 0.24973469995893538,
+          "server_ms": 10
+        }
+      ],
+      "id": "s104",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 51,
+        "fuse": 50,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 50
+      },
+      "stage_seconds": {
+        "dense": 0.2389072000514716,
+        "encode": 0.05196229997090995,
+        "fetch": 0.24991920008324087,
+        "fuse": 0.0004304000176489353,
+        "keyword": 0.23260090011171997,
+        "load:medcpt-cross": 0.012953599914908409,
+        "rerank:medcpt-cross": 5.350192500045523
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 112231,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 8,
+        "search_calls": 2,
+        "seconds": 0.7208843999542296,
+        "server_ms": 27,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 6.137248999904841,
+      "whole_search_seconds": 6.136966100195423
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1951,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 1.0625632000155747,
+          "server_ms": 12
+        },
+        {
+          "bytes_returned": 1629,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2033061000984162,
+          "server_ms": 7
+        },
+        {
+          "bytes_returned": 109356,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 6,
+          "seconds": 0.795033099828288,
+          "server_ms": 16
+        }
+      ],
+      "id": "s105",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 51,
+        "fuse": 50,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 50
+      },
+      "stage_seconds": {
+        "dense": 1.0627665999345481,
+        "encode": 0.03835920011624694,
+        "fetch": 0.7952735999133438,
+        "fuse": 0.0005630999803543091,
+        "keyword": 0.20346630015410483,
+        "load:medcpt-cross": 0.026960800169035792,
+        "rerank:medcpt-cross": 5.044708300149068
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 112936,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 8,
+        "search_calls": 2,
+        "seconds": 2.060902399942279,
+        "server_ms": 35,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 7.172340799821541,
+      "whole_search_seconds": 7.172097900416702
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1958,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 1.0161416998598725,
+          "server_ms": 12
+        },
+        {
+          "bytes_returned": 1628,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.20891030016355217,
+          "server_ms": 7
+        },
+        {
+          "bytes_returned": 78915,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 4,
+          "seconds": 0.6168984000105411,
+          "server_ms": 9
+        }
+      ],
+      "id": "s107",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 40,
+        "fuse": 40,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 40
+      },
+      "stage_seconds": {
+        "dense": 1.0164792998693883,
+        "encode": 0.040578499902039766,
+        "fetch": 0.617038199910894,
+        "fuse": 0.00038510002195835114,
+        "keyword": 0.2089937999844551,
+        "load:medcpt-cross": 0.013223499990999699,
+        "rerank:medcpt-cross": 4.247219499899074
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 82501,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 6,
+        "search_calls": 2,
+        "seconds": 1.8419504000339657,
+        "server_ms": 28,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 6.144090099958703,
+      "whole_search_seconds": 6.14391789957881
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1955,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2313473999965936,
+          "server_ms": 15
+        },
+        {
+          "bytes_returned": 1628,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21804560022428632,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 109074,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.42280689999461174,
+          "server_ms": 10
+        }
+      ],
+      "id": "s109",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 48,
+        "fuse": 48,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 48
+      },
+      "stage_seconds": {
+        "dense": 0.23169389995746315,
+        "encode": 0.039021900156512856,
+        "fetch": 0.4229870999697596,
+        "fuse": 0.00040829996578395367,
+        "keyword": 0.21832030010409653,
+        "load:medcpt-cross": 0.0139746000058949,
+        "rerank:medcpt-cross": 5.429567100014538
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 112657,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.8721999002154917,
+        "server_ms": 34,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 6.356210500001907,
+      "whole_search_seconds": 6.3559732001740485
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1947,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 1.1152081999462098,
+          "server_ms": 10
+        },
+        {
+          "bytes_returned": 1622,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2212767000310123,
+          "server_ms": 6
+        },
+        {
+          "bytes_returned": 73451,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 4,
+          "seconds": 0.7120654000900686,
+          "server_ms": 10
+        }
+      ],
+      "id": "s110",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 37,
+        "fuse": 37,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 37
+      },
+      "stage_seconds": {
+        "dense": 1.1154296000022441,
+        "encode": 0.039628899889066815,
+        "fetch": 0.7122393001336604,
+        "fuse": 0.00033989991061389446,
+        "keyword": 0.221373800188303,
+        "load:medcpt-cross": 0.026373100001364946,
+        "rerank:medcpt-cross": 3.759540200000629
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 77020,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 6,
+        "search_calls": 2,
+        "seconds": 2.0485503000672907,
+        "server_ms": 26,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.875088399974629,
+      "whole_search_seconds": 5.874924800125882
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1949,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22966390009969473,
+          "server_ms": 10
+        },
+        {
+          "bytes_returned": 1630,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22422720002941787,
+          "server_ms": 6
+        },
+        {
+          "bytes_returned": 101922,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 6,
+          "seconds": 1.7583385999314487,
+          "server_ms": 14
+        }
+      ],
+      "id": "s111",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 51,
+        "fuse": 50,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 50
+      },
+      "stage_seconds": {
+        "dense": 0.22990939998999238,
+        "encode": 0.04311150009743869,
+        "fetch": 1.7584959999658167,
+        "fuse": 0.0003991001285612583,
+        "keyword": 0.22442259988747537,
+        "load:medcpt-cross": 0.027555800043046474,
+        "rerank:medcpt-cross": 5.000951099907979
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 105501,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 8,
+        "search_calls": 2,
+        "seconds": 2.2122297000605613,
+        "server_ms": 30,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 7.285067900083959,
+      "whole_search_seconds": 7.28484550002031
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1952,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 1.064498099964112,
+          "server_ms": 13
+        },
+        {
+          "bytes_returned": 1624,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21781950001604855,
+          "server_ms": 6
+        },
+        {
+          "bytes_returned": 91445,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.6648233998566866,
+          "server_ms": 11
+        }
+      ],
+      "id": "s112",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 45,
+        "fuse": 45,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 45
+      },
+      "stage_seconds": {
+        "dense": 1.0647066000383347,
+        "encode": 0.04775390005670488,
+        "fetch": 0.6650384999811649,
+        "fuse": 0.0005216998979449272,
+        "keyword": 0.2180192000232637,
+        "load:medcpt-cross": 0.023303299909457564,
+        "rerank:medcpt-cross": 4.614817199995741
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 95021,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 1.9471409998368472,
+        "server_ms": 30,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 6.63437239988707,
+      "whole_search_seconds": 6.634160399902612
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1952,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.24013309995643795,
+          "server_ms": 10
+        },
+        {
+          "bytes_returned": 1625,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2213810000102967,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 73024,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 4,
+          "seconds": 0.2535769999958575,
+          "server_ms": 11
+        }
+      ],
+      "id": "s113",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 36,
+        "fuse": 36,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 36
+      },
+      "stage_seconds": {
+        "dense": 0.24032089998945594,
+        "encode": 0.039502999978139997,
+        "fetch": 0.2539353999309242,
+        "fuse": 0.000332399969920516,
+        "keyword": 0.2215009001083672,
+        "load:medcpt-cross": 0.026257999939844012,
+        "rerank:medcpt-cross": 3.71466669999063
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 76601,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 6,
+        "search_calls": 2,
+        "seconds": 0.7150910999625921,
+        "server_ms": 30,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 4.496698000002652,
+      "whole_search_seconds": 4.496517299907282
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1953,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2226543000433594,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 1625,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22285170014947653,
+          "server_ms": 10
+        },
+        {
+          "bytes_returned": 65588,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 4,
+          "seconds": 0.2437132999766618,
+          "server_ms": 13
+        }
+      ],
+      "id": "s115",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 34,
+        "fuse": 34,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 34
+      },
+      "stage_seconds": {
+        "dense": 0.2229096998926252,
+        "encode": 0.037080900045111775,
+        "fetch": 0.24389679986052215,
+        "fuse": 0.00031359982676804066,
+        "keyword": 0.22307940013706684,
+        "load:medcpt-cross": 0.017087899846956134,
+        "rerank:medcpt-cross": 3.216106800129637
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 69166,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 6,
+        "search_calls": 2,
+        "seconds": 0.6892193001694977,
+        "server_ms": 32,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 3.9606724998448044,
+      "whole_search_seconds": 3.9604750997386873
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1955,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2736402000300586,
+          "server_ms": 8
+        },
+        {
+          "bytes_returned": 1626,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.23037340003065765,
+          "server_ms": 8
+        },
+        {
+          "bytes_returned": 100150,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.2511036000214517,
+          "server_ms": 11
+        }
+      ],
+      "id": "s117",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 48,
+        "fuse": 48,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 48
+      },
+      "stage_seconds": {
+        "dense": 0.2739415999967605,
+        "encode": 0.03649620013311505,
+        "fetch": 0.25131449988111854,
+        "fuse": 0.000380899989977479,
+        "keyword": 0.23052089987322688,
+        "load:medcpt-cross": 0.013174999970942736,
+        "rerank:medcpt-cross": 4.88718570000492
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 103731,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.755117200082168,
+        "server_ms": 27,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.693191300146282,
+      "whole_search_seconds": 5.6930147998500615
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1956,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22026050020940602,
+          "server_ms": 8
+        },
+        {
+          "bytes_returned": 1628,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22666179994121194,
+          "server_ms": 15
+        },
+        {
+          "bytes_returned": 109015,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 6,
+          "seconds": 0.24838249990716577,
+          "server_ms": 14
+        }
+      ],
+      "id": "s118",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 51,
+        "fuse": 50,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 50
+      },
+      "stage_seconds": {
+        "dense": 0.22046920005232096,
+        "encode": 0.03910359996370971,
+        "fetch": 0.24887820007279515,
+        "fuse": 0.0004135998897254467,
+        "keyword": 0.2267680000513792,
+        "load:medcpt-cross": 0.028957099886611104,
+        "rerank:medcpt-cross": 5.01503699994646
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 112599,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 8,
+        "search_calls": 2,
+        "seconds": 0.6953048000577837,
+        "server_ms": 37,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.779819800052792,
+      "whole_search_seconds": 5.779626699863002
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1949,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 1.0716531998477876,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 1625,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2173624997958541,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 81073,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 4,
+          "seconds": 0.6524235000833869,
+          "server_ms": 15
+        }
+      ],
+      "id": "s120",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 37,
+        "fuse": 37,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 37
+      },
+      "stage_seconds": {
+        "dense": 1.0718962999526411,
+        "encode": 0.03683600015938282,
+        "fetch": 0.6525401000399143,
+        "fuse": 0.00037249992601573467,
+        "keyword": 0.217580100055784,
+        "load:medcpt-cross": 0.024293000111356378,
+        "rerank:medcpt-cross": 4.067509300075471
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 84647,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 6,
+        "search_calls": 2,
+        "seconds": 1.9414391997270286,
+        "server_ms": 33,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 6.071193000068888,
+      "whole_search_seconds": 6.071027300320566
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1948,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2252188001293689,
+          "server_ms": 16
+        },
+        {
+          "bytes_returned": 1628,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21805100003257394,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 103178,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 6,
+          "seconds": 0.4340632001403719,
+          "server_ms": 11
+        }
+      ],
+      "id": "s121",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 51,
+        "fuse": 50,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 50
+      },
+      "stage_seconds": {
+        "dense": 0.2254621998872608,
+        "encode": 0.037046700017526746,
+        "fetch": 0.4346217999700457,
+        "fuse": 0.0004221000708639622,
+        "keyword": 0.21828179992735386,
+        "load:medcpt-cross": 0.024184799985960126,
+        "rerank:medcpt-cross": 4.758021499961615
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 106754,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 8,
+        "search_calls": 2,
+        "seconds": 0.8773330003023148,
+        "server_ms": 36,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.698304299963638,
+      "whole_search_seconds": 5.698040899820626
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1955,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21963980002328753,
+          "server_ms": 12
+        },
+        {
+          "bytes_returned": 1628,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21244859998114407,
+          "server_ms": 6
+        },
+        {
+          "bytes_returned": 88416,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 4,
+          "seconds": 0.2323898000176996,
+          "server_ms": 10
+        }
+      ],
+      "id": "s122",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 40,
+        "fuse": 40,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 40
+      },
+      "stage_seconds": {
+        "dense": 0.22001580009236932,
+        "encode": 0.037748000118881464,
+        "fetch": 0.23254829994402826,
+        "fuse": 0.0008522998541593552,
+        "keyword": 0.21261280006729066,
+        "load:medcpt-cross": 0.022491700015962124,
+        "rerank:medcpt-cross": 4.459528899984434
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 91999,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 6,
+        "search_calls": 2,
+        "seconds": 0.6644782000221312,
+        "server_ms": 28,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.1859778999350965,
+      "whole_search_seconds": 5.185797800077125
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1948,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22755270008929074,
+          "server_ms": 11
+        },
+        {
+          "bytes_returned": 1621,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21498599997721612,
+          "server_ms": 8
+        },
+        {
+          "bytes_returned": 67481,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 4,
+          "seconds": 0.23463770002126694,
+          "server_ms": 12
+        }
+      ],
+      "id": "s124",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 33,
+        "fuse": 33,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 33
+      },
+      "stage_seconds": {
+        "dense": 0.22779329982586205,
+        "encode": 0.03842850006185472,
+        "fetch": 0.2349427998997271,
+        "fuse": 0.00031759985722601414,
+        "keyword": 0.21516359993256629,
+        "load:medcpt-cross": 0.03370759985409677,
+        "rerank:medcpt-cross": 3.3307888000272214
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 71050,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 6,
+        "search_calls": 2,
+        "seconds": 0.6771764000877738,
+        "server_ms": 31,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 4.081330799963325,
+      "whole_search_seconds": 4.081142199458554
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1960,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.26162509992718697,
+          "server_ms": 17
+        },
+        {
+          "bytes_returned": 1626,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21394670009613037,
+          "server_ms": 7
+        },
+        {
+          "bytes_returned": 83347,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 4,
+          "seconds": 0.23770599998533726,
+          "server_ms": 10
+        }
+      ],
+      "id": "s126",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 39,
+        "fuse": 39,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 39
+      },
+      "stage_seconds": {
+        "dense": 0.26188059989362955,
+        "encode": 0.03576890006661415,
+        "fetch": 0.23790420009754598,
+        "fuse": 0.0003534001298248768,
+        "keyword": 0.2141793998889625,
+        "load:medcpt-cross": 0.012839999981224537,
+        "rerank:medcpt-cross": 4.009826899971813
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 86933,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 6,
+        "search_calls": 2,
+        "seconds": 0.7132778000086546,
+        "server_ms": 34,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 4.772921200143173,
+      "whole_search_seconds": 4.772753400029615
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1951,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22193789994344115,
+          "server_ms": 11
+        },
+        {
+          "bytes_returned": 1627,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2177065999712795,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 79471,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.2384057000745088,
+          "server_ms": 10
+        }
+      ],
+      "id": "s129",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 41,
+        "fuse": 41,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 41
+      },
+      "stage_seconds": {
+        "dense": 0.2221896001137793,
+        "encode": 0.03546219994314015,
+        "fetch": 0.23853429988957942,
+        "fuse": 0.00036509986966848373,
+        "keyword": 0.21794530004262924,
+        "load:medcpt-cross": 0.012353099882602692,
+        "rerank:medcpt-cross": 3.804180599981919
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 83049,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.6780501999892294,
+        "server_ms": 30,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 4.531208700034767,
+      "whole_search_seconds": 4.531030199723318
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1952,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22149799996986985,
+          "server_ms": 10
+        },
+        {
+          "bytes_returned": 1627,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21637580008246005,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 75735,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 4,
+          "seconds": 0.23501559998840094,
+          "server_ms": 10
+        }
+      ],
+      "id": "s131",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 39,
+        "fuse": 39,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 39
+      },
+      "stage_seconds": {
+        "dense": 0.2217023998964578,
+        "encode": 0.038439600029960275,
+        "fetch": 0.23530990001745522,
+        "fuse": 0.000596500001847744,
+        "keyword": 0.21648449986241758,
+        "load:medcpt-cross": 0.030789499869570136,
+        "rerank:medcpt-cross": 4.073603500146419
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 79314,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 6,
+        "search_calls": 2,
+        "seconds": 0.6728894000407308,
+        "server_ms": 29,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 4.817101799882948,
+      "whole_search_seconds": 4.8169258998241276
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1949,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21834590006619692,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 1627,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21333639998920262,
+          "server_ms": 6
+        },
+        {
+          "bytes_returned": 103227,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.2376137999817729,
+          "server_ms": 13
+        }
+      ],
+      "id": "s137r1",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 49,
+        "fuse": 49,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 49
+      },
+      "stage_seconds": {
+        "dense": 0.21862159995362163,
+        "encode": 0.03914949996396899,
+        "fetch": 0.23805019981227815,
+        "fuse": 0.00040580006316304207,
+        "keyword": 0.21357859997078776,
+        "load:medcpt-cross": 0.013966900063678622,
+        "rerank:medcpt-cross": 5.067784100072458
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 106803,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.6692961000371724,
+        "server_ms": 28,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.791781300213188,
+      "whole_search_seconds": 5.791556699899957
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1960,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 1.0888678999617696,
+          "server_ms": 13
+        },
+        {
+          "bytes_returned": 1631,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22928770002909005,
+          "server_ms": 22
+        },
+        {
+          "bytes_returned": 98375,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.8393893998581916,
+          "server_ms": 14
+        }
+      ],
+      "id": "s138",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 48,
+        "fuse": 48,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 48
+      },
+      "stage_seconds": {
+        "dense": 1.0890882001258433,
+        "encode": 0.03765790001489222,
+        "fetch": 0.8398797998670489,
+        "fuse": 0.0004680000711232424,
+        "keyword": 0.2294803000986576,
+        "load:medcpt-cross": 0.034494200022891164,
+        "rerank:medcpt-cross": 4.68614499992691
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 101966,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 2.1575449998490512,
+        "server_ms": 49,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 6.917424699990079,
+      "whole_search_seconds": 6.917213400127366
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1946,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2201676000840962,
+          "server_ms": 12
+        },
+        {
+          "bytes_returned": 1629,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21178329992108047,
+          "server_ms": 5
+        },
+        {
+          "bytes_returned": 104318,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 6,
+          "seconds": 0.23207359993830323,
+          "server_ms": 12
+        }
+      ],
+      "id": "s139",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 51,
+        "fuse": 50,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 50
+      },
+      "stage_seconds": {
+        "dense": 0.22041149996221066,
+        "encode": 0.03877199999988079,
+        "fetch": 0.2322194001171738,
+        "fuse": 0.0007052000146359205,
+        "keyword": 0.21201250003650784,
+        "load:medcpt-cross": 0.014341600006446242,
+        "rerank:medcpt-cross": 5.033640700159594
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 107893,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 8,
+        "search_calls": 2,
+        "seconds": 0.6640244999434799,
+        "server_ms": 29,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.752283599926159,
+      "whole_search_seconds": 5.75210290029645
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1946,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 1.1340395000297576,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 1630,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.23411129997111857,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 88594,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.692934799939394,
+          "server_ms": 10
+        }
+      ],
+      "id": "s140",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 44,
+        "fuse": 44,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 44
+      },
+      "stage_seconds": {
+        "dense": 1.1342380999121815,
+        "encode": 0.03362199990078807,
+        "fetch": 0.6930811998900026,
+        "fuse": 0.0003925999626517296,
+        "keyword": 0.23425750015303493,
+        "load:medcpt-cross": 0.025904000038281083,
+        "rerank:medcpt-cross": 4.5889380001463
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 92170,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 2.06108559994027,
+        "server_ms": 28,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 6.710620299912989,
+      "whole_search_seconds": 6.7104334000032395
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1954,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.23788550007157028,
+          "server_ms": 12
+        },
+        {
+          "bytes_returned": 1626,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2297157000284642,
+          "server_ms": 6
+        },
+        {
+          "bytes_returned": 95628,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.27444320009090006,
+          "server_ms": 12
+        }
+      ],
+      "id": "s141",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 46,
+        "fuse": 46,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 46
+      },
+      "stage_seconds": {
+        "dense": 0.23805929999798536,
+        "encode": 0.038870199816301465,
+        "fetch": 0.2748968000523746,
+        "fuse": 0.00039749988354742527,
+        "keyword": 0.22987219993956387,
+        "load:medcpt-cross": 0.01379649993032217,
+        "rerank:medcpt-cross": 4.779416800010949
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 99208,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.7420444001909345,
+        "server_ms": 30,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.575515599921346,
+      "whole_search_seconds": 5.575309299631044
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1955,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.23639869992621243,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 1623,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.23282979987561703,
+          "server_ms": 6
+        },
+        {
+          "bytes_returned": 102954,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.2553288999479264,
+          "server_ms": 12
+        }
+      ],
+      "id": "s143",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 49,
+        "fuse": 49,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 49
+      },
+      "stage_seconds": {
+        "dense": 0.2365923998877406,
+        "encode": 0.05187690001912415,
+        "fetch": 0.25548649998381734,
+        "fuse": 0.000417300034314394,
+        "keyword": 0.23298049997538328,
+        "load:medcpt-cross": 0.012919100001454353,
+        "rerank:medcpt-cross": 5.161863199900836
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 106532,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 0.7245573997497559,
+        "server_ms": 27,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.952383700059727,
+      "whole_search_seconds": 5.95213589980267
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1961,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 1.0515322000719607,
+          "server_ms": 12
+        },
+        {
+          "bytes_returned": 1629,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.21716699982061982,
+          "server_ms": 7
+        },
+        {
+          "bytes_returned": 104815,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 6,
+          "seconds": 0.8671674001961946,
+          "server_ms": 17
+        }
+      ],
+      "id": "s144",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 52,
+        "fuse": 50,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 50
+      },
+      "stage_seconds": {
+        "dense": 1.0517947999760509,
+        "encode": 0.036451500141993165,
+        "fetch": 0.8675351999700069,
+        "fuse": 0.00043090013787150383,
+        "keyword": 0.2174006998538971,
+        "load:medcpt-cross": 0.02905689994804561,
+        "rerank:medcpt-cross": 4.783962199930102
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 108405,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 8,
+        "search_calls": 2,
+        "seconds": 2.135866600088775,
+        "server_ms": 36,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 6.986890100175515,
+      "whole_search_seconds": 6.986632199957967
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1950,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.24331310018897057,
+          "server_ms": 18
+        },
+        {
+          "bytes_returned": 1625,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.2159106999170035,
+          "server_ms": 7
+        },
+        {
+          "bytes_returned": 106765,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 6,
+          "seconds": 0.23876990005373955,
+          "server_ms": 13
+        }
+      ],
+      "id": "s146",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 52,
+        "fuse": 50,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 50
+      },
+      "stage_seconds": {
+        "dense": 0.24356159986928105,
+        "encode": 0.048596799839287996,
+        "fetch": 0.23898919997736812,
+        "fuse": 0.0007737998384982347,
+        "keyword": 0.21605980000458658,
+        "load:medcpt-cross": 0.017176700057461858,
+        "rerank:medcpt-cross": 4.960737399989739
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 110340,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 8,
+        "search_calls": 2,
+        "seconds": 0.6979937001597136,
+        "server_ms": 38,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 5.726091400021687,
+      "whole_search_seconds": 5.725895299576223
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1949,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 1.068494000006467,
+          "server_ms": 12
+        },
+        {
+          "bytes_returned": 1625,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.22248149989172816,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 95798,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.6578456999268383,
+          "server_ms": 13
+        }
+      ],
+      "id": "s147",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 48,
+        "fuse": 48,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 48
+      },
+      "stage_seconds": {
+        "dense": 1.0687819998711348,
+        "encode": 0.036888099974021316,
+        "fetch": 0.6581715999636799,
+        "fuse": 0.00040900008752942085,
+        "keyword": 0.22260780003853142,
+        "load:medcpt-cross": 0.025725800078362226,
+        "rerank:medcpt-cross": 5.220962800085545
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 99372,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 1.9488211998250335,
+        "server_ms": 34,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 7.233766899909824,
+      "whole_search_seconds": 7.233547100098804
+    },
+    {
+      "calls": [
+        {
+          "bytes_returned": 1958,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 1.2681458999868482,
+          "server_ms": 13
+        },
+        {
+          "bytes_returned": 1628,
+          "bytes_source": "content-length",
+          "kind": "search",
+          "read_units": 1,
+          "seconds": 0.23522059991955757,
+          "server_ms": 9
+        },
+        {
+          "bytes_returned": 91355,
+          "bytes_source": "content-length",
+          "kind": "fetch",
+          "read_units": 5,
+          "seconds": 0.7020261001307517,
+          "server_ms": 10
+        }
+      ],
+      "id": "s148",
+      "passages": 5,
+      "stage_passages": {
+        "dense": 30,
+        "encode": 1,
+        "fetch": 45,
+        "fuse": 45,
+        "keyword": 25,
+        "load:medcpt-cross": 0,
+        "rerank:medcpt-cross": 45
+      },
+      "stage_seconds": {
+        "dense": 1.2683458998799324,
+        "encode": 0.03716870001517236,
+        "fetch": 0.7022967000957578,
+        "fuse": 0.00039820000529289246,
+        "keyword": 0.23539429996162653,
+        "load:medcpt-cross": 0.029295200016349554,
+        "rerank:medcpt-cross": 4.909097099909559
+      },
+      "usage": {
+        "bytes_estimated": 0,
+        "bytes_returned": 94941,
+        "calls": 3,
+        "calls_without_server_ms": 0,
+        "fetch_calls": 1,
+        "read_units": 7,
+        "search_calls": 2,
+        "seconds": 2.2053926000371575,
+        "server_ms": 32,
+        "unmetered_calls": 0,
+        "unsized_calls": 0
+      },
+      "wall_seconds": 7.182195800123736,
+      "whole_search_seconds": 7.1819960998836905
+    }
+  ],
+  "schema": 1,
+  "setup": "hybrid+medcpt-cross",
+  "summary": {
+    "first_stage_cross_check": {
+      "dense": {
+        "earlier_median": 0.2176,
+        "earlier_p95": 0.2859,
+        "median_ratio": 1.0940225183730945,
+        "now_median": 0.23805929999798536,
+        "now_p95": 1.1376831999514252
+      },
+      "fetch": {
+        "earlier_median": 0.2267,
+        "earlier_p95": 0.2817,
+        "median_ratio": 1.2622157041514213,
+        "now_median": 0.28614430013112724,
+        "now_p95": 1.979536399943754
+      },
+      "keyword": {
+        "earlier_median": 0.2141,
+        "earlier_p95": 0.2829,
+        "median_ratio": 1.034808500866949,
+        "now_median": 0.22155250003561378,
+        "now_p95": 0.3000044000800699
+      }
+    },
+    "lines": {
+      "answers": {
+        "answers": 20,
+        "model": "gemini-3.8-flash",
+        "usd_per_1000_median": 1.811,
+        "usd_per_1000_p95": 2.155,
+        "usd_per_answer_median": 0.001811
+      },
+      "gpu": {
+        "from": "5 searches on 2026-11-20",
+        "gpu_seconds_per_1000": 880.0,
+        "searches_per_visitor_per_day": {
+          "anonymous": 136,
+          "free_account": 340,
+          "pro": 2727
+        },
+        "searches_per_visitor_per_day_worst": {
+          "anonymous": 109,
+          "free_account": 272,
+          "pro": 2181
+        }
+      },
+      "pinecone_counted": {
+        "binding_limit": "returned data",
+        "plan": "Starter (free)",
+        "read_units_per_1000": 6882.352941176471,
+        "read_units_share_percent": 0.6882352941176471,
+        "returned_bytes_per_1000": 94108858.82352942,
+        "returned_data_share_percent": 9.410885882352941,
+        "searches_per_month": 10625,
+        "searches_per_month_by_read_units": 145299,
+        "searches_per_month_by_returned_data": 10625,
+        "verified": "2026-11-21"
+      },
+      "pinecone_official": {
+        "binding_limit": "returned data",
+        "plan": "Starter (free)",
+        "read_units_per_1000": 5382.352941176471,
+        "read_units_share_percent": 0.5382352941176471,
+        "returned_bytes_per_1000": 94108858.82352942,
+        "returned_data_share_percent": 9.410885882352941,
+        "searches_per_month": 10625,
+        "searches_per_month_by_read_units": 185792,
+        "searches_per_month_by_returned_data": 10625,
+        "verified": "2026-11-21"
+      }
+    },
+    "per_search": {
+      "estimated_sizes": 0,
+      "fetched_records_mean": 43.811764705882354,
+      "pinecone_server_ms_mean": 45.90588235294118,
+      "read_units_counted_max": 8,
+      "read_units_counted_mean": 6.882352941176471,
+      "read_units_official_mean": 5.382352941176471,
+      "returned_bytes_max": 126580,
+      "returned_bytes_mean": 94108.85882352942,
+      "unmetered_calls": 0,
+      "unsized_calls": 0
+    },
+    "stage_seconds": {
+      "dense": {
+        "n": 85,
+        "p50": 0.23805929999798536,
+        "p95": 1.1376831999514252,
+        "slowest": 1.4514355999417603
+      },
+      "encode": {
+        "n": 85,
+        "p50": 0.037838000105693936,
+        "p95": 0.05187690001912415,
+        "slowest": 0.05474479985423386
+      },
+      "fetch": {
+        "n": 85,
+        "p50": 0.28614430013112724,
+        "p95": 1.979536399943754,
+        "slowest": 4.065880399895832
+      },
+      "fuse": {
+        "n": 85,
+        "p50": 0.0003956998698413372,
+        "p95": 0.000596500001847744,
+        "slowest": 0.0008522998541593552
+      },
+      "keyword": {
+        "n": 85,
+        "p50": 0.22155250003561378,
+        "p95": 0.3000044000800699,
+        "slowest": 1.349287400022149
+      },
+      "load:medcpt-cross": {
+        "n": 85,
+        "p50": 0.01945779984816909,
+        "p95": 0.03473660000599921,
+        "slowest": 0.06456960015930235
+      },
+      "rerank:medcpt-cross": {
+        "n": 85,
+        "p50": 4.397665200056508,
+        "p95": 5.220962800085545,
+        "slowest": 5.4741893000900745
+      }
+    },
+    "wall_seconds": {
+      "n": 85,
+      "p50": 5.6729128998704255,
+      "p95": 7.385953099932522,
+      "slowest": 9.686770499916747
+    },
+    "whole_search_seconds": {
+      "n": 85,
+      "p50": 5.672742100432515,
+      "p95": 7.385734400246292,
+      "slowest": 9.686557099688798
+    }
+  },
+  "warm_up": {
+    "id": "s002",
+    "whole_search_seconds": 5.537998199928552
+  },
+  "what": "cost and speed of one search: the 85 main questions through the local page's search path, one warm-up then one measured pass"
+}

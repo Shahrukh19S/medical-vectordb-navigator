@@ -45,6 +45,12 @@ APP_CSS = """
   border-bottom: 1px solid var(--border-color-primary); }
 .answer-card p { font-size: 1.12rem; line-height: 1.75; margin: 0 0 12px; }
 .answer-card em { font-size: 0.95rem; opacity: 0.8; }
+/* The "Cost and speed" tab: big orange section titles, slate table borders with a tinted header, green date labels. */
+.ops-tab h4 { font-size: 1.8rem; font-weight: 700; color: #f97316; margin: 26px 0 12px; }
+.ops-tab table, .ops-tab th, .ops-tab td { border: 1px solid #64748b !important; }
+.ops-tab th { background: rgba(249, 115, 22, 0.14); }
+.ops-tab .date-label { display: inline-block; padding: 0 8px; border-radius: 6px; font-weight: 600; white-space: nowrap;
+  background: rgba(34, 197, 94, 0.18); border: 1px solid #22c55e; }
 """
 
 # How the page is started, in one place: this computer only, never a public link, not offered to assistants as a
@@ -72,32 +78,58 @@ def launch_options(hosted: bool) -> dict[str, Any]:
     return options
 
 
-def build_page(engine: logic.Engine) -> gr.Blocks:
-    """The page for this engine. On the hosted page no control for a written answer is created at all."""
+SEARCH_TAB_LABEL = "Search"
+
+
+def _search_ui(engine: logic.Engine):
+    """The search controls and the results areas. Returns what the events need: (controls, button, question box, outputs)."""
     vocab = engine.vocab
     low, high = vocab.years
+    question = gr.Textbox(label="Your question", lines=2, placeholder="What does the evidence say about ...?")
+    with gr.Row():
+        topics = gr.CheckboxGroup(choices=logic.labelled(vocab.topics), label="Topic")
+        study_types = gr.CheckboxGroup(choices=logic.labelled(vocab.study_types), label=logic.STUDY_TYPE_LABEL)
+    with gr.Row():
+        year_from = gr.Slider(minimum=low, maximum=high, step=1, value=low, label="From year")
+        year_to = gr.Slider(minimum=low, maximum=high, step=1, value=high, label="To year")
+    journals = gr.Dropdown(
+        choices=list(vocab.journals), multiselect=True, filterable=True, label="Journals (type to search)"
+    )
+    controls = [question, topics, study_types, year_from, year_to, journals]
+    if not engine.hosted:  # the written answer exists only where the reader's own keys are used
+        controls.append(gr.Checkbox(label="Also write a cited answer (uses your own model keys)", value=False))
+    search = gr.Button("Search", variant="primary")
+    # The results areas, top to bottom. The answer card and the time line are hidden until there is something
+    # to show; line_breaks keeps the answer's paragraphs as the model wrote them.
+    answer = gr.Markdown(visible=False, elem_classes=["answer-card"], line_breaks=True)
+    passages = gr.Markdown(value=logic.initial_view().passages)
+    times = gr.Markdown(visible=False, elem_classes=["stage-times"])
+    return controls, search, question, [answer, passages, times]
+
+
+def build_page(engine: logic.Engine) -> gr.Blocks:
+    """The page for this engine.
+
+    The hosted page is exactly the search controls and results, with no tabs and no control for a written answer. The
+    local page puts the same search in a "Search" tab beside a read-only "Cost and speed" tab. Gradio basics: a
+    `gr.Tabs()` holds `gr.Tab("label")` sections and the components created inside a tab belong to it. The notices are
+    created AFTER the tabs, outside them, so they sit under whichever tab is open.
+    """
     with gr.Blocks(title=TITLE, analytics_enabled=False) as page:
         gr.Markdown(f"# {TITLE}")
         gr.Markdown(logic.HOSTED_NOTICE if engine.hosted else logic.LOCAL_NOTICE)
-        question = gr.Textbox(label="Your question", lines=2, placeholder="What does the evidence say about ...?")
-        with gr.Row():
-            topics = gr.CheckboxGroup(choices=logic.labelled(vocab.topics), label="Topic")
-            study_types = gr.CheckboxGroup(choices=logic.labelled(vocab.study_types), label=logic.STUDY_TYPE_LABEL)
-        with gr.Row():
-            year_from = gr.Slider(minimum=low, maximum=high, step=1, value=low, label="From year")
-            year_to = gr.Slider(minimum=low, maximum=high, step=1, value=high, label="To year")
-        journals = gr.Dropdown(
-            choices=list(vocab.journals), multiselect=True, filterable=True, label="Journals (type to search)"
-        )
-        controls = [question, topics, study_types, year_from, year_to, journals]
-        if not engine.hosted:  # the written answer exists only where the reader's own keys are used
-            controls.append(gr.Checkbox(label="Also write a cited answer (uses your own model keys)", value=False))
-        search = gr.Button("Search", variant="primary")
-        # The results areas, top to bottom. The answer card and the time line are hidden until there is something
-        # to show; line_breaks keeps the answer's paragraphs as the model wrote them.
-        answer = gr.Markdown(visible=False, elem_classes=["answer-card"], line_breaks=True)
-        passages = gr.Markdown(value=logic.initial_view().passages)
-        times = gr.Markdown(visible=False, elem_classes=["stage-times"])
+        if engine.hosted:
+            controls, search, question, outputs = _search_ui(engine)
+        else:
+            # Imported only here: the hosted page never reaches this line and the Space bundle excludes the package.
+            from navigator.operations import dashboard
+
+            with gr.Tabs():
+                with gr.Tab(SEARCH_TAB_LABEL):
+                    controls, search, question, outputs = _search_ui(engine)
+                with gr.Tab(dashboard.TAB_LABEL):
+                    for section in dashboard.sections():
+                        gr.Markdown(section, elem_classes=["ops-tab"])
         # The notices: a fixed block. It is deliberately not an output of any event, so no search can change it.
         gr.Markdown(logic.notices_markdown(), elem_classes=["notice-box"])
 
@@ -110,7 +142,6 @@ def build_page(engine: logic.Engine) -> gr.Blocks:
                 gr.update(value=views.times, visible=bool(views.times)),
             )
 
-        outputs = [answer, passages, times]
         # concurrency_id: both triggers share one lane, so only one search uses the models at a time
         # api_name=False: no public API endpoint is created for the event
         search.click(on_search, controls, outputs, concurrency_id="search", concurrency_limit=1, api_name=False)

@@ -154,8 +154,13 @@ def test_held_out_and_key_code_never_ships():
         "navigator.generation",
         "navigator.ui.__main__",
         "navigator.ui.space_bundle",
+        "navigator.operations",
+        "navigator.operations.dashboard",
+        "navigator.operations.measure",
     ):
         assert name not in shipped
+    assert not [name for name in shipped if name.startswith("navigator.operations")]
+    assert not [path for path in sb.expected_files() if "operations" in path]  # nor any of its files
 
 
 # --- the package list -----------------------------------------------------------------------------------------------

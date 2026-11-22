@@ -50,8 +50,9 @@ START_MODULE = "navigator.ui.app"
 
 # Modules the hosted page never calls, left out on purpose. The generation package is the written-answer path,
 # which the hosted page does not have (its function-level imports are never reached there); the launch command
-# starts the local page; this module writes the bundle.
-EXCLUDED = ("navigator.generation", "navigator.ui.__main__", "navigator.ui.space_bundle")
+# starts the local page; this module writes the bundle; the operations package (the local page's "Cost and speed" tab
+# and the measurement tools) is imported only when the page is not hosted.
+EXCLUDED = ("navigator.generation", "navigator.ui.__main__", "navigator.ui.space_bundle", "navigator.operations")
 
 # The command-line module the page borrows three small functions from (the setup name, the vocabulary loader and
 # the Pinecone client). Its function-level imports belong to the other commands in it (scoring, held-out checks,
