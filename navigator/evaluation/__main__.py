@@ -1,0 +1,538 @@
+"""Command line for the evaluation: `python -m navigator.evaluation <command>`.
+
+Every command that spends money refuses to send anything unless `--spend` is given: without it, it prints its cap,
+its dollar stop and what it would do, then exits. Every paid run keeps its progress and a ledger of every send in
+the git-ignored `data/evaluation/` folder, so a restart continues where it stopped and never resets a cap; each
+committed record is written once, at the end, and refused if it holds framing words.
+
+- `review --labels`: a person's blind labels on the 20 saved answers, BEFORE any judge output exists (refused once
+  a judge run has started).
+- `select-judge --prompt-check`: the small check of the judge prompt: 5 seeded saved answers, graded once by each
+  candidate, at most two rounds (one prompt version each); `--record` writes its record once.
+- `select-judge`: the audition: 20 real answers and 20 planted faults, each graded twice by each candidate, the
+  candidates interleaved item by item; then the fixed selection rule; the record is written once.
+  `--effort-high` runs the pre-registered re-run of the same protocol at high effort (its own files and limits).
+- `answer`: the 85 main answers on the hosted model (no fallback), written once.
+- `grade`: every main answer graded by the locked judge, the planned number of times, written once.
+- `review --sample`: the review sample of the main grading, chosen and shown by fixed seeded rules.
+- `report`: the four metrics with intervals, judge noise and the cases code decides, from the committed records.
+"""
+
+from __future__ import annotations
+
+# argparse: the command line
+import argparse
+
+# json: progress files and records
+import json
+
+# random: the seeded draw of the prompt-check answers
+import random
+
+# sys: the exit status
+import sys
+
+# pathlib: project-relative paths
+from pathlib import Path
+
+from navigator.embeddings.build import framing_words
+from navigator.evaluation import DATA_DIR, answers, controls, judge, judge_selection, metrics, review
+from navigator.records import write_once
+from navigator.retrieval import index
+
+ROOT = index.ROOT
+
+# The prompt check (before the judge prompt is frozen).
+PROMPT_CHECK_RECORD = "results/evaluation_judge_prompt_checks.json"
+PROMPT_CHECK_ITEMS = 5
+PROMPT_CHECK_SEED = 20261207
+PROMPT_CHECK_ROUNDS = 2
+PROMPT_CHECK_CAP = 22  # 2 rounds x 5 answers x 2 candidates, plus 2 spares
+PROMPT_CHECK_STOP = 1.50
+PROMPT_CHECK_MAX_TOKENS = 16_000  # generous on purpose: the check measures real reply sizes, so it must not cut them
+
+# The audition and its pre-registered high-effort re-run (same protocol, own files and limits).
+SELECTION_RECORD = "results/evaluation_judge_selection.json"
+AUDITION_CAP = 176  # 160 gradings plus 10 percent for regrades of cut-off replies
+AUDITION_STOP = 10.00
+EFFORT_HIGH_STOP = 20.00
+
+# The judge's output bound (thinking plus reply), fixed before the audition from the prompt check: its largest reply
+# was 235 tokens with no thinking at all, but thinking may switch on for harder items and counts against the bound.
+# A bound costs nothing unless a reply uses it, while every cut-off reply spends one of the audition's few spare
+# calls on a regrade, so the bound is set well above the measured replies (a cut-off reply is still graded once more
+# at double the bound).
+JUDGE_MAX_TOKENS: int | None = 4_000
+
+# The main grading. The number of gradings per answer is settled from the audition's evidence before any main
+# answer exists (default 3).
+GRADES_RECORD = "results/evaluation_grades_main.json"
+GRADINGS_PER_ANSWER = 3
+GRADING_CAP = 280  # 255 gradings plus 25 for regrades
+GRADING_STOP = 25.00
+
+REVIEW_RECORD = "results/evaluation_review.json"
+REVIEW_MARKS = DATA_DIR / "review_marks.json"
+REVIEW_CAP_DEFAULT = review.REVIEW_CAP  # may be lowered with --cap BEFORE the sample is drawn
+
+
+def files(name: str) -> tuple[Path, Path]:
+    """(progress file, ledger file) of one paid run, both in the git-ignored working folder."""
+    return DATA_DIR / f"{name}_progress.jsonl", DATA_DIR / f"{name}_ledger.jsonl"
+
+
+def read_jsonl(path: Path) -> list[dict]:
+    """Every row of a progress file (none when it does not exist)."""
+    if not path.exists():
+        return []
+    return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+
+
+def append_jsonl(path: Path, row: dict) -> None:
+    """Append one row and flush, so a crash right after a paid grading still keeps it."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("a", encoding="utf-8", newline="\n") as handle:
+        handle.write(json.dumps(row, sort_keys=True) + "\n")
+        handle.flush()
+
+
+def grading_from(record: dict) -> judge.Grading:
+    """A grading rebuilt from its saved record (the properties are recomputed, never trusted from the file)."""
+    return judge.Grading(
+        item_id=record["item"],
+        model=record["model"],
+        status=record["status"],
+        claims=record["claims"],
+        correctness=record["correctness"],
+        context_recall=record["context_recall"],
+        relevance=record["relevance"],
+        explanation=record["explanation"],
+        blank_reason=record["blank_reason"],
+        reported_model=record["reported_model"],
+        stop_reason=record["stop_reason"],
+        max_tokens=record["max_tokens"],
+        regraded_after_cut=record["regraded_after_cut"],
+        sends=record["sends"],
+        prompt_version=record["prompt"]["version"],
+        prompt_fingerprint=record["prompt"]["fingerprint"],
+        effort=record["effort"],
+    )
+
+
+def write_record(record: dict, relative: str, root: Path) -> None:
+    """Refuse framing words, then write once (an existing record, or a leak, stops the command cleanly)."""
+    words = framing_words(json.dumps(record))
+    if words:
+        raise judge.JudgeStop(f"{relative} holds framing words {words}: not written")
+    write_once(record, root / relative, error_cls=judge.JudgeStop)
+
+
+def saved_items(root: Path = ROOT) -> list[controls.RealItem]:
+    """The 20 saved answers as judge items (the audition's real items)."""
+    from navigator.answer_key.key_loader import load_key
+
+    key = {q["id"]: q for q in load_key("main")}
+    return answers.real_items(answers.saved_rows(root), key, answers.load_chunks(root))
+
+
+def judge_run_started() -> bool:
+    """Whether any judge output exists yet (blind labels must come first)."""
+    return any(files(name)[0].exists() for name in ("prompt_check", "audition", "audition_effort_high"))
+
+
+def preview(what: str, cap: int, stop: float) -> int:
+    """What a paid command would do, printed instead of running it (no `--spend`)."""
+    print(f"{what}\nCall cap {cap}, dollar stop ${stop:.2f}. Nothing sent: add --spend to run it.")
+    return 0
+
+
+def run_prompt_check(client=None, record: bool = False, root: Path = ROOT, items: list | None = None) -> int:
+    """Grade 5 seeded saved answers once with each candidate under the current judge prompt (one round)."""
+    progress, ledger_path = files("prompt_check")
+    rows = read_jsonl(progress)
+    if record:
+        if not rows or (root / PROMPT_CHECK_RECORD).exists():
+            print(f"STOP: no prompt-check gradings to record, or {PROMPT_CHECK_RECORD} is already written")
+            return 2
+        versions = sorted({r["grading"]["prompt"]["version"] for r in rows})
+        write_record(
+            {
+                "what": "a small check of the judge prompt before it is frozen: replies, sizes and grades per round",
+                "items": sorted({r["grading"]["item"] for r in rows}),
+                "rounds": versions,
+                "max_tokens": PROMPT_CHECK_MAX_TOKENS,
+                "largest_output_tokens": max(
+                    s["usage"]["output_tokens"] for r in rows for s in r["grading"]["sends"] if "usage" in s
+                ),
+                "gradings": [r["grading"] for r in rows],
+            },
+            PROMPT_CHECK_RECORD,
+            root,
+        )
+        print(f"{PROMPT_CHECK_RECORD} written.")
+        return 0
+    versions = {r["grading"]["prompt"]["version"] for r in rows}
+    if judge.JUDGE_PROMPT_VERSION not in versions and len(versions) >= PROMPT_CHECK_ROUNDS:
+        print(f"STOP: {PROMPT_CHECK_ROUNDS} rounds already ran; the prompt is frozen as it stands")
+        return 2
+    items = items if items is not None else saved_items(root)
+    eligible = sorted(r.item.item_id for r in items if r.reply_class not in controls.REFUSAL_CLASSES)
+    chosen = set(random.Random(PROMPT_CHECK_SEED).sample(eligible, PROMPT_CHECK_ITEMS))
+    done = {
+        (r["candidate"], r["grading"]["item"])
+        for r in rows
+        if r["grading"]["prompt"]["version"] == judge.JUDGE_PROMPT_VERSION
+    }
+    ledger = judge.Ledger(ledger_path, PROMPT_CHECK_CAP, PROMPT_CHECK_STOP)
+    client = client or judge.make_client()
+    for real in (r for r in items if r.item.item_id in chosen):
+        for candidate in judge.CANDIDATES:
+            if (candidate, real.item.item_id) in done:
+                continue
+            grader = judge.Judge(
+                client, candidate, PROMPT_CHECK_MAX_TOKENS, ledger, f"prompt check {judge.JUDGE_PROMPT_VERSION}"
+            )
+            grading = grader.grade(real.item)
+            append_jsonl(progress, {"candidate": candidate, "grading": grading.to_record()})
+            print(f"{real.item.item_id} {candidate}: {grading.status} {grading.blank_reason or ''}")
+    sends, dollars = ledger.totals()
+    print(f"Round {judge.JUDGE_PROMPT_VERSION} complete: {sends} sends, ${dollars:.4f} so far.")
+    return 0
+
+
+def audition_items(root: Path = ROOT) -> tuple[list[controls.RealItem], list[controls.Plant]]:
+    """The 20 real answers and the 20 plants built from them."""
+    items = saved_items(root)
+    return items, controls.build_plants(items, answers.passage_pool(answers.load_chunks(root)))
+
+
+def run_audition(
+    client=None,
+    effort_high: bool = False,
+    root: Path = ROOT,
+    prepared: tuple | None = None,
+    labels_path: Path | None = None,
+) -> int:
+    """Grade the 40 items twice with each candidate, interleaved, then apply the selection rule and write the record."""
+    if JUDGE_MAX_TOKENS is None:
+        print("STOP: the judge's output bound is not set yet (it is set from the prompt check before the audition)")
+        return 2
+    name = "audition_effort_high" if effort_high else "audition"
+    effort = judge.EFFORT_HIGH if effort_high else judge.EFFORT
+    progress, ledger_path = files(name)
+    ledger = judge.Ledger(ledger_path, AUDITION_CAP, EFFORT_HIGH_STOP if effort_high else AUDITION_STOP)
+    items, plants = prepared if prepared is not None else audition_items(root)
+    order = [r.item for r in items] + [p.item for p in plants]
+    done = {(r["candidate"], r["grading"]["item"], r["repeat"]) for r in read_jsonl(progress)}
+    client = client or judge.make_client()
+    graders = {c: judge.Judge(client, c, JUDGE_MAX_TOKENS, ledger, name, effort=effort) for c in judge.CANDIDATES}
+    for repeat in (1, 2):
+        for item in order:
+            for candidate in judge.CANDIDATES:
+                if (candidate, item.item_id, repeat) in done:
+                    continue
+                grading = graders[candidate].grade(item)
+                append_jsonl(progress, {"candidate": candidate, "repeat": repeat, "grading": grading.to_record()})
+    grades: dict[str, dict[str, list[judge.Grading]]] = {c: {} for c in judge.CANDIDATES}
+    for row in sorted(read_jsonl(progress), key=lambda r: r["repeat"]):
+        grades[row["candidate"]].setdefault(row["grading"]["item"], []).append(grading_from(row["grading"]))
+    result = judge_selection.audition_result(grades, plants, items, labels_path)
+    sends, dollars = ledger.totals()
+    write_record(
+        {
+            "what": "the judge audition: planted faults, blanks, stability, agreement with blind labels, speed, cost",
+            "effort": effort,
+            "max_tokens": JUDGE_MAX_TOKENS,
+            "judge_prompt": {"version": judge.JUDGE_PROMPT_VERSION, "fingerprint": judge.JUDGE_FINGERPRINT},
+            "plant_set_fingerprint": controls.plant_set_fingerprint(plants),
+            "plants": [{"id": p.plant_id, "metric": p.metric, "source": p.source_id} for p in plants],
+            "spend": {"sends": sends, "dollars": round(dollars, 4)},
+            "refusal_handling_note": "refusals are barely auditioned: the 20 real answers hold one refusal",
+            **result,
+        },
+        SELECTION_RECORD if not effort_high else SELECTION_RECORD.replace(".json", "_effort_high.json"),
+        root,
+    )
+    print(json.dumps({k: result[k] for k in ("outcome", "winner", "decided_by")}, indent=1))
+    return 0 if result["outcome"] == judge_selection.LOCKED else 2
+
+
+def run_grade(client=None, root: Path = ROOT) -> int:
+    """Grade every main answer GRADINGS_PER_ANSWER times with the locked judge; write the record once."""
+    if JUDGE_MAX_TOKENS is None:
+        print("STOP: the judge's output bound is not set yet")
+        return 2
+    selection = json.loads((root / SELECTION_RECORD).read_text(encoding="utf-8"))
+    if selection["outcome"] != judge_selection.LOCKED:
+        print("STOP: no judge is locked")
+        return 2
+    from navigator.answer_key.key_loader import load_key
+
+    rows = json.loads((root / answers.MAIN_ANSWERS_RECORD).read_text(encoding="utf-8"))["rows"]
+    key = {q["id"]: q for q in load_key("main")}
+    items = answers.real_items(rows, key, answers.load_chunks(root))
+    progress, ledger_path = files("grades_main")
+    ledger = judge.Ledger(ledger_path, GRADING_CAP, GRADING_STOP)
+    done = {(r["grading"]["item"], r["repeat"]) for r in read_jsonl(progress)}
+    grader = judge.Judge(
+        client or judge.make_client(), selection["winner"], JUDGE_MAX_TOKENS, ledger, "main", effort=selection["effort"]
+    )
+    for repeat in range(1, GRADINGS_PER_ANSWER + 1):
+        for real in items:
+            if (real.item.item_id, repeat) not in done:
+                append_jsonl(progress, {"repeat": repeat, "grading": grader.grade(real.item).to_record()})
+    sends, dollars = ledger.totals()
+    write_record(
+        {
+            "what": "every main answer graded by the locked judge, several times each",
+            "judge": {"model": selection["winner"], "effort": selection["effort"], "max_tokens": JUDGE_MAX_TOKENS},
+            "judge_prompt": {"version": judge.JUDGE_PROMPT_VERSION, "fingerprint": judge.JUDGE_FINGERPRINT},
+            "gradings_per_answer": GRADINGS_PER_ANSWER,
+            "spend": {"sends": sends, "dollars": round(dollars, 4)},
+            "gradings": [{"repeat": r["repeat"], **r["grading"]} for r in read_jsonl(progress)],
+        },
+        GRADES_RECORD,
+        root,
+    )
+    print(f"{GRADES_RECORD} written.")
+    return 0
+
+
+def per_answer(grades_record: dict) -> dict[str, list[judge.Grading]]:
+    """Each answer's gradings, rebuilt, in repeat order."""
+    result: dict[str, list[judge.Grading]] = {}
+    for g in sorted(grades_record["gradings"], key=lambda g: g["repeat"]):
+        result.setdefault(g["item"], []).append(grading_from(g))
+    return result
+
+
+def summary(answers_record: dict, grades_record: dict) -> dict:
+    """The reported numbers: four metrics with intervals, refusals apart, code-decided recall, noise."""
+    rows = {r["question"]: r for r in answers_record["rows"]}
+    graded = per_answer(grades_record)
+    scores = {q: metrics.score_answer(g) for q, g in graded.items()}
+    refusals = [q for q in rows if rows[q]["class"] in controls.REFUSAL_CLASSES]
+    answered = [q for q in sorted(rows) if q not in refusals]
+    faith = {q: scores[q]["faithfulness"].value for q in answered if scores[q]["faithfulness"].value is not None}
+    correct = [scores[q]["correctness"].value for q in answered if scores[q]["correctness"].value is not None]
+    relevant = [scores[q]["relevance"].value for q in answered if scores[q]["relevance"].value is not None]
+    paths = {
+        q: metrics.recall_path(rows[q]["gold_in_passages"], scores[q]["context_recall"].value) for q in sorted(rows)
+    }
+    recall = [v for _, v in paths.values() if v is not None]
+    return {
+        "answers": len(rows),
+        "refusals": {
+            "count": len(refusals),
+            "right": sum(metrics.refusal_verdict(rows[q]["gold_in_passages"]) == "right" for q in refusals),
+            "needs_review": sorted(
+                q
+                for q in refusals
+                if metrics.refusal_needs_review(rows[q]["gold_in_passages"], scores[q]["context_recall"].value)
+            ),
+        },
+        "faithfulness": metrics.mean_with_interval(faith),
+        "correctness": metrics.correctness_summary(correct),
+        "context_recall": {
+            **metrics.share(sum(recall), len(recall)),
+            "decided_by_code": sum(1 for p, _ in paths.values() if p == "code"),
+            "decided_by_judge": sum(1 for p, _ in paths.values() if p == "judge"),
+            "judge_errors_where_gold_was_handed_on": sum(
+                metrics.judge_recall_error(rows[q]["gold_in_passages"], g.context_recall)
+                for q in graded
+                for g in graded[q]
+            ),
+        },
+        "relevance": metrics.share(sum(v == "yes" for v in relevant), len(relevant)),
+        "unscored": {m: sorted(q for q in scores if scores[q][m].status == metrics.UNSCORED) for m in metrics_names()},
+        "noise": metrics.noise(list(scores.values())),
+        "faithfulness_spread": metrics.faithfulness_spread(
+            [metrics.grade_values(g, "faithfulness") for g in graded.values()]
+        ),
+    }
+
+
+def metrics_names() -> tuple[str, ...]:
+    return ("faithfulness", "correctness", "context_recall", "relevance")
+
+
+RECALL_ONLY = "judge_recall_error_with_gold"  # counted in the report, never a reason to review
+
+
+def flags(
+    answers_record: dict, grades_record: dict, key: dict[str, dict], chunks: dict[str, dict]
+) -> dict[str, list[str]]:
+    """Why each answer is flagged (an explicit union of the pre-registered kinds); answers with no flag are absent."""
+    rows = {r["question"]: r for r in answers_record["rows"]}
+    graded = per_answer(grades_record)
+    result: dict[str, list[str]] = {}
+    for q, gradings in graded.items():
+        scores, row, reasons = metrics.score_answer(gradings), rows[q], []
+        if any(s.disagreed for s in scores.values()):
+            reasons.append("grades_disagree")
+        if any(s.flagged for s in scores.values()):
+            reasons.append("grades_split_evenly")
+        if row["class"] in controls.REFUSAL_CLASSES:
+            reasons.append("refusal")
+            if metrics.refusal_needs_review(row["gold_in_passages"], scores["context_recall"].value):
+                reasons.append("refusal_fact_seen_without_gold")
+        else:
+            faith, correct = scores["faithfulness"].value, scores["correctness"].value
+            if faith is not None and faith < 1:
+                reasons.append("faithfulness_below_1")
+            if correct in ("partly", "no"):
+                reasons.append(f"correctness_{correct}")
+            core = answers.reference(key[q], chunks)[1]
+            stated = metrics.numbers_stated(core, row["reply"]) if correct is not None else None
+            if stated is not None and stated != (correct == "yes"):
+                reasons.append("number_check_disagrees")
+        if any(metrics.judge_recall_error(row["gold_in_passages"], g.context_recall) for g in gradings):
+            reasons.append(RECALL_ONLY)
+        if reasons:
+            result[q] = reasons
+    return result
+
+
+_KEY_CACHE: dict[str, dict] = {}
+
+
+def _key() -> dict[str, dict]:
+    """The main key by id, loaded once per process."""
+    if not _KEY_CACHE:
+        from navigator.answer_key.key_loader import load_key
+
+        _KEY_CACHE.update({q["id"]: q for q in load_key("main")})
+    return _KEY_CACHE
+
+
+def run_review_sample(cap: int = REVIEW_CAP_DEFAULT, root: Path = ROOT) -> int:
+    """Choose the review sample by the fixed rules, collect the marks, then record agreement and the outcome once."""
+    answers_record = json.loads((root / answers.MAIN_ANSWERS_RECORD).read_text(encoding="utf-8"))
+    grades_record = json.loads((root / GRADES_RECORD).read_text(encoding="utf-8"))
+    chunks = answers.load_chunks(root)
+    flagged_by = flags(answers_record, grades_record, _key(), chunks)
+    reviewable = sorted(q for q, reasons in flagged_by.items() if set(reasons) != {RECALL_ONLY})
+    fine = sorted(q for q in (r["question"] for r in answers_record["rows"]) if q not in reviewable)
+    order = review.review_order(reviewable, fine)
+    selected = review.select(order, cap)
+    shown = review.display_order(selected)
+    items = {r.item.item_id: r for r in answers.real_items(answers_record["rows"], _key(), chunks)}
+    marks = review.collect_marks([items[q] for q in shown], REVIEW_MARKS)
+    graded = per_answer(grades_record)
+    judged = {}
+    for q in selected:
+        scores = metrics.score_answer(graded[q])
+        faith = scores["faithfulness"].value
+        row = next(r for r in answers_record["rows"] if r["question"] == q)
+        judged[q] = {
+            "correctness": scores["correctness"].value,
+            "unsupported": None if faith is None else faith < 1,
+            "refusal_verdict": metrics.refusal_verdict(row["gold_in_passages"]),
+        }
+    random_ids = set(selected) - set(reviewable)
+    write_record(
+        {
+            "what": "a person's review of the locked judge on the main grading, chosen and shown by fixed seeded rules",
+            "cap": cap,
+            "flag_counts": {
+                "reviewable": len(reviewable),
+                "recall_only": sum(1 for r in flagged_by.values() if set(r) == {RECALL_ONLY}),
+            },
+            "selected": selected,
+            "random_items": sorted(random_ids),
+            "marks": marks,
+            "agreement": review.agreement(marks, judged, random_ids),
+        },
+        REVIEW_RECORD,
+        root,
+    )
+    print(f"{REVIEW_RECORD} written.")
+    return 0
+
+
+def run_report(root: Path = ROOT) -> int:
+    """Print the reported numbers from the committed answer and grade records."""
+    answers_path, grades_path = root / answers.MAIN_ANSWERS_RECORD, root / GRADES_RECORD
+    if not (answers_path.exists() and grades_path.exists()):
+        print("STOP: the main answers and grades are not recorded yet")
+        return 2
+    report = summary(
+        json.loads(answers_path.read_text(encoding="utf-8")), json.loads(grades_path.read_text(encoding="utf-8"))
+    )
+    print(json.dumps(report, indent=1, sort_keys=True))
+    return 0
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(prog="python -m navigator.evaluation")
+    sub = parser.add_subparsers(dest="command", required=True)
+    select_parser = sub.add_parser("select-judge", help="the judge-prompt check, or the audition and selection")
+    select_parser.add_argument(
+        "--prompt-check", action="store_true", help="the small check before the prompt is frozen"
+    )
+    select_parser.add_argument("--record", action="store_true", help="with --prompt-check: write its record once")
+    select_parser.add_argument("--effort-high", action="store_true", help="the pre-registered re-run at high effort")
+    select_parser.add_argument("--spend", action="store_true", help="actually send paid calls")
+    answer_parser = sub.add_parser("answer", help="answer the 85 main questions on the hosted model (written once)")
+    answer_parser.add_argument("--spend", action="store_true")
+    grade_parser = sub.add_parser("grade", help="grade every main answer with the locked judge (written once)")
+    grade_parser.add_argument("--spend", action="store_true")
+    review_parser = sub.add_parser("review", help="a person's marks: blind labels, or the review sample")
+    mode = review_parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument(
+        "--labels", action="store_true", help="blind labels on the 20 saved answers (before any judge run)"
+    )
+    mode.add_argument("--sample", action="store_true", help="the review sample of the main grading")
+    review_parser.add_argument("--cap", type=int, default=REVIEW_CAP_DEFAULT, help="a lower cap, set before the draw")
+    sub.add_parser("report", help="the reported numbers from the committed records")
+    args = parser.parse_args(argv)
+    try:
+        if args.command == "select-judge" and args.prompt_check:
+            if args.record:
+                return run_prompt_check(record=True)
+            if not args.spend:
+                return preview(
+                    "Prompt check: 5 saved answers, once by each candidate, one round.",
+                    PROMPT_CHECK_CAP,
+                    PROMPT_CHECK_STOP,
+                )
+            return run_prompt_check()
+        if args.command == "select-judge":
+            stop = EFFORT_HIGH_STOP if args.effort_high else AUDITION_STOP
+            if not args.spend:
+                return preview("Audition: 40 items, twice, by each candidate.", AUDITION_CAP, stop)
+            return run_audition(effort_high=args.effort_high)
+        if args.command == "answer":
+            if not args.spend:
+                return preview("Answer the 85 main questions on the hosted model.", answers.MAIN_CALL_CAP, 0.30)
+            from navigator.answer_key.key_loader import load_key
+
+            answers.answer_main({q["id"]: q for q in load_key("main")})
+            print(f"{answers.MAIN_ANSWERS_RECORD} written.")
+            return 0
+        if args.command == "grade":
+            if not args.spend:
+                return preview(f"Grade every main answer {GRADINGS_PER_ANSWER} times.", GRADING_CAP, GRADING_STOP)
+            return run_grade()
+        if args.command == "review" and args.labels:
+            if judge_run_started():
+                print("STOP: a judge run has started; blind labels must be written before any judge output")
+                return 2
+            review.collect_marks(saved_items(), judge_selection.LABELS_FILE)
+            print(f"Labels saved. SHA-256: {review.file_sha256(judge_selection.LABELS_FILE)}")
+            return 0
+        if args.command == "review":
+            if not 0 < args.cap <= REVIEW_CAP_DEFAULT:
+                print(f"STOP: the cap must be between 1 and {REVIEW_CAP_DEFAULT}")
+                return 2
+            return run_review_sample(args.cap)
+        if args.command == "report":
+            return run_report()
+    except (judge.JudgeStop, answers.AnswerStop) as error:
+        print(f"STOP: {error}")
+        return 2
+    return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

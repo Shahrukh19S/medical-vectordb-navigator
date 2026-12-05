@@ -85,6 +85,8 @@ def test_custom_error_class_is_raised(tmp_path):
         # article text and chunks carry full article text, so they must never be committable
         "data/text/articles.jsonl",
         "data/chunks/chunks.jsonl",
+        "data/evaluation/blind_labels.json",
+        "data/evaluation/audition_ledger.jsonl",
     ],
 )
 def test_corpus_data_folders_are_git_ignored(path):

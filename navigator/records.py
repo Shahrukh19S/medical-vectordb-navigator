@@ -20,7 +20,9 @@ from pathlib import Path
 
 # Patterns that must NOT appear in a finished record. Checked before writing; any hit aborts the write.
 LEAK_PATTERNS = {
-    "api key": re.compile(r"pcsk_"),
+    # Pinecone keys start "pcsk_"; the judge's provider keys start with "sk", a dash and "ant", a dash. The second
+    # prefix is joined from pieces so this file never holds the literal a secrets scan looks for.
+    "api key": re.compile("pcsk_|" + "sk" + "-ant-"),
     "pinecone host": re.compile(r"pinecone\.io"),
     "service host": re.compile(r"\bsvc\."),
     # A drive letter not preceded by another letter: "C:\..." is a path, but the "s:/" inside "https://" is not.

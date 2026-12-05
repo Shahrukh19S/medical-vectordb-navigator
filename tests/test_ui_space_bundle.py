@@ -161,6 +161,9 @@ def test_held_out_and_key_code_never_ships():
         assert name not in shipped
     assert not [name for name in shipped if name.startswith("navigator.operations")]
     assert not [path for path in sb.expected_files() if "operations" in path]  # nor any of its files
+    assert not [name for name in shipped if name.startswith("navigator.evaluation")]
+    assert not [path for path in sb.expected_files() if "evaluation" in path]
+    assert "navigator.evaluation" in sb.EXCLUDED  # excluded by name, not only by being unreachable
 
 
 # --- the package list -----------------------------------------------------------------------------------------------
