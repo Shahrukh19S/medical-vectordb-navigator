@@ -64,12 +64,20 @@ EFFORT_HIGH_STOP = 20.00
 # at double the bound).
 JUDGE_MAX_TOKENS: int | None = 4_000
 
-# The main grading. The number of gradings per answer is settled from the audition's evidence before any main
-# answer exists (default 3).
+# The main grading. The number of gradings per answer was settled from the audition's evidence before any main
+# answer existed: the locked judge's two grades agreed on all 20 real answers, so three (a tie-break per answer
+# and a noise figure) is kept rather than raised. The held-out answers are graded the same number of times.
 GRADES_RECORD = "results/evaluation_grades_main.json"
 GRADINGS_PER_ANSWER = 3
 GRADING_CAP = 280  # 255 gradings plus 25 for regrades
-GRADING_STOP = 25.00
+# Sized from the audition's measured tokens: the worst case for the whole cap (every grading at the full output
+# bound, every spare send a regrade at double the bound) is about 15.03 dollars, so a run inside its cap never
+# pauses at this stop, and a runaway is still caught well before anything larger.
+GRADING_STOP = 16.00
+
+# The held-out grading (built with the opening command later): 20 answers, graded GRADINGS_PER_ANSWER times each.
+HELDOUT_GRADING_CAP = 66  # 60 gradings plus 6 for regrades
+HELDOUT_GRADING_STOP = 6.00  # the same worst-case arithmetic gives about 3.55 dollars
 
 REVIEW_RECORD = "results/evaluation_review.json"
 REVIEW_MARKS = DATA_DIR / "review_marks.json"

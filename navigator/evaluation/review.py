@@ -42,10 +42,10 @@ from datetime import UTC, datetime
 # pathlib: the marks file
 from pathlib import Path
 
-from navigator.evaluation.controls import RealItem
+from navigator.evaluation.controls import REFUSAL_CLASSES, RealItem
 from navigator.generation.prompt import format_excerpt
 
-REFUSAL_CLASSES = ("not_supported", "did_not_follow")
+# REFUSAL_CLASSES (imported above) comes from controls, so one list decides what counts as a refusal everywhere.
 REVIEW_SEED = 20261205  # fixed before any grade exists
 DISPLAY_SEED = 20261206  # a different seed, so the display order carries nothing of the review order
 REVIEW_CAP = 30

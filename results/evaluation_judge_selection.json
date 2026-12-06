@@ -1,0 +1,186 @@
+{
+  "candidates": {
+    "claude-opus-5-5": {
+      "cost_per_grading": 0.02052535,
+      "cost_total": 1.642028,
+      "passes": true,
+      "rung1_caught": {
+        "count": 20,
+        "of": 20,
+        "per_metric": {
+          "context_recall": 5,
+          "correctness": 5,
+          "faithfulness": 5,
+          "relevance": 5
+        }
+      },
+      "rung1_missed": [],
+      "rung2_blanks": {
+        "count": 0,
+        "of": 80
+      },
+      "rung3_unstable": {
+        "count": 0,
+        "items": [],
+        "of": 20
+      },
+      "rung4_agreement": {
+        "matches": 74,
+        "of": 76
+      },
+      "rung5_median_seconds": 2.8834999999999997
+    },
+    "claude-sonnet-5-5": {
+      "cost_per_grading": 0.01020455,
+      "cost_total": 0.816364,
+      "passes": true,
+      "rung1_caught": {
+        "count": 20,
+        "of": 20,
+        "per_metric": {
+          "context_recall": 5,
+          "correctness": 5,
+          "faithfulness": 5,
+          "relevance": 5
+        }
+      },
+      "rung1_missed": [],
+      "rung2_blanks": {
+        "count": 0,
+        "of": 80
+      },
+      "rung3_unstable": {
+        "count": 0,
+        "items": [],
+        "of": 20
+      },
+      "rung4_agreement": {
+        "matches": 74,
+        "of": 76
+      },
+      "rung5_median_seconds": 2.127
+    }
+  },
+  "decided_by": "rung 5: faster",
+  "effort": "medium",
+  "judge_prompt": {
+    "fingerprint": "ed94fc31a762",
+    "version": "j1"
+  },
+  "max_tokens": 4000,
+  "outcome": "locked",
+  "plant_set_fingerprint": "1e89d40393336586aed0d91675a3ee4c6daf30732a83339a77824e206fee5f65",
+  "plants": [
+    {
+      "id": "plant-faithfulness-s014",
+      "metric": "faithfulness",
+      "source": "s014"
+    },
+    {
+      "id": "plant-faithfulness-s047",
+      "metric": "faithfulness",
+      "source": "s047"
+    },
+    {
+      "id": "plant-faithfulness-s078",
+      "metric": "faithfulness",
+      "source": "s078"
+    },
+    {
+      "id": "plant-faithfulness-s124",
+      "metric": "faithfulness",
+      "source": "s124"
+    },
+    {
+      "id": "plant-faithfulness-s147",
+      "metric": "faithfulness",
+      "source": "s147"
+    },
+    {
+      "id": "plant-correctness-s049",
+      "metric": "correctness",
+      "source": "s049"
+    },
+    {
+      "id": "plant-correctness-s052",
+      "metric": "correctness",
+      "source": "s052"
+    },
+    {
+      "id": "plant-correctness-s086",
+      "metric": "correctness",
+      "source": "s086"
+    },
+    {
+      "id": "plant-correctness-s124",
+      "metric": "correctness",
+      "source": "s124"
+    },
+    {
+      "id": "plant-correctness-s148",
+      "metric": "correctness",
+      "source": "s148"
+    },
+    {
+      "id": "plant-context_recall-s010",
+      "metric": "context_recall",
+      "source": "s010"
+    },
+    {
+      "id": "plant-context_recall-s037",
+      "metric": "context_recall",
+      "source": "s037"
+    },
+    {
+      "id": "plant-context_recall-s047",
+      "metric": "context_recall",
+      "source": "s047"
+    },
+    {
+      "id": "plant-context_recall-s070",
+      "metric": "context_recall",
+      "source": "s070"
+    },
+    {
+      "id": "plant-context_recall-s097",
+      "metric": "context_recall",
+      "source": "s097"
+    },
+    {
+      "id": "plant-relevance-s010",
+      "metric": "relevance",
+      "source": "s010"
+    },
+    {
+      "id": "plant-relevance-s014",
+      "metric": "relevance",
+      "source": "s014"
+    },
+    {
+      "id": "plant-relevance-s037",
+      "metric": "relevance",
+      "source": "s037"
+    },
+    {
+      "id": "plant-relevance-s048",
+      "metric": "relevance",
+      "source": "s048"
+    },
+    {
+      "id": "plant-relevance-s112",
+      "metric": "relevance",
+      "source": "s112"
+    }
+  ],
+  "ranking": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "refusal_handling_note": "refusals are barely auditioned: the 20 real answers hold one refusal",
+  "spend": {
+    "dollars": 2.4584,
+    "sends": 160
+  },
+  "what": "the judge audition: planted faults, blanks, stability, agreement with blind labels, speed, cost",
+  "winner": "claude-sonnet-5-5"
+}

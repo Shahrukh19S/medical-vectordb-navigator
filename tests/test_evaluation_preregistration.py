@@ -1,22 +1,39 @@
-"""Tests for docs/EVALUATION-PREREGISTRATION.md: every pinned value equals what the code and data really hold, and the
-file is clean public copy (no dashes, section signs, framing words or internal decision ids).
+"""Tests for docs/EVALUATION-PREREGISTRATION.md: every pinned value equals what the code and data really hold, part 1
+is byte for byte the text first committed, and the file is clean public copy (no dashes, section signs, framing words or
+internal decision ids).
 
 Values that need git-ignored data (the plant set, the blind labels) are checked only where that data exists; in a fresh
-clone those two tests skip, and every code value is still checked."""
+clone those two tests skip, and every code value is still checked. The key fingerprints are read from the committed key
+report, so no test opens either key (the held-out key is opened only by its one gated load)."""
 
 import hashlib
+import json
 import re
 from pathlib import Path
 
 import pytest
 
+from navigator.answer_key.key_loader import CHUNKS_FINGERPRINT
 from navigator.embeddings.build import framing_words
+from navigator.embeddings.significance import BOOTSTRAP_RESAMPLES, BOOTSTRAP_SEED
 from navigator.evaluation import __main__ as m
-from navigator.evaluation import controls, judge, judge_selection
+from navigator.evaluation import answers, controls, judge, judge_selection, review
+from navigator.generation import prompt, providers
+from navigator.generation.__main__ import CHOSEN_SETUP
 
 ROOT = Path(__file__).resolve().parent.parent
 DOC = ROOT / "docs" / "EVALUATION-PREREGISTRATION.md"
 PINNED = re.compile(r"^- (.+?): `([^`]+)`$", re.MULTILINE)
+
+# The file as first committed, before the audition: its length in bytes and SHA-256 (line endings normalised to LF).
+# Part 2 is only ever appended, so the current file must begin with exactly these bytes.
+FIRST_COMMIT_LENGTH = 9905
+FIRST_COMMIT_SHA256 = "749a8c2a7ff86a73068b4648b276ae7914267e26ffa528d76370a9dec7e596e5"
+
+
+def lf_text() -> bytes:
+    """The document's bytes with CRLF normalised to LF (a Windows working copy and a clone agree)."""
+    return DOC.read_bytes().replace(b"\r\n", b"\n")
 
 
 def part1() -> str:
@@ -26,11 +43,20 @@ def part1() -> str:
     return text[start : end if end != -1 else None]
 
 
-def pinned() -> dict[str, str]:
-    values = PINNED.findall(part1())
+def part2() -> str:
+    text = DOC.read_text(encoding="utf-8")
+    return text[text.index("## Part 2") :]
+
+
+def pinned_in(section: str) -> dict[str, str]:
+    values = PINNED.findall(section)
     names = [name for name, _ in values]
     assert len(names) == len(set(names)), "a pinned name appears twice"
     return dict(values)
+
+
+def pinned() -> dict[str, str]:
+    return pinned_in(part1())
 
 
 def lf_sha256(relative: str) -> str:
@@ -74,6 +100,76 @@ def test_the_labels_sha256_equals_the_saved_labels():
     if not judge_selection.LABELS_FILE.exists():
         pytest.skip("the private labels file is not present (fresh clone)")
     assert pinned()["blind labels sha256"] == hashlib.sha256(judge_selection.LABELS_FILE.read_bytes()).hexdigest()
+
+
+def test_part_1_is_unchanged_since_it_was_first_committed():
+    text = lf_text()
+    assert len(text) > FIRST_COMMIT_LENGTH, "part 2 must be appended after part 1"
+    assert hashlib.sha256(text[:FIRST_COMMIT_LENGTH]).hexdigest() == FIRST_COMMIT_SHA256
+    # What follows the first commit's bytes is the appended part 2, after one blank line.
+    assert text[FIRST_COMMIT_LENGTH:].startswith(b"\n## Part 2")
+
+
+def test_the_part_2_pinned_values_equal_the_code_and_the_committed_records():
+    def record(name: str) -> dict:
+        return json.loads((ROOT / "results" / name).read_text(encoding="utf-8"))
+
+    key_files = record("key_report.json")["key_files"]
+    expected = {
+        "locked judge": record("evaluation_judge_selection.json")["winner"],
+        "judge prompt fingerprint in use": judge.JUDGE_FINGERPRINT,
+        "gradings per answer": str(m.GRADINGS_PER_ANSWER),
+        "main grading call cap": str(m.GRADING_CAP),
+        "main grading dollar stop": f"{m.GRADING_STOP:.2f}",
+        "held-out grading call cap": str(m.HELDOUT_GRADING_CAP),
+        "held-out grading dollar stop": f"{m.HELDOUT_GRADING_STOP:.2f}",
+        "main key fingerprint": key_files["main"]["fingerprint"],
+        "held-out key fingerprint": key_files["heldout"]["fingerprint"],
+        "chunks fingerprint": CHUNKS_FINGERPRINT,
+        "retrieval seal sha256": record("retrieval_seal.json")["body_sha256"],
+        "search setup": CHOSEN_SETUP,
+        "answer model": providers.VERTEX.model,
+        "answer model temperature": str(providers.VERTEX.settings["temperature"]),
+        "answer model thinking level": providers.VERTEX.settings["thinking_level"],
+        "answer prompt version": prompt.PROMPT_VERSION,
+        "answer prompt fingerprint": prompt.PROMPT_FINGERPRINT,
+        "main answer call cap": str(answers.MAIN_CALL_CAP),
+        "bootstrap resamples": str(BOOTSTRAP_RESAMPLES),
+        "bootstrap seed": str(BOOTSTRAP_SEED),
+        "review sample cap": str(review.REVIEW_CAP),
+        "random answers in the review": str(review.RANDOM_COUNT),
+        "review order seed": str(review.REVIEW_SEED),
+        "review display seed": str(review.DISPLAY_SEED),
+        "review pass share": f"{review.PASS_AT:.2f}",
+        "review stop share": f"{review.STOP_BELOW:.2f}",
+    }
+    values = pinned_in(part2())
+    assert values == expected
+    # The judge prompt in use is the one part 1 froze, and the search setup is the one the retrieval scores chose.
+    assert values["judge prompt fingerprint in use"] == pinned()["judge prompt fingerprint"]
+    assert record("retrieval_scores_main.json")["winner"]["winner"] == values["search setup"]
+    # The held-out answers are graded the same number of times as the main answers; each cap leaves a tenth spare.
+    assert m.GRADING_CAP == 85 * m.GRADINGS_PER_ANSWER * 11 // 10
+    assert m.HELDOUT_GRADING_CAP == 20 * m.GRADINGS_PER_ANSWER * 11 // 10
+
+
+def test_the_audition_numbers_quoted_in_part_2_equal_the_selection_record():
+    selection = json.loads((ROOT / "results" / "evaluation_judge_selection.json").read_text(encoding="utf-8"))
+    winner, other = selection["ranking"]
+    w, o = selection["candidates"][winner], selection["candidates"][other]
+    # Both candidates hold every figure the text quotes for "both", so one sentence describes them truthfully.
+    for c in (w, o):
+        assert (c["rung1_caught"]["count"], c["rung1_caught"]["of"]) == (20, 20)
+        assert (c["rung2_blanks"]["count"], c["rung2_blanks"]["of"]) == (0, 80)
+        assert (c["rung3_unstable"]["count"], c["rung3_unstable"]["of"]) == (0, 20)
+        assert (c["rung4_agreement"]["matches"], c["rung4_agreement"]["of"]) == (74, 76)
+    text = " ".join(part2().split())
+    assert "caught all 20 planted faults" in text
+    assert "no blank gradings out of 80 and no unstable real answers out of 20" in text
+    assert "matched the blind labels on 74 of 76 comparisons" in text
+    assert selection["decided_by"] == "rung 5: faster" and "reached its fifth step" in text
+    quoted = f"median {w['rung5_median_seconds']:.2f} seconds per call against {o['rung5_median_seconds']:.2f}"
+    assert quoted in text
 
 
 def test_the_document_is_clean_public_copy():

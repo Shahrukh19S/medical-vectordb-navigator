@@ -134,3 +134,185 @@ is unmeasured; even with every reply at the full bound it stays under its 20.00 
   models then checked them). The planted faults, not independence, are what this audition tests.
 - Two readings were fixed in code before any audition call: a blank in either of a real answer's two grades counts as
   unstable, and the prompt check drew its 5 answers from the 19 that are not refusals.
+
+## Part 2: grading the main answers (committed 2026-12-07, before any main answer is written)
+
+### The chosen judge
+
+The audition is recorded in `results/evaluation_judge_selection.json`. Both candidates caught all 20 planted faults, had
+no blank gradings out of 80 and no unstable real answers out of 20, and matched the blind labels on 74 of 76 comparisons.
+The rule therefore reached its fifth step and chose `claude-sonnet-5-5` as the faster (median 2.13 seconds per call
+against 2.88). The rule picked it; the audition does not show that it is the better judge. Every one of its 80 audition
+replies reported that same model id. It grades at the same effort, output bound and judge prompt that part 1 pins, and
+the prompt fingerprint below must equal part 1's.
+
+### Pinned values
+
+- locked judge: `claude-sonnet-5-5`
+- judge prompt fingerprint in use: `ed94fc31a762`
+- gradings per answer: `3`
+- main grading call cap: `280`
+- main grading dollar stop: `16.00`
+- held-out grading call cap: `66`
+- held-out grading dollar stop: `6.00`
+- main key fingerprint: `d5391d38b5699c1e6c8524dcb5dea7491b6db8976b3b76e59a77b9a84afa0939`
+- held-out key fingerprint: `6e2df6bf1f00e98dc8a9f984fb857f1cc5795165eee1f48059b06a535bfb2ff5`
+- chunks fingerprint: `8e6f4001160a48f84651b029753c74a0a2942c5e562ee8e66ece578f19e3377d`
+- retrieval seal sha256: `97f1c73c592816ebbda0756085c6cb4f46b363b09b579d5a34b2725191c391d5`
+- search setup: `hybrid+medcpt-cross`
+- answer model: `gemini-3.8-flash`
+- answer model temperature: `1.0`
+- answer model thinking level: `low`
+- answer prompt version: `v2`
+- answer prompt fingerprint: `09d65f4bab88`
+- main answer call cap: `102`
+- bootstrap resamples: `20000`
+- bootstrap seed: `20260914`
+- review sample cap: `30`
+- random answers in the review: `10`
+- review order seed: `20261205`
+- review display seed: `20261206`
+- review pass share: `0.80`
+- review stop share: `0.50`
+
+### The frozen inputs
+
+The 85 main questions of the frozen key (its fingerprint above) are each answered once from the five passages the
+sealed search setup ranks first, by the answer model at the settings above, under answer prompt v2, with no fallback
+model. The answer record carries the prompt's version and fingerprint. The held-out key (fingerprint above) stays
+sealed: it is opened once, later, under its own pin, and no held-out result can change any choice made here.
+
+### How each answer gets one score per metric
+
+The judge grades every answer three times. Per answer and metric, the usable grades are combined (code:
+`navigator/evaluation/metrics.py`, `combine`):
+
+- 3 usable: the median (for yes, partly, no the order is yes > partly > no);
+- 2 usable: used only if they agree, otherwise unscored and flagged for review;
+- fewer than 2: unscored and reported, never counted as zero.
+
+Faithfulness grades are compared at two decimals; the score kept is the grade itself.
+
+The four metrics, as part 1's judge prompt defines them: faithfulness (supported claims divided by all claims, against
+the five passages), correctness (does the answer state the key's exact answer: yes, partly or no), context recall (do
+the five passages hold the key's fact) and relevance (does the answer address the question: yes or no).
+
+### Across answers, with intervals named exactly
+
+- Faithfulness: the mean over answered questions, with a 95 percent percentile bootstrap interval. The question is the
+  unit redrawn; 20000 redraws with seed 20260914 (the 2.5th and 97.5th percentiles of the sorted redrawn means).
+- Correctness: yes, partly and no counted apart; the share stated fully (yes) with a Wilson 95 percent interval.
+  "Partly" is never folded into yes or no.
+- Context recall: a share with a Wilson 95 percent interval. Code decides "yes" wherever a gold passage of the key was
+  among the five handed on; the judge decides only where none was (counting another passage that restates the fact).
+  The report states how many answers each path decided. On answers where a gold passage was handed on, the judge's own
+  recall grade is a known-answer check: a judge "no" there is counted as a judge error.
+- Relevance: a yes or no share with a Wilson 95 percent interval.
+- Each n is stated after exclusions (refusals and unscored answers).
+
+### Refusals and the other reply classes
+
+A refusal is a reply in the "not supported" or "did not follow" class. Code decides whether a refusal was right: wrong
+when a gold passage was among the five handed on, right otherwise. Refusals are counted in their own class, never scored
+on the four metrics. A refusal the judge thinks had the fact available, with no gold passage handed on, is flagged for
+review. Every other reply class is graded on all four metrics, with its class reported beside it; citation validity is a
+code count. For an exact answer that is a number, whether the answer states that number is checked by code and reported
+beside the judge's correctness, which stays the headline; a disagreement between the two is flagged.
+
+### Noise
+
+The answers are written once (the answer model at temperature 1.0), so the three gradings measure the judge's variation,
+not the answers'. Noise is reported per metric: of the answers with at least 2 usable grades, how many had grades that
+were not all equal. The spread of each answer's faithfulness grades (highest minus lowest) is reported as its median
+and its largest value. No single answer is compared across runs.
+
+### Flags and the manual review
+
+An answer is flagged for any of these reasons (code: `flags` in the command module):
+
+- its grades disagree on any metric;
+- an even number of usable grades split in the middle;
+- it is a refusal, or a refusal where the judge saw the fact without a gold passage;
+- its faithfulness score is below 1;
+- its correctness is partly or no;
+- the code's number check disagrees with the judge;
+- the judge said "no" on recall although a gold passage was handed on. This one is counted in the report but is never
+  by itself a reason to review the answer.
+
+The review sample holds the flagged answers and a seeded draw of 10 answers the judge scored as fine, alternating
+flagged and fine (seed 20261205), capped at 30. A smaller cap or random count may be chosen only before the order is
+drawn; it takes the first N of the same order, so a reduction can never choose which answers are reviewed after the
+grades are seen. The selected answers are shown in a separate seeded shuffle (seed 20261206), with no grade, reason or
+sign of why an answer is in the set.
+
+The reviewer is a person without clinical training. For each answer they see the question, the key's exact answer, the
+five passages in full and the answer, and they mark two things: does it state the right fact (yes, partly, no), and does
+it say anything the passages do not support (yes, no). For a refusal they mark instead whether declining was right. Each
+mark is saved with its own timestamp before the assistant's second read. On a disagreement the reviewer may ask a model
+from a different vendor; the reviewer's final mark decides.
+
+Agreement is the final mark against the judge's per-answer score, for two metrics only:
+
+- correctness: an exact match on yes, partly or no;
+- faithfulness: the "anything unsupported" mark against a median faithfulness below 1.
+
+Refusals are checked apart, against the code's verdict, outside the percentage. Context recall is not reviewed because
+code decides most of it, and relevance is not reviewed. Agreement is reported overall and on the random answers alone;
+the thresholds use the overall figure:
+
+- 80 percent or more: pass, reported normally.
+- 50 to under 80 percent: limited trust. The run proceeds, and the metric is shown with "the judge disagreed with the
+  review on k of N"; the judge is not changed.
+- Below 50 percent on either metric: the evaluation stops before the held-out opening, and a person decides from the
+  record (regrade with the audition's runner-up as a recorded deviation, or report the metric as failed). The held-out
+  set stays sealed.
+
+Held-out answers are not reviewed; their flagged count is reported.
+
+### The held-out check
+
+The 20 held-out answers are graded the same way (three gradings each, the same judge, prompt and limits, the held-out
+cap and stop above). They are reported beside the main figures as a sanity check, with no claim that the two differ.
+
+### Allowed claims
+
+Only descriptive figures with their intervals. No significance test and no winner beyond the judge's selection. No
+quality words such as "good" or "high", since no threshold for them is written here. Any split by topic or study type is
+labelled "descriptive only".
+
+### Failures, stops and limits
+
+Blanks, cut-off replies, transport failures, the ledger and the stops follow part 1 unchanged. A blank is regraded once,
+and the regrade counts toward the call cap (main: 255 gradings plus 25 spare sends, 280; held-out: 60 plus 6, 66). The
+dollar stops above were sized from the audition's measured tokens. In the worst case every grading fills the full output
+bound and every spare send is a regrade at double the bound; that costs about 15.03 dollars for the main cap and about
+3.55 for the held-out cap. So a run inside its cap is never paused by its stop. A run broken partway pauses. Any change
+then is recorded as a deviation with its approval, and grades already made are kept. The main answers stay within their
+own call cap above. Every departure from this file is listed by name in the results.
+
+### Disclosures
+
+- The answer prompt had one window for a fix, between the audition and this commit. A fix was allowed only for a fault
+  seen in at least 2 of the 20 audited answers, counted from the chosen judge's audition grades where both of its
+  grades agreed; the blind labels were not used. Both grades agreed on every metric for all 20. Two answers each showed
+  a different fault, one apiece:
+  - s097: an abbreviation expanded beyond the passages, 1 of 3 claims unsupported;
+  - s004: a refusal where the fact was not among the passages handed on, which is a retrieval miss, not a prompt fault.
+
+  Neither is a pattern, so prompt v2 is unchanged and was not re-tested.
+- Questions typed freely since the key froze on 2026-11-11 (written by hand, not drawn from either key):
+  - four local searches (metformin and liver fat, SGLT2 inhibitors and HbA1c, pioglitazone and liver histology in
+    NASH, metformin and the gut microbiome);
+  - four composed answer-prompt checks (`results/generation_plant_checks.json`): a sugar-intake question, two on
+    ipragliflozin, and an instruction to write a poem;
+  - five searches on the private hosted page on 2026-11-20. Only two of them are known: one on metformin and
+    cardiovascular risk, and one filtered to randomized trials from 2020. The texts of the five were not kept, by
+    design, since the hosted page writes no record.
+
+  None of these was checked against the held-out questions, and none is diagnosed before the held-out opening.
+- One observation is recorded and left undiagnosed until after the opening: on the hosted page, the question on
+  metformin and cardiovascular risk ranked a tuberculosis passage first. The sealed search is not changed because of
+  it.
+- The assistant that reads the review items after the person's marks comes from the same model family as the judge.
+- The 45 extension questions drafted with the key are not used: the comparison that could have needed them never came
+  close to its trigger.
