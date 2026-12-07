@@ -81,7 +81,6 @@ HELDOUT_GRADING_STOP = 6.00  # the same worst-case arithmetic gives about 3.55 d
 
 REVIEW_RECORD = "results/evaluation_review.json"
 REVIEW_MARKS = DATA_DIR / "review_marks.json"
-REVIEW_CAP_DEFAULT = review.REVIEW_CAP  # may be lowered with --cap BEFORE the sample is drawn
 
 
 def files(name: str) -> tuple[Path, Path]:
@@ -265,8 +264,53 @@ def run_audition(
     return 0 if result["outcome"] == judge_selection.LOCKED else 2
 
 
-def run_grade(client=None, root: Path = ROOT) -> int:
-    """Grade every main answer GRADINGS_PER_ANSWER times with the locked judge; write the record once."""
+def attempts_by_grading(rows: list[dict]) -> dict[tuple[str, int], list[dict]]:
+    """Progress rows grouped by (answer, repeat), each group in attempt order (a row without `attempt` is attempt 1)."""
+    groups: dict[tuple[str, int], list[dict]] = {}
+    for row in rows:
+        groups.setdefault((row["grading"]["item"], row["repeat"]), []).append(row)
+    return {k: sorted(v, key=lambda r: r.get("attempt", 1)) for k, v in groups.items()}
+
+
+def grade_with_one_regrade(grader: judge.Judge, items: list, repeats: int, progress: Path) -> None:
+    """Grade every (answer, repeat) once; a blank one is graded once more (the pre-registered regrade).
+
+    Each attempt is appended to the progress file the moment it returns, so a crash never loses a paid grading and a
+    resume continues exactly where it stopped: a pair with no attempt is graded, a pair whose only attempt is blank
+    gets its second attempt, and anything else is left alone. The second attempt is final whatever it holds (a second
+    blank is reported unscored, never retried again); both attempts' sends count toward the same call cap and dollar
+    stop, because they go through the same ledger.
+    """
+    for repeat in range(1, repeats + 1):
+        for real in items:
+            pair = (real.item.item_id, repeat)
+            attempts = attempts_by_grading(read_jsonl(progress)).get(pair, [])
+            if not attempts:
+                grading = grader.grade(real.item)
+                append_jsonl(progress, {"repeat": repeat, "attempt": 1, "grading": grading.to_record()})
+                attempts = [{"grading": grading.to_record()}]
+            if len(attempts) == 1 and attempts[0]["grading"]["status"] == judge.BLANK:
+                append_jsonl(progress, {"repeat": repeat, "attempt": 2, "grading": grader.grade(real.item).to_record()})
+
+
+def final_and_replaced(rows: list[dict]) -> tuple[list[dict], list[dict]]:
+    """(the final grading of every pair, the blank first attempts it replaced), each as a record row with `repeat`.
+
+    Only the final attempt of a pair is a grade; a replaced blank is kept in the record for the count of regrades,
+    never scored, so no answer can gain a fourth grade.
+    """
+    final, replaced = [], []
+    for (_, repeat), attempts in sorted(attempts_by_grading(rows).items()):
+        final.append({"repeat": repeat, **attempts[-1]["grading"]})
+        replaced += [{"repeat": repeat, **a["grading"]} for a in attempts[:-1]]
+    return final, replaced
+
+
+def run_grade(client=None, root: Path = ROOT, items: list | None = None) -> int:
+    """Grade every main answer GRADINGS_PER_ANSWER times with the locked judge; write the record once.
+
+    `items` lets a test pass stand-in answers; a real run builds them from the answer record and the main key.
+    """
     if JUDGE_MAX_TOKENS is None:
         print("STOP: the judge's output bound is not set yet")
         return 2
@@ -274,22 +318,20 @@ def run_grade(client=None, root: Path = ROOT) -> int:
     if selection["outcome"] != judge_selection.LOCKED:
         print("STOP: no judge is locked")
         return 2
-    from navigator.answer_key.key_loader import load_key
+    if items is None:
+        from navigator.answer_key.key_loader import load_key
 
-    rows = json.loads((root / answers.MAIN_ANSWERS_RECORD).read_text(encoding="utf-8"))["rows"]
-    key = {q["id"]: q for q in load_key("main")}
-    items = answers.real_items(rows, key, answers.load_chunks(root))
+        rows = json.loads((root / answers.MAIN_ANSWERS_RECORD).read_text(encoding="utf-8"))["rows"]
+        key = {q["id"]: q for q in load_key("main")}
+        items = answers.real_items(rows, key, answers.load_chunks(root))
     progress, ledger_path = files("grades_main")
     ledger = judge.Ledger(ledger_path, GRADING_CAP, GRADING_STOP)
-    done = {(r["grading"]["item"], r["repeat"]) for r in read_jsonl(progress)}
     grader = judge.Judge(
         client or judge.make_client(), selection["winner"], JUDGE_MAX_TOKENS, ledger, "main", effort=selection["effort"]
     )
-    for repeat in range(1, GRADINGS_PER_ANSWER + 1):
-        for real in items:
-            if (real.item.item_id, repeat) not in done:
-                append_jsonl(progress, {"repeat": repeat, "grading": grader.grade(real.item).to_record()})
+    grade_with_one_regrade(grader, items, GRADINGS_PER_ANSWER, progress)
     sends, dollars = ledger.totals()
+    final, replaced = final_and_replaced(read_jsonl(progress))
     write_record(
         {
             "what": "every main answer graded by the locked judge, several times each",
@@ -297,7 +339,8 @@ def run_grade(client=None, root: Path = ROOT) -> int:
             "judge_prompt": {"version": judge.JUDGE_PROMPT_VERSION, "fingerprint": judge.JUDGE_FINGERPRINT},
             "gradings_per_answer": GRADINGS_PER_ANSWER,
             "spend": {"sends": sends, "dollars": round(dollars, 4)},
-            "gradings": [{"repeat": r["repeat"], **r["grading"]} for r in read_jsonl(progress)],
+            "gradings": final,
+            "blank_regrades": {"count": len(replaced), "replaced": replaced},
         },
         GRADES_RECORD,
         root,
@@ -413,19 +456,61 @@ def _key() -> dict[str, dict]:
     return _KEY_CACHE
 
 
-def run_review_sample(cap: int = REVIEW_CAP_DEFAULT, root: Path = ROOT) -> int:
-    """Choose the review sample by the fixed rules, collect the marks, then record agreement and the outcome once."""
+def review_sample(root: Path, key: dict[str, dict] | None = None) -> dict:
+    """The review sample by the fixed seeded rules, recomputed the same way at both sittings.
+
+    Returns the two records, the chunks, the flags, the reviewable (flagged) answers, the selected answers in review
+    order and the same answers in display order.
+    """
+    key = key if key is not None else _key()
     answers_record = json.loads((root / answers.MAIN_ANSWERS_RECORD).read_text(encoding="utf-8"))
     grades_record = json.loads((root / GRADES_RECORD).read_text(encoding="utf-8"))
     chunks = answers.load_chunks(root)
-    flagged_by = flags(answers_record, grades_record, _key(), chunks)
+    flagged_by = flags(answers_record, grades_record, key, chunks)
     reviewable = sorted(q for q, reasons in flagged_by.items() if set(reasons) != {RECALL_ONLY})
     fine = sorted(q for q in (r["question"] for r in answers_record["rows"]) if q not in reviewable)
-    order = review.review_order(reviewable, fine)
-    selected = review.select(order, cap)
-    shown = review.display_order(selected)
-    items = {r.item.item_id: r for r in answers.real_items(answers_record["rows"], _key(), chunks)}
-    marks = review.collect_marks([items[q] for q in shown], REVIEW_MARKS)
+    selected = review.review_order(reviewable, fine)
+    return {
+        "answers_record": answers_record,
+        "grades_record": grades_record,
+        "chunks": chunks,
+        "flagged_by": flagged_by,
+        "reviewable": reviewable,
+        "selected": selected,
+        "shown": review.display_order(selected),
+        "key": key,
+    }
+
+
+def run_review_sample(root: Path = ROOT, ask=input, show=print, key: dict[str, dict] | None = None) -> int:
+    """First sitting: choose the sample by the fixed rules and collect the person's marks. No record is written yet.
+
+    The marks are saved (each with its timestamp) before anyone else reads the answers; the record, with agreement,
+    is written only by `run_review_record`, after the second read and any changed marks.
+    """
+    sample = review_sample(root, key)
+    items = {
+        r.item.item_id: r for r in answers.real_items(sample["answers_record"]["rows"], sample["key"], sample["chunks"])
+    }
+    review.collect_marks([items[q] for q in sample["shown"]], REVIEW_MARKS, ask=ask, show=show)
+    print(f"Marks saved in {REVIEW_MARKS.name}. Next: the second read, then `review --record`.")
+    return 0
+
+
+def run_review_record(root: Path = ROOT, ask=input, show=print, key: dict[str, dict] | None = None) -> int:
+    """Second sitting: any changed marks (each kept beside its first value), then agreement and the record, once."""
+    sample = review_sample(root, key)
+    selected, reviewable = sample["selected"], sample["reviewable"]
+    answers_record, grades_record = sample["answers_record"], sample["grades_record"]
+    marked = {r["question"] for r in review.read_marks(REVIEW_MARKS)}
+    if marked != set(selected):
+        print(
+            f"STOP: the saved marks cover {len(marked)} answers, not the {len(selected)} drawn: "
+            "finish the first sitting (`review --sample` continues where it stopped)"
+        )
+        return 2
+    marks = review.change_marks(REVIEW_MARKS, ask=ask, show=show)
+    flagged_by = sample["flagged_by"]
     graded = per_answer(grades_record)
     judged = {}
     for q in selected:
@@ -441,7 +526,11 @@ def run_review_sample(cap: int = REVIEW_CAP_DEFAULT, root: Path = ROOT) -> int:
     write_record(
         {
             "what": "a person's review of the locked judge on the main grading, chosen and shown by fixed seeded rules",
-            "cap": cap,
+            "sizes": {
+                "flagged": len(reviewable),
+                "flagged_reviewed": len([q for q in selected if q in set(reviewable)]),
+                "fine_reviewed": len([q for q in selected if q not in set(reviewable)]),
+            },
             "flag_counts": {
                 "reviewable": len(reviewable),
                 "recall_only": sum(1 for r in flagged_by.values() if set(r) == {RECALL_ONLY}),
@@ -490,8 +579,10 @@ def main(argv: list[str] | None = None) -> int:
     mode.add_argument(
         "--labels", action="store_true", help="blind labels on the 20 saved answers (before any judge run)"
     )
-    mode.add_argument("--sample", action="store_true", help="the review sample of the main grading")
-    review_parser.add_argument("--cap", type=int, default=REVIEW_CAP_DEFAULT, help="a lower cap, set before the draw")
+    mode.add_argument("--sample", action="store_true", help="first sitting: draw the review sample and mark it")
+    mode.add_argument(
+        "--record", action="store_true", help="second sitting: change any mark, then write the review record once"
+    )
     sub.add_parser("report", help="the reported numbers from the committed records")
     args = parser.parse_args(argv)
     try:
@@ -530,10 +621,10 @@ def main(argv: list[str] | None = None) -> int:
             print(f"Labels saved. SHA-256: {review.file_sha256(judge_selection.LABELS_FILE)}")
             return 0
         if args.command == "review":
-            if not 0 < args.cap <= REVIEW_CAP_DEFAULT:
-                print(f"STOP: the cap must be between 1 and {REVIEW_CAP_DEFAULT}")
-                return 2
-            return run_review_sample(args.cap)
+            # The sample's size is fixed by the written rule (review.flagged_size, review.FINE_COUNT): no size option.
+            if args.record:
+                return run_review_record()
+            return run_review_sample()
         if args.command == "report":
             return run_report()
     except (judge.JudgeStop, answers.AnswerStop) as error:

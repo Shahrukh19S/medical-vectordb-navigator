@@ -136,8 +136,9 @@ def test_the_part_2_pinned_values_equal_the_code_and_the_committed_records():
         "main answer call cap": str(answers.MAIN_CALL_CAP),
         "bootstrap resamples": str(BOOTSTRAP_RESAMPLES),
         "bootstrap seed": str(BOOTSTRAP_SEED),
-        "review sample cap": str(review.REVIEW_CAP),
-        "random answers in the review": str(review.RANDOM_COUNT),
+        "flagged answers reviewed, at most": str(review.FLAGGED_CAP),
+        "flagged answers reviewed when more than 10 are flagged, at most": str(review.FLAGGED_CAP_RAISED),
+        "fine answers reviewed": str(review.FINE_COUNT),
         "review order seed": str(review.REVIEW_SEED),
         "review display seed": str(review.DISPLAY_SEED),
         "review pass share": f"{review.PASS_AT:.2f}",
@@ -148,6 +149,12 @@ def test_the_part_2_pinned_values_equal_the_code_and_the_committed_records():
     # The judge prompt in use is the one part 1 froze, and the search setup is the one the retrieval scores chose.
     assert values["judge prompt fingerprint in use"] == pinned()["judge prompt fingerprint"]
     assert record("retrieval_scores_main.json")["winner"]["winner"] == values["search setup"]
+    # The pinned names quote the cap they are raised above, and the amendment's chance figures follow from FINE_COUNT.
+    assert f"more than {review.FLAGGED_CAP} are flagged" in "".join(values)
+    text = " ".join(part2().split())
+    assert f"at most {review.FLAGGED_CAP_RAISED + review.FINE_COUNT} answers are reviewed" in text
+    for count, percent in ((review.FINE_COUNT, 41), (10, 65)):
+        assert round(100 * (1 - 0.9**count)) == percent and f"about {percent} percent" in text
     # The held-out answers are graded the same number of times as the main answers; each cap leaves a tenth spare.
     assert m.GRADING_CAP == 85 * m.GRADINGS_PER_ANSWER * 11 // 10
     assert m.HELDOUT_GRADING_CAP == 20 * m.GRADINGS_PER_ANSWER * 11 // 10

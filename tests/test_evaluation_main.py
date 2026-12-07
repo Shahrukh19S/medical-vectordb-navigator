@@ -204,6 +204,149 @@ def test_the_summary_reports_code_decided_recall_and_keeps_refusals_apart():
     assert refused["refusals"] == {"count": 1, "right": 1, "needs_review": ["s001"]}
 
 
+def blank(item_id: str) -> Grading:
+    return Grading(item_id=item_id, model="stand-in", status=judge.BLANK, blank_reason="not_json")
+
+
+class ScriptedGrader:
+    """Grades by a script: `blanks[item]` is how many times that item comes back blank before a real grade."""
+
+    def __init__(self, blanks: dict[str, int]):
+        self.blanks, self.calls = dict(blanks), []
+
+    def grade(self, item):
+        self.calls.append(item.item_id)
+        if self.blanks.get(item.item_id, 0) > 0:
+            self.blanks[item.item_id] -= 1
+            return blank(item.item_id)
+        return grade_by_id(item)
+
+
+def test_a_blank_grading_is_regraded_once_and_only_the_final_attempt_counts(tmp_path):
+    progress = tmp_path / "progress.jsonl"
+    items = [real(1), real(2), real(3)]
+    # s001: blank once (the regrade succeeds); s002: blank every time (the regrade is the final, blank, grade).
+    grader = ScriptedGrader({"s001": 1, "s002": 99})
+    m.grade_with_one_regrade(grader, items, 3, progress)
+    assert grader.calls.count("s001") == 4 and grader.calls.count("s002") == 6 and grader.calls.count("s003") == 3
+    final, replaced = m.final_and_replaced(m.read_jsonl(progress))
+    assert len(final) == 9  # exactly one grade per (answer, repeat): never a fourth grade
+    assert sorted((g["item"], g["repeat"]) for g in replaced) == [("s001", 1), ("s002", 1), ("s002", 2), ("s002", 3)]
+    statuses = {(g["item"], g["repeat"]): g["status"] for g in final}
+    assert statuses[("s001", 1)] == judge.GRADED and statuses[("s002", 2)] == judge.BLANK
+    assert len(m.per_answer({"gradings": final})["s001"]) == 3
+
+
+def test_a_resume_after_a_blank_sends_only_the_missing_regrade(tmp_path):
+    progress = tmp_path / "progress.jsonl"
+    m.append_jsonl(progress, {"repeat": 1, "attempt": 1, "grading": blank("s001").to_record()})
+    grader = ScriptedGrader({})
+    m.grade_with_one_regrade(grader, [real(1)], 1, progress)
+    assert grader.calls == ["s001"]
+    final, replaced = m.final_and_replaced(m.read_jsonl(progress))
+    assert [g["status"] for g in final] == [judge.GRADED] and len(replaced) == 1
+    m.grade_with_one_regrade(grader, [real(1)], 1, progress)
+    assert grader.calls == ["s001"]  # nothing left to send
+
+
+def test_the_grading_record_holds_one_grade_per_pair_and_counts_the_regrades(tmp_path, monkeypatch):
+    calls = {"n": 0}
+
+    def grade(self, item):
+        calls["n"] += 1
+        return blank(item.item_id) if calls["n"] == 1 else grade_by_id(item)
+
+    monkeypatch.setattr(judge.Judge, "grade", grade)
+    (tmp_path / "results").mkdir()
+    (tmp_path / m.SELECTION_RECORD).write_text(
+        json.dumps({"outcome": "locked", "winner": "claude-sonnet-5-5", "effort": "medium"}), encoding="utf-8"
+    )
+    assert m.run_grade(client=object(), root=tmp_path, items=[real(1), real(2)]) == 0
+    record = json.loads((tmp_path / m.GRADES_RECORD).read_text(encoding="utf-8"))
+    assert len(record["gradings"]) == 2 * m.GRADINGS_PER_ANSWER and record["blank_regrades"]["count"] == 1
+    assert calls["n"] == 2 * m.GRADINGS_PER_ANSWER + 1
+
+
+REVIEW_KEY = {
+    f"s00{n}": {"gold_main": "c1", "core": {"start": 0, "end": 2}, "span": {"start": 0, "end": 15}} for n in (1, 2, 3)
+}
+
+
+@pytest.fixture
+def review_world(tmp_path, monkeypatch):
+    """Three graded answers (s001 flagged: correctness grades yes, partly, partly), on disk where the review reads."""
+    monkeypatch.setattr(m, "REVIEW_MARKS", tmp_path / "data" / "review_marks.json")
+    monkeypatch.setattr(m.answers, "load_chunks", lambda root=None: CHUNKS)
+    monkeypatch.setattr(m.answers, "real_items", lambda rows, key, chunks: [real(int(r["question"][1:])) for r in rows])
+    rows, gradings = [], []
+    for n, labels in ((1, ("yes", "partly", "partly")), (2, ("yes",) * 3), (3, ("yes",) * 3)):
+        qid = f"s00{n}"
+        rows.append({"question": qid, "class": "answer", "gold_in_passages": True, "reply": "They enrolled 34 [1]."})
+        for repeat, label in enumerate(labels, start=1):
+            g = grade_by_id(JudgeItem(qid, "q", (), "a", "s", "c"))
+            g.correctness = label
+            gradings.append({"repeat": repeat, **g.to_record()})
+    (tmp_path / "results").mkdir()
+    (tmp_path / m.answers.MAIN_ANSWERS_RECORD).write_text(json.dumps({"rows": rows}), encoding="utf-8")
+    (tmp_path / m.GRADES_RECORD).write_text(json.dumps({"gradings": gradings}), encoding="utf-8")
+    return tmp_path
+
+
+class Replies:
+    def __init__(self, replies):
+        self.replies = list(replies)
+
+    def __call__(self, prompt):
+        return self.replies.pop(0)
+
+
+def quiet(text: str) -> None:
+    """A stand-in for the screen: shows nothing."""
+
+
+def test_the_review_writes_no_record_until_the_second_sitting_and_counts_the_final_marks(review_world):
+    # First sitting: every answer marked "right fact yes, nothing unsupported", no note. No record yet.
+    assert m.run_review_sample(review_world, ask=Replies(["y", "n", ""] * 3), show=quiet, key=REVIEW_KEY) == 0
+    assert not (review_world / m.REVIEW_RECORD).exists()
+    first = {r["question"]: r["correct_fact"] for r in json.loads(m.REVIEW_MARKS.read_text(encoding="utf-8"))["rows"]}
+    assert first == {"s001": "yes", "s002": "yes", "s003": "yes"}
+    # Second sitting: s001's fact mark changed to "partly" after the second read, with a reason; then the record.
+    changes = Replies(["s001", "c", "p", "after the second read", ""])
+    assert m.run_review_record(review_world, ask=changes, show=quiet, key=REVIEW_KEY) == 0
+    record = json.loads((review_world / m.REVIEW_RECORD).read_text(encoding="utf-8"))
+    # One flagged answer (all of it reviewed) and the two fine ones (fewer than 5 exist, so both).
+    assert record["sizes"] == {"flagged": 1, "flagged_reviewed": 1, "fine_reviewed": 2}
+    s001 = next(r for r in record["marks"] if r["question"] == "s001")
+    assert s001["correct_fact"] == "partly" and s001["changes"][0] | {"at": None} == {
+        "field": "correct_fact",
+        "from": "yes",
+        "to": "partly",
+        "reason": "after the second read",
+        "at": None,
+    }
+    # The judge's median for s001 is "partly": agreement counts the FINAL mark (3 of 3; the first marks gave 2 of 3).
+    assert record["agreement"]["correctness"]["agree"] == 3
+
+
+def test_the_review_record_refuses_a_first_sitting_that_stopped_partway(review_world, capsys):
+    # The sitting stops after one answer (the scripted replies run out); that one mark is already saved.
+    with pytest.raises(IndexError):
+        m.run_review_sample(review_world, ask=Replies(["y", "n", ""]), show=quiet, key=REVIEW_KEY)
+    assert len(json.loads(m.REVIEW_MARKS.read_text(encoding="utf-8"))["rows"]) == 1
+    assert m.run_review_record(review_world, ask=Replies([""]), show=quiet, key=REVIEW_KEY) == 2
+    assert "cover 1 answers, not the 3 drawn" in capsys.readouterr().out
+    assert not (review_world / m.REVIEW_RECORD).exists()
+
+
+def test_the_review_record_refuses_marks_for_an_answer_outside_the_drawn_sample(review_world, capsys):
+    m.run_review_sample(review_world, ask=Replies(["y", "n", ""] * 3), show=quiet, key=REVIEW_KEY)
+    rows = json.loads(m.REVIEW_MARKS.read_text(encoding="utf-8"))["rows"]
+    m.REVIEW_MARKS.write_text(json.dumps({"rows": [*rows, {**rows[0], "question": "s099"}]}), encoding="utf-8")
+    assert m.run_review_record(review_world, ask=Replies([""]), show=quiet, key=REVIEW_KEY) == 2
+    assert "cover 4 answers, not the 3 drawn" in capsys.readouterr().out
+    assert not (review_world / m.REVIEW_RECORD).exists()
+
+
 def test_the_report_waits_for_both_records(tmp_path, capsys):
     assert m.run_report(root=tmp_path) == 2
     assert "not recorded yet" in capsys.readouterr().out

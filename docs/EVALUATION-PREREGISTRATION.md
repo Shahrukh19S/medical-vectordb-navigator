@@ -168,8 +168,9 @@ the prompt fingerprint below must equal part 1's.
 - main answer call cap: `102`
 - bootstrap resamples: `20000`
 - bootstrap seed: `20260914`
-- review sample cap: `30`
-- random answers in the review: `10`
+- flagged answers reviewed, at most: `10`
+- flagged answers reviewed when more than 10 are flagged, at most: `15`
+- fine answers reviewed: `5`
 - review order seed: `20261205`
 - review display seed: `20261206`
 - review pass share: `0.80`
@@ -239,17 +240,26 @@ An answer is flagged for any of these reasons (code: `flags` in the command modu
 - the judge said "no" on recall although a gold passage was handed on. This one is counted in the report but is never
   by itself a reason to review the answer.
 
-The review sample holds the flagged answers and a seeded draw of 10 answers the judge scored as fine, alternating
-flagged and fine (seed 20261205), capped at 30. A smaller cap or random count may be chosen only before the order is
-drawn; it takes the first N of the same order, so a reduction can never choose which answers are reviewed after the
-grades are seen. The selected answers are shown in a separate seeded shuffle (seed 20261206), with no grade, reason or
-sign of why an answer is in the set.
+The review sample holds flagged answers and answers the judge scored as fine, alternating flagged and fine (seed
+20261205). Flagged answers: all of them when 10 or fewer are flagged; when more than 10 are flagged, up to 15 of them,
+taken in the seeded order. Fine answers: exactly 5, a seeded random draw (all of them if fewer than 5 exist). So at most
+20 answers are reviewed. The size is fixed by how many answers the grading flagged, which is known before anyone marks
+an answer; the review's own results never change it, so a borderline result cannot earn a second chance. The selected
+answers are shown in a separate seeded shuffle (seed 20261206), with no grade, reason or sign of why an answer is in the
+set.
+
+Amended 2026-12-07, before any main answer was written: the sample was first set at up to 30 answers with 10 fine ones.
+It was made smaller to fit one sitting. The cost is stated plainly: if the judge wrongly approved 10 percent of the
+answers it scored as fine, 5 fine answers would show at least one such case about 41 percent of the time (10 would:
+about 65 percent). The main evidence on that risk is the audition, where faults planted inside real answers were caught
+20 times out of 20; agreement on the fine answers alone is reported as a count.
 
 The reviewer is a person without clinical training. For each answer they see the question, the key's exact answer, the
 five passages in full and the answer, and they mark two things: does it state the right fact (yes, partly, no), and does
 it say anything the passages do not support (yes, no). For a refusal they mark instead whether declining was right. Each
 mark is saved with its own timestamp before the assistant's second read. On a disagreement the reviewer may ask a model
-from a different vendor; the reviewer's final mark decides.
+from a different vendor; the reviewer's final mark decides. A changed mark keeps its first value beside the final one,
+with the reason and its own timestamp, so the record shows both what was marked blind and what was decided.
 
 Agreement is the final mark against the judge's per-answer score, for two metrics only:
 

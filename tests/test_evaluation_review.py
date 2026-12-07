@@ -81,17 +81,32 @@ def test_the_screen_shows_the_answer_its_passages_and_the_exact_answer_and_nothi
         assert word not in text.lower()
 
 
-def test_the_review_order_alternates_and_any_first_n_holds_both_kinds():
-    flagged, fine = [f"f{i}" for i in range(20)], [f"r{i}" for i in range(40)]
-    order = review.review_order(flagged, fine)
-    assert order == review.review_order(flagged, fine)
-    assert [q[0] for q in order[:20]] == ["f", "r"] * 10
-    assert len(order) == 20 + review.RANDOM_COUNT and order[20:] == [q for q in order if q.startswith("f")][10:]
-    assert {q[0] for q in review.select(order, 2)} == {"f", "r"}
+def kinds(order: list[str]) -> tuple[int, int]:
+    """(flagged, fine) counts in a review order (flagged ids start with f, fine ones with r)."""
+    return sum(q.startswith("f") for q in order), sum(q.startswith("r") for q in order)
+
+
+def test_the_flagged_count_alone_sets_how_many_flagged_answers_are_reviewed():
+    assert [review.flagged_size(n) for n in (0, 2, 10, 11, 15, 40)] == [0, 2, 10, 11, 15, 15]
+    assert (review.FLAGGED_CAP, review.FLAGGED_CAP_RAISED, review.FINE_COUNT) == (10, 15, 5)
+
+
+def test_the_review_order_holds_the_written_numbers_of_each_kind_and_alternates():
+    fine = [f"r{i}" for i in range(60)]
+    # 10 flagged or fewer: all of them; more than 10: up to 15; always exactly 5 fine; at most 20 in all.
+    assert kinds(review.review_order([f"f{i}" for i in range(2)], fine)) == (2, 5)
+    assert kinds(review.review_order([f"f{i}" for i in range(10)], fine)) == (10, 5)
+    assert kinds(review.review_order([f"f{i}" for i in range(12)], fine)) == (12, 5)
+    order = review.review_order([f"f{i}" for i in range(40)], fine)
+    assert kinds(order) == (15, 5) and len(order) == 20
+    assert order == review.review_order([f"f{i}" for i in range(40)], fine)  # seeded: the same every time
+    assert [q[0] for q in order[:10]] == ["f", "r"] * 5 and all(q.startswith("f") for q in order[10:])
+    # Fewer fine answers than 5 exist: all of them, never an error.
+    assert kinds(review.review_order(["f0"], ["r0", "r1"])) == (1, 2)
 
 
 def test_the_display_order_is_a_separate_shuffle_of_the_same_answers():
-    selected = review.select(review.review_order([f"f{i}" for i in range(15)], [f"r{i}" for i in range(15)]), 30)
+    selected = review.review_order([f"f{i}" for i in range(15)], [f"r{i}" for i in range(15)])
     shown = review.display_order(selected)
     assert sorted(shown) == sorted(selected) and shown != selected and review.DISPLAY_SEED != review.REVIEW_SEED
 

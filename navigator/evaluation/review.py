@@ -11,12 +11,18 @@ sign of why an item is in the set.
 
 The review sample (after the main grading) is chosen by fixed, seeded rules so that nothing about it can be picked
 after the grades are seen:
-- `review_order`: the flagged answers and a seeded draw of answers the judge scored as fine, ALTERNATING, so any
-  first N of the order holds both kinds;
-- `select`: the first N (a lowered N is set before the order is drawn);
-- `display_order`: the selected answers shown in a SEPARATE seeded shuffle, so the order on screen says nothing
-  about which were flagged.
+- `flagged_size`: how many flagged answers are reviewed, fixed by how MANY were flagged (known after the grading,
+  before anyone marks): all of them up to FLAGGED_CAP, and up to FLAGGED_CAP_RAISED when more than FLAGGED_CAP were
+  flagged. The review's own results never change the size, so a borderline result cannot earn a second chance;
+- `review_order`: that many flagged answers (in a seeded order) and exactly FINE_COUNT answers the judge scored as
+  fine (a seeded draw), ALTERNATING;
+- `display_order`: the same answers shown in a SEPARATE seeded shuffle, so the order on screen says nothing about
+  which were flagged.
 `review_outcome` applies the pre-registered thresholds to the agreement between the person and the judge.
+
+The review runs in two sittings so the order of events is the one written down: the marks are collected and saved
+first (`collect_marks`); only then does a second reader look, and the person may change a mark afterwards
+(`change_marks`, which keeps the first value beside the final one). Agreement is counted on the final marks.
 """
 
 from __future__ import annotations
@@ -48,8 +54,9 @@ from navigator.generation.prompt import format_excerpt
 # REFUSAL_CLASSES (imported above) comes from controls, so one list decides what counts as a refusal everywhere.
 REVIEW_SEED = 20261205  # fixed before any grade exists
 DISPLAY_SEED = 20261206  # a different seed, so the display order carries nothing of the review order
-REVIEW_CAP = 30
-RANDOM_COUNT = 10
+FLAGGED_CAP = 10  # flagged answers reviewed when 10 or fewer were flagged (all of them)
+FLAGGED_CAP_RAISED = 15  # the most flagged answers reviewed when more than FLAGGED_CAP were flagged
+FINE_COUNT = 5  # answers the judge scored as fine, drawn at random: always this many (fewer only if fewer exist)
 
 PASS_AT = 0.80
 STOP_BELOW = 0.50
@@ -127,23 +134,69 @@ def collect_marks(
     return rows
 
 
-def review_order(
-    flagged: list[str], fine: list[str], seed: int = REVIEW_SEED, random_count: int = RANDOM_COUNT
-) -> list[str]:
-    """Flagged answers and a seeded draw of fine ones, alternating (flagged first); leftovers of either kind follow."""
+def change_marks(path: Path, ask: Callable[[str], str] = input, show: Callable[[str], None] = print) -> list[dict]:
+    """Let the person change saved marks after the second read; return all marks, each holding its FINAL value.
+
+    The marks were saved before anyone else read the answers. After that read (and, on a disagreement, a model from
+    another vendor if the person wants one), the person may change a mark. Every change keeps the first value, the
+    new value, a reason and its own timestamp in the row's `changes` list, so the record shows both what was marked
+    blind and what was decided in the end. Nothing is changed unless the person names it.
+    """
+    rows = read_marks(path)
+    by_question = {r["question"]: r for r in rows}
+    while True:
+        question = ask("Question id whose mark you want to change (Enter when there is none left): ").strip()
+        if not question:
+            return rows
+        row = by_question.get(question)
+        if row is None:
+            show(f"{question} is not among the marked answers.")
+            continue
+        fields = ("refusal_right",) if row["refusal_row"] else ("correct_fact", "unsupported")
+        field = fields[0] if len(fields) == 1 else ask_choice(ask, "Which mark?", fields)
+        allowed = ANSWERS["fact"] if field == "correct_fact" else ANSWERS[field]
+        value = ask_choice(ask, f"New value (now {row[field]})", allowed)
+        if value == row[field]:
+            show("Unchanged: that is already the mark.")
+            continue
+        reason = ""
+        while not reason:
+            reason = ask("Why (required, e.g. after the second read, or the other model's quoted evidence): ").strip()
+        row.setdefault("changes", []).append(
+            {
+                "field": field,
+                "from": row[field],
+                "to": value,
+                "reason": reason,
+                "at": datetime.now(UTC).isoformat(timespec="seconds"),
+            }
+        )
+        row[field] = value
+        save_marks(rows, path)
+
+
+def flagged_size(flagged_count: int) -> int:
+    """How many flagged answers are reviewed: all up to FLAGGED_CAP; up to FLAGGED_CAP_RAISED when more were flagged.
+
+    Depends only on how many answers the grading flagged, so it is fixed before anyone marks an answer.
+    """
+    return min(flagged_count, FLAGGED_CAP if flagged_count <= FLAGGED_CAP else FLAGGED_CAP_RAISED)
+
+
+def review_order(flagged: list[str], fine: list[str], seed: int = REVIEW_SEED) -> list[str]:
+    """The answers to review: flagged ones (seeded order, `flagged_size` of them) and FINE_COUNT fine ones, alternating.
+
+    Flagged first; when one kind runs out, the rest of the other kind follows.
+    """
     rng = random.Random(seed)
     first = sorted(flagged)
     rng.shuffle(first)
-    second = rng.sample(sorted(fine), min(random_count, len(fine)))
+    first = first[: flagged_size(len(first))]
+    second = rng.sample(sorted(fine), min(FINE_COUNT, len(fine)))
     order = []
     for index in range(max(len(first), len(second))):
         order += first[index : index + 1] + second[index : index + 1]
     return order
-
-
-def select(order: list[str], cap: int = REVIEW_CAP) -> list[str]:
-    """The first `cap` answers of the review order (a lowered cap is chosen before the order is drawn)."""
-    return order[:cap]
 
 
 def display_order(selected: list[str], seed: int = DISPLAY_SEED) -> list[str]:
