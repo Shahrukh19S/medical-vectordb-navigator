@@ -1,0 +1,4255 @@
+{
+  "call_cap": {
+    "cap": 102,
+    "sent": 85
+  },
+  "model": "gemini-3.8-flash",
+  "prompt": {
+    "fingerprint": "09d65f4bab88",
+    "version": "v2"
+  },
+  "questions": 85,
+  "rows": [
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        2,
+        3
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 5.394527600001311,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00201,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 5.395,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2275,
+          "output_tokens": 81,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "e9968a9f15235637e9f48eb4b438aad4",
+        "4dd5d58aaa6f4f45e6b039d099317719",
+        "58a5625e7ba0ece60bdad64cd16d70d2",
+        "a7bd7d8a8555a171b04afc8d91577fcc",
+        "6313037d31085ebdd7da5ff73faf6614"
+      ],
+      "question": "s002",
+      "reply": "Several cohorts were grouped into clusters because certain studies likely had overlapping participants or populations, or contributed more than one effect size from the same cohort [1][2][3]. \n\nClustering them in a three-level random-effects model was done to address and manage statistical dependency between effect sizes, as traditional meta-analytical approaches would underestimate variance within clusters and overestimate variance between them [1][3]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.507425499992678,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00224175,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.507,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2854,
+          "output_tokens": 27,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "58a16872581d9e07351b4c4a8a5c3a74",
+        "d04a053adabae7f3c4e465b602eb5089",
+        "bbe043ea242594acb6b80cc8c51040fe",
+        "f3f200bcdd9e0b61559a071773da6b2e",
+        "ed7422c18ea3f288d62204e59271f67e"
+      ],
+      "question": "s003",
+      "reply": "According to the review, a per-protocol (PP) analysis includes only those participants who completed the intervention as originally assigned [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [],
+      "class": "not_supported",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 2.439519500010647,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00168825,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 2.44,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2201,
+          "output_tokens": 10,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": false,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "6441a214e519bded83cd5021bf7768e3",
+        "77af7a95359763da56497a24888a8cc6",
+        "121a8e3421825c95c6447159f5c5caa1",
+        "187c13db9488e6d9354514fb4616f935",
+        "c7232c7ca0056e8701e56fa29f6cda28"
+      ],
+      "question": "s004",
+      "reply": "The provided research passages do not answer this question."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.6508695000084117,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00168675,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.651,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2034,
+          "output_tokens": 43,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "badd2f20ff7c94b6f43217ce6533cc91",
+        "7fe6dfc0bee5d23f81996dd583cea4de",
+        "6da062bbc0d87b8196e3d3b6149d710b",
+        "ff9c19f08a5ad6f91ed61068ea6d1f02",
+        "fd01213cb37cca64f19a481adc48ebbd"
+      ],
+      "question": "s006",
+      "reply": "NAFLD is a slow-progressing disease, which is why future studies must use a long follow-up period to observe final endpoints such as cirrhosis, cancer, and non-liver-related outcomes [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 9.356197899993276,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00201375,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 9.356,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2180,
+          "output_tokens": 101,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "ff290c592e515f58525afc40b1769713",
+        "be5668dcef76418ed27058b7a7faeb4d",
+        "29983e552a62fc0e892546a86520cac7",
+        "6328d4c69cadbc61b1190c62daa37bda",
+        "6622e7551f776e7cdbba55ab0c80a1b0"
+      ],
+      "question": "s007",
+      "reply": "Female sex/gender is identified as a significant risk factor associated with depression in patients with NAFLD [1][2][3][4][5]. However, when comparing NAFLD patients with depression to those without depression, the reported odds ratio for female sex was OR: 0.57 (CI: 0.35–0.93, p = 0.02) [2]. The passages do not provide further comparative data or explanation regarding which sex had higher odds."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        4
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 2.8310458000050858,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0017745,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 2.831,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2261,
+          "output_tokens": 21,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "5dc4f65c57f5155d81ca0797c5fc58fb",
+        "6b71add52962af1d813a419ce18164da",
+        "51af9cd86a53ba9113bb7a3b9ff68442",
+        "724b0cba7d308e414d6af5b7d09e0e97",
+        "2e10ce3df223ead3461a5c79e5570b74"
+      ],
+      "question": "s009",
+      "reply": "Muscle function should always be tested because muscle strength is not linearly related to muscle mass [1][4]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 3.5660652999940794,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00170325,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 3.566,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2186,
+          "output_tokens": 17,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "ca04874f100c05cb98ec3b70ff7e3cf3",
+        "17f4d44b804fde553ce9ee8d69c847a4",
+        "f5fea6a11532d5ce86084b2ec896824d",
+        "0a00d1638f2a364e7be6ea08c38e677c",
+        "2253eda46badfb8844ecbd9921916f7d"
+      ],
+      "question": "s010",
+      "reply": "Chloroquine (CQ) completely abrogates this lipid-lowering effect [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        3,
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 2.6440604999952484,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00209175,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 2.644,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2414,
+          "output_tokens": 75,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "555c0bb888ea1a7d1d1046cc06014a3a",
+        "8e63356f518929a558b692ea054d2645",
+        "cfeb2256b4cce9b47262f5694457128f",
+        "d9e89b54df93ea487036bf9a3111c975",
+        "6008376c6fc3a00fb585e67addda1c7f"
+      ],
+      "question": "s012",
+      "reply": "In mice fed a high-fat diet, serum TNF-α, IL-1β, and IL-6 were determined using corresponding commercial kits (Cloud-Clone Corp, Wuhan, China) via ELISA methods in accordance with the manufacturer’s instructions [3]. In addition, their liver tissue gene expression levels were assessed using a quantitative real-time PCR assay [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.491724300023634,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0016485,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.492,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2093,
+          "output_tokens": 21,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "831bbc55cd6ad722d7b60d496fda9dd2",
+        "2af374bcb329243eb90cd4049cfd1972",
+        "7979c25d7564dc24422bdb57c70e47de",
+        "55d86fd1844ccb4e78e5f9a7e660ae0c",
+        "b39e3db23e92bd93d3a88029f0d12dfd"
+      ],
+      "question": "s013",
+      "reply": "Betaine boosts methionine and S-adenosylmethionine levels by serving as a methyl donor [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        5
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.7520977999956813,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0018075,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.752,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2200,
+          "output_tokens": 42,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "078014850184070c72d142bb042d864b",
+        "6b1b0fd5efeb68cf6feba2c81341ba5d",
+        "a58d396eca9509ca13b54045104fe62e",
+        "cfb2714eb802228bb1a9693aba2264be",
+        "533948f848771a2d4623ac67d74c4e3f"
+      ],
+      "question": "s014",
+      "reply": "In the NHANES 2017–2018 analysis, NAFLD was defined by a controlled attenuation parameter (CAP) threshold of ≥274 dB/m [1][5]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        4
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.704772500001127,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00188325,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.705,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2326,
+          "output_tokens": 37,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "2599d36817c7ec74980b9a59e85af9d5",
+        "70d2f03b9364792eeae6d5cddd04373b",
+        "4bcb2bb5bbe6a2aa85e180e8580b3310",
+        "87364f5f0e14e1d1e52e7ac836fda7a8",
+        "1bc7e85625b1712e31f28bedb5bd1c2b"
+      ],
+      "question": "s017",
+      "reply": "Knocking down KLB in the liver did not change circulating FGF21 levels; circulating levels were unaffected, even though liver *Fgf21* expression was upregulated [4]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 2.7246692999906372,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00139575,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 2.725,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 1731,
+          "output_tokens": 26,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "4a2d9cc01793606d5af589633b756692",
+        "5652acec469d32f37aa5a3ddcd187a59",
+        "c062d6d54659513f5566e986ac56485d",
+        "b18c54af34bfe861d20f20fdd46696b5",
+        "0426a9d0abbd11b30f614c312431b492"
+      ],
+      "question": "s019",
+      "reply": "In the study, low-density lipoprotein cholesterol (LDL-C) was calculated using Friedewald's formula [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        2,
+        4
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 3.8712748999823816,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00198825,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 3.871,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2296,
+          "output_tokens": 71,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "1163544e012eda236ae3e39588dc4cd0",
+        "63c37250700813844f588d43c69634ef",
+        "4081fb58f87d5d84e1180d461044a4e6",
+        "e1864c355f85bd161d48a36385aa3bf1",
+        "f958d83e7533ddbdc7aaf1281bfd9555"
+      ],
+      "question": "s022",
+      "reply": "In mice with non-alcoholic fatty liver disease (NAFLD), treatment with ursodeoxycholic acid (UDCA) significantly lowered and corrected the Firmicutes/Bacteroidota (or Firmicutes/Bacteroidetes) ratio compared to untreated NAFLD mice (*p* < 0.05) [1][2][4]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 3.340115099999821,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0021795,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 3.34,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2736,
+          "output_tokens": 34,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "28ae7256f3693f4e16adc7b3fbe1a661",
+        "543425208a203fd0a5efce07fb10069a",
+        "ce4c6e10a708fe9b30d4e8776330aa00",
+        "6e1e3c24ee7af6fe902b5590c635848d",
+        "b695a493fca8338b2a00bfc37435ce1c"
+      ],
+      "question": "s023",
+      "reply": "There were 65 MedDRA PTs prespecified in the FAERS analysis of orlistat safety signals [1][2][3][4][5]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.7463724999979604,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.001995,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.746,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2495,
+          "output_tokens": 33,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "113d1bd1d8897448af2eb04abe109054",
+        "ca99bd0c31b633c377131c45057dc9be",
+        "b635c72e8b5871885a803c58944cf1f3",
+        "eccb74018a51661bc7852040a7585401",
+        "cceda8dbeb734707168b7f2446299215"
+      ],
+      "question": "s026",
+      "reply": "In HepG2 cells, treatment with lipoic acid (ALA) alone induced a significant increase in HO-1 protein expression compared to untreated cells [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.6502953000017442,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00189825,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.65,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2161,
+          "output_tokens": 74,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "c242da7cd5246cb9027ca3b25095c011",
+        "05256355dd7715404a561bae3aee7f94",
+        "03b1d707b510e57f60add0fd9a4115ec",
+        "044ca2c3869a56f6bd2580221d43b2d4",
+        "fb75c10d365f4bb0a3dd05937ebb3b09"
+      ],
+      "question": "s027r1",
+      "reply": "The NAFLD polygenic risk score used in the UK Biobank analysis was based on 5 single-nucleotide polymorphisms (rs738409, rs58542926, rs641738, rs1260326, and rs72613567) [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.4594856000039726,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00169725,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.459,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2118,
+          "output_tokens": 29,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "a208a07b286b8074dd4da326af29049e",
+        "617196dd822eca848f1e3455f9a11375",
+        "e728616d687182b36025e161838efa18",
+        "41871cd912f0368096ddc5d405d2c2ab",
+        "dcf4e4c3d7cdcfae22a57c405684d221"
+      ],
+      "question": "s030",
+      "reply": "In the rat model of chemically induced liver cancer, the rats received liquid fructose for 11 months [1][3][4][5]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        4
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 3.1794254000124056,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00183825,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 3.179,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2061,
+          "output_tokens": 78,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "67374bd8a7699af98a114c3d5673ed88",
+        "ffe4b4bc6f8bff62473cde9b4c0a76cf",
+        "a6c0402a180381733d6cb2f85525d795",
+        "d6360ce7920849495bd9a19e1382b1d8",
+        "16c809c0c44946b7c0cfde34752c042b"
+      ],
+      "question": "s032",
+      "reply": "Serum β-klotho (sKLB) alone reached an AUROC of 0.927 (with a sensitivity of 80% and a specificity of 87.9% at a cut-off value of 379.5 pg/mL) for diagnosing alcoholic liver disease (ALD) compared with healthy controls (HC) [1][4]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        2
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 3.4570632000104524,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0016845,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 3.457,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2096,
+          "output_tokens": 30,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "683123899951bb750147d1e13166bbd8",
+        "a8b78697238a8a205cb80c867f303871",
+        "9ff39e19093e9704a1aa6f1f1aa31121",
+        "0398b598cc13b64dfbc38b2ccfa43d9f",
+        "d05a616efb6c27931c966eb9a363a9bd"
+      ],
+      "question": "s033",
+      "reply": "The FDA-approved FASN inhibitor that could interrupt or block NAFLD-induced lipid metabolic reprogramming is **orlistat** [1][2]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [],
+      "class": "not_supported",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.3587135999987368,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00158925,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.359,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2069,
+          "output_tokens": 10,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": false,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "928fa4f9d646c1ff2923197ca75199e3",
+        "de876e70e73dab4e5acbb6716693bc6f",
+        "ac8491f025a2fc328be0c877f7f70dd1",
+        "c81fb7576cb04cf70e262ba9a35de804",
+        "6b10ddfa6c8f4f0a55e975277a36c5f9"
+      ],
+      "question": "s034",
+      "reply": "The provided research passages do not answer this question."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 4.0205777999944985,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.001353,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 4.021,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 1674,
+          "output_tokens": 26,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "69014ce8d56a278dcc5e45857f8f9441",
+        "78cac288195820d8d450c664f4c9ea59",
+        "805741e7316ca15b54e636ecaed5d028",
+        "de086aa7703ed430da116b9150ebb3e4",
+        "83261bb79d1032a30aace5821d55e13f"
+      ],
+      "question": "s035",
+      "reply": "For antigen retrieval on kidney cross-sections, heating was performed in sodium citrate buffer (pH 6.0) [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        2
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.7686181000026409,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.001887,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.769,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2101,
+          "output_tokens": 83,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "65e797e0d7a46b97c6e226230fab56f1",
+        "00e7bbd073030278e8ab0b8675542d2e",
+        "de6e734cd60bcc58988047c80d0bc761",
+        "8eff210306d16bbae65a6ef7f459cae3",
+        "50dd745dfd0cf6280ecab722611f8e97"
+      ],
+      "question": "s037",
+      "reply": "Alanine aminotransferase (ALT) fell significantly in patients treated with grape seed extract compared to controls ($P = 0.012$) [1][2]. In contrast, levels of aspartate aminotransferase (AST) and alkaline phosphatase (ALP) showed no statistically significant differences ($P = 0.760$ and $P = 0.977$, respectively) [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.6963121999870054,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.002424,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.696,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 3077,
+          "output_tokens": 31,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "d1a176ca748be7df162abb0dd03365b9",
+        "449f0fdff200b16ac3d78f1fe2daf056",
+        "dd69ae6d76d9855f1ee6ae25ecc4becb",
+        "f770c6eeac4985d46fb79c418b2a99d7",
+        "22a7657c9c489d92d03ed584a9316c6b"
+      ],
+      "question": "s038",
+      "reply": "The mean body mass recorded for mice in the MCD + CUMS group was 17.37 ± 1.94 g [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        4,
+        2
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 7.800169400026789,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0021075,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 7.8,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2410,
+          "output_tokens": 80,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "6b2aece2175613d256013eb78fa0acf9",
+        "d28c48a334d9eae4b04d120b8fb6672b",
+        "2968cb5cc491b1c69b14ae92b169721a",
+        "13a1aa394fa1c28508fc973443a25b70",
+        "0cdacc73f2331edf1035397d42d3b3bb"
+      ],
+      "question": "s041",
+      "reply": "Alanine aminotransferase (ALT) showed no independent association with Vi.PLUS viscosity values in patients with non-alcoholic fatty liver disease (NAFLD) (P = 0.151) [1][4]. Similarly, in a cited study by Popa et al. involving only patients with NAFLD, ALT also did not show an independent association with Vi.PLUS values [2]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 8.59707519999938,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0020505,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 8.597,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2559,
+          "output_tokens": 35,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "e0ee772882f624b4a11e09f915d9fab5",
+        "dd372c1528aaa05842945bdbc030a774",
+        "61c09236bb863cb818cb3a94f2636b2e",
+        "dd0f2f49f7cfad50cac1c7851ba9f809",
+        "0b1ef3a8093567644f9fc6b7cd901ee2"
+      ],
+      "question": "s044",
+      "reply": "In the OptiFiT cohort, 29% (38/131) of subjects had insulin-resistant NAFLD with normal insulin secretion [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 8.289094000007026,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00134175,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 8.289,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 1734,
+          "output_tokens": 11,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "55a7830c9bc2f0a378a49a2132ee2d36",
+        "f40333b9ee3d36d66f7c423bf1667a61",
+        "f7b7fbd59f544ddba23de336db74e3ee",
+        "b77067be352d5716202305f808044d50",
+        "d1a0c6909fad99c5d9887094dc7c6edb"
+      ],
+      "question": "s045",
+      "reply": "Blood was drawn via the jugular vein [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 2.835199199995259,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00178125,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 2.835,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2305,
+          "output_tokens": 14,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "76228aaaf80d25bc7a817cde9471b077",
+        "b8130500d50ef916eac462d045d176e7",
+        "3fd132aeed60094a1ca61ffbc3402ecf",
+        "9f1ea2db9e2e6baa932c44d4e793f182",
+        "7fc4342a714991cbc8bf1fc0cb5fbafd"
+      ],
+      "question": "s047",
+      "reply": "The Gamma GEE models used the \"identity\" link [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        3
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 4.503687699994771,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0019575,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 4.504,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2435,
+          "output_tokens": 35,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "a9bef9c999d862b620c7aee705635b78",
+        "45b38d57a7e79a8fb5beca621afa9ca2",
+        "bc5639496f1bb62ad9d72e6dcc7a1e6d",
+        "d57e25be8a292e657c1c261b1049c962",
+        "377a8a77a17b344f309b866476ae9222"
+      ],
+      "question": "s048",
+      "reply": "During the trial, 10.9% (7 out of 64) of the patients continued to receive statin therapy for hyperlipidemia [1][3]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.5599911000172142,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00176775,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.56,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2207,
+          "output_tokens": 30,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "91a988b5ddbdf8f5ac5aa11ebb6c2a21",
+        "6f4308298fb139d9b655ed357a429835",
+        "98c4a911d2346d8589351b69a6ae3cb3",
+        "2363778024f5aead8dbd723e096f3d63",
+        "a790521b92ad33dbe786e40a85aec037"
+      ],
+      "question": "s049",
+      "reply": "An adverse event could still count as treatment-emergent up to 30 days after the date of the last dose of study drug [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.4752111999841873,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0021825,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.475,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2735,
+          "output_tokens": 35,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "ee3d2152cf7089680b44c7758c741192",
+        "5e0550c13928f11175b0dc54f66f5e7b",
+        "fe5fab811af077114f5604f279738c88",
+        "528d46d3ecbd74424dca203f7ac4d3a0",
+        "3657895dde2fc63f0736594155a2495f"
+      ],
+      "question": "s052",
+      "reply": "The HepG2 cells were treated with a 1 mM free fatty acid (FFA) medium for 24 hours to induce hepatic steatosis before subsequent treatments [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.9493008999852464,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0017535,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.949,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2198,
+          "output_tokens": 28,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "87035185ff7fe45b7028f9bccc263374",
+        "829b7e0b64cf318ece511e111a2ad48f",
+        "0d4ac47a91575fa602dc6b5e27a164cf",
+        "e6d41bcbff31316a72341033ccde2997",
+        "928dd02c3a6cf3ec2004d2eb75290b2a"
+      ],
+      "question": "s053",
+      "reply": "The CD group increased their consumption of extra virgin olive oil (or olive oil), even though they were not encouraged to consume it [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.2936866000236478,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0019935,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.294,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2403,
+          "output_tokens": 51,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "75950b6ebdff0f49773b46e19e5ce4cd",
+        "158b5d635f64572e535d823dce86d5c3",
+        "07f4b88aa1b55b16607ad9e7641392ad",
+        "0b7ca20554ca01538a42a1255449b1aa",
+        "f32e9aaa8d3e2dd4c9330d0d79ad2770"
+      ],
+      "question": "s054",
+      "reply": "In a study conducted by Mottin et al. using liver biopsy as a reference in a cohort of morbidly obese patients, the sensitivity of ultrasound in detecting hepatic steatosis was 49% (with a specificity of 75%) [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.804011600004742,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00196125,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.804,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2450,
+          "output_tokens": 33,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "df4c652495118c635b7b39dc0fad86bf",
+        "56545de016ded01aea64c5fbcbdc49dd",
+        "988e427817eaa79e17c17282ef70880c",
+        "77c7ce374bf8b1ae655b1388602ed361",
+        "503c53ebecffa0f123f6b69947de9d30"
+      ],
+      "question": "s057",
+      "reply": "Applying mu-negative (MNG) metamaterial unit-cells miniaturized the overall size of the square loop antenna by more than 50% [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        2
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.429164100001799,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0018,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.429,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2255,
+          "output_tokens": 29,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "0dcf84999153b1d8df41803270b7f49d",
+        "3dc34213de8e2a8f6e38d98f084c8b48",
+        "4e4477b83c26b03a351b7473cae0fd7e",
+        "9de6148efbbe941ff0039f5bcd1c6ec2",
+        "662d6aa96b7cfe38e0adc55ab41aee42"
+      ],
+      "question": "s059",
+      "reply": "High-dose niacin is a lipolysis inhibitor that achieves a short-term reduction in plasma free fatty acids (FFA) [1][2]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 11.456947200000286,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00177075,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 11.457,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2256,
+          "output_tokens": 21,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "a83f6be3223ca1a54bb8b326daab15c7",
+        "6cf91bb79e4f02349e3c9ce7d8527496",
+        "869aae77e8399cb5bd8d537ef9031599",
+        "3946fa6acd40455057e27b04f008faf1",
+        "a0a3d7a6b5b88d952daf6b3013e69912"
+      ],
+      "question": "s062",
+      "reply": "Myrcludex B was originally developed for the treatment of hepatitis B and delta virus infections [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 9.164828900014982,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0019695,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 9.165,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2251,
+          "output_tokens": 75,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "2c30344dec02e8470155cc91d3b5cb41",
+        "ef98d7f60bcceb5484c0007d261fbc23",
+        "75617ec2857e01c73411a1225e3c6ca3",
+        "ef7af31de20b76c7fcbb9e3c9dcc65bd",
+        "5af7a58cd9e0efc6f59a11281490cd29"
+      ],
+      "question": "s063",
+      "reply": "The adipokine **leptin** could represent a connection between platelets, obesity, and MAFLD [1]. In these patients, leptin levels correlate with the degree of NAFLD, atherothrombotic events can be triggered in a platelet leptin receptor-dependent manner, and leptin induces adenosine diphosphate (ADP)-related platelet aggregation at clinically relevant levels [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.7042536999797449,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.001758,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.704,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2209,
+          "output_tokens": 27,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "acf2657e4f25d5f47b73d69420340988",
+        "ca3e49006ae3f52ceb60791f22a17266",
+        "3ae97ef5c43d091a9a39fe30e0b236d0",
+        "821198580d49e00cfbdaaaef6dd8aeaa",
+        "6c46a5d525c9a653a9d353e47ab81a92"
+      ],
+      "question": "s064",
+      "reply": "Low DACT2 expression and Wnt signaling dysregulation are observed in 58.84% of HCC cases [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        2
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 9.816601700003957,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0018465,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 9.817,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2297,
+          "output_tokens": 33,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "e83d07ecd0422671e1059e146e855a49",
+        "e5f18ee66940debc4db11ddd315c9a1e",
+        "4bb5c2d1aebe8a5eaac29cfe5e8aa5b0",
+        "356f6a0b5dd43caaff678196e20cf7ae",
+        "6426af9b8878f47a9dc19145ac9def3a"
+      ],
+      "question": "s066",
+      "reply": "Secondary bile acids interact with the **NLRP3 inflammasome** (NLR family pyrin domain containing 3 inflammasome) [1][2]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 2.3152844000142068,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00152175,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 2.315,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 1934,
+          "output_tokens": 19,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "82dde1e5798942d5f5c8a256d107b164",
+        "4b7f2d603262b930da2a43ca9fcb5314",
+        "ebc2ce145076a1d4e4dc6b709aba166a",
+        "0aa02d7bf75510b4427837319e6b0563",
+        "2e97631f488b6081cffafdd30a327164"
+      ],
+      "question": "s067",
+      "reply": "Even a small amount of exercise can be beneficial to prevent NAFLD in lean individuals [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        2,
+        3
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 8.849456500000088,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00202275,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 8.849,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2557,
+          "output_tokens": 28,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "82d70f7b84d893292efbf9b43aa600c8",
+        "94a7b7b8bf11d8b603990a632c10b9bd",
+        "65e0ffa85dc0d7d7208d131da4bcb373",
+        "449bc50eb12e795dad44040086edc60d",
+        "f45cd874216700872bde22a586068831"
+      ],
+      "question": "s069",
+      "reply": "SGLT2 in the proximal tubules is responsible for reabsorbing approximately 90% of filtered glucose [1][2][3]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 2.0940569000085816,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00201225,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 2.094,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2283,
+          "output_tokens": 80,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "69a3eeadf92631869a48b0ebe2f4764b",
+        "d803279790b2603b986658bc2189a822",
+        "12650d5d6d66474ad5f2be5d0f60ae28",
+        "078707632e276aae1bc5012423d3d0d8",
+        "30f9a58b8f8c3effc6ed1840d66571ba"
+      ],
+      "question": "s070",
+      "reply": "The upregulation of extracellular vesicle (EV) genes in alcoholic hepatitis (AH) versus chronic alcoholic steatohepatitis (ASH) livers suggests that the release of EVs is heightened in AH livers [1]. Because EVs serve as a mechanism of pro-inflammatory or pro-fibrogenic actions, this heightened release suggests expected roles for EVs in AH, particularly in neutrophilic infiltration and fibrogenesis [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 3.5035118000232615,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00138825,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 3.504,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 1826,
+          "output_tokens": 5,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "4e9b8c874275407b2a186a69f182e380",
+        "858290f202e9123d3caaecfcd74709d6",
+        "399eee49c2ddcc94c891c79765091957",
+        "1e267e0c7d1a33242266ecae35940722",
+        "02a85da9d03211664c2ad61ee37a7469"
+      ],
+      "question": "s072",
+      "reply": "Curcumin [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 3.3917717000003904,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0019545,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 3.392,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2386,
+          "output_tokens": 44,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "43a6391a08be67961b0b518140fb530b",
+        "c477e23e96b43595a6b7740567d405e1",
+        "d4f018b73afe2da70405984690e9f004",
+        "36a26ed47cdb4e6bae44cba777259a85",
+        "eb6176ad36acf19ff03a45fa32d19e94"
+      ],
+      "question": "s074",
+      "reply": "The Central Medical Journal has reported 73 cases of FNH (as well as two cases of FNH-like lesions) in children under 18 years of age since 1985 [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        2,
+        4
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 10.082275999971898,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00226275,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 10.082,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2437,
+          "output_tokens": 116,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "37a17e42e29bcec8a10f8cb5aa76dccb",
+        "1742f2d591be1c84c4e4b5000cae08bd",
+        "b7bcd00e9f4005194f84f80c454e3a5d",
+        "4d2438fbe2f424b0b3d1672d8120dbed",
+        "3af5128a86754affcde0b2c5ea1c33d9"
+      ],
+      "question": "s078",
+      "reply": "Heterogeneity of HbA1c changes across the DSME studies in African-American participants was high, with an $I^2$ of 92% ($\\chi^2 = 84.79, p < .001$) across 8 pooled studies ($n = 1630$) [1][2]. The authors note this high level of heterogeneity was also evidenced by wide confidence intervals [4] and may have resulted from substantial variations in intervention characteristics such as DSME settings, delivery methods, intensity, and contact hours [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 10.214152000000468,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0021105,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 10.214,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2654,
+          "output_tokens": 32,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "1363dfc78724b77c00a18c9a2f6b5f8b",
+        "4f3d65e074a146d427623f18808841cb",
+        "3e9d6602bd10c1e1597739010e7b5667",
+        "14b46fa6a5b800a953974909b3a15425",
+        "e8c26cfc32b0b10a6106d12abad0980e"
+      ],
+      "question": "s079",
+      "reply": "Park reported a 6-month incremental cost-effectiveness ratio (ICER) of £81.23 per extra unit of BMI loss [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        2,
+        5
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 10.097583299997495,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00206025,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 10.098,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2642,
+          "output_tokens": 21,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "2b54c60f0a27b25e4617724294078d6d",
+        "364c24bed237eebcfbee3431c5e2d99c",
+        "65ed05d9b040b0d08742d527445c2d38",
+        "9e29e3b1fa2f2013d0346219ba8d4faf",
+        "6dda43a8dd3363d6f6e7b610ef34e151"
+      ],
+      "question": "s080",
+      "reply": "Treatment effects were standardised to a reduction in systolic blood pressure of 5 mm Hg [2][5]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        2
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 11.233698800002458,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0019035,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 11.234,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2383,
+          "output_tokens": 31,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "1e4ba195d57c4b6f96783bdc1b983579",
+        "9ff56e305f4e02808274f6d6ed9d9b7c",
+        "ab356376425ac1f2ba5717d1a792e6ea",
+        "f6ef780881ee7332a101a93aac6be3a0",
+        "25591b573fca2530ba7903d087a77a75"
+      ],
+      "question": "s083",
+      "reply": "Prediction intervals could not be calculated because of the small number of eligible studies, which fell below the recommended minimum number needed for the analyses [1][2]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        2,
+        3
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 9.96160979999695,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00227475,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 9.962,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2298,
+          "output_tokens": 147,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "9ad7a231e2f6a70324002d4eada53f61",
+        "eec35085c609c4469e4cf0deff608837",
+        "d90d0dad9e42e46d42256ced85c4b0df",
+        "83c927b4e19820ec326e6f702195305c",
+        "d11732b59f9456f705b32caeef5e0bb5"
+      ],
+      "question": "s085",
+      "reply": "Based on a meta-analysis of 35 randomized controlled trials, internet-based interventions resulted in a weighted mean difference (WMD) in endpoint HbA1c of **–0.426%** (95% CI –0.540 to –0.312; *P* < .001) compared with usual care [1][2]. \n\nWhen the trim-and-fill method was applied to account for publication bias, the pooled analysis showed a WMD of **–0.332%** (95% CI –0.456 to –0.209; *P* < .001) [3]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 9.23613349997322,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00183975,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 9.236,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2233,
+          "output_tokens": 44,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "8f756f2986bf7a586ca09322fc7ffe4a",
+        "152ab33656aa323c56be308433beda31",
+        "673f4f848c8a30e08532d539201b0377",
+        "a721b3ae936589eb5e7afa85ad10e2e8",
+        "f33f93ac48c62a38ed4d5ba27a5b06f3"
+      ],
+      "question": "s086",
+      "reply": "Most of the analyzed studies administered mulberry twig alkaloids (MTAs) at a starting daily dosage of 50 mg/day (for 4 weeks, followed by 100 mg/day) [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 9.039603199984413,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00204075,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 9.04,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2451,
+          "output_tokens": 54,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "7625b578b85943306bcb7d857ecf5fda",
+        "c2bfec6f297d95337b230a97b1f7b023",
+        "c43de1a8309ac2991a47f38751ebbb72",
+        "050de3a24699995e683266a0a4952aa2",
+        "e5682f7f9e06d31041399ee2bd5baee4"
+      ],
+      "question": "s087",
+      "reply": "The development of hydroxy substituted acetophenones as pharmaceutical products is hampered by their poor solubility and oral bioavailability [1]. These drawbacks are attributed to the unprotected hydroxyl group, which is also susceptible to intestinal and/or hepatic conjugation via glucuronidation or sulfation [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        4
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 10.594266300002346,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.002112,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 10.594,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2311,
+          "output_tokens": 101,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "6f895b1d171db375564b2c6b472fad71",
+        "88c07d779f390fe392d9cd7cab4fef0b",
+        "70d712e57477c2c32af77e32b4e01d7d",
+        "fd047c4df3901354b3f7bbca42887256",
+        "0295ad942a7773a27b6519daaf596ec1"
+      ],
+      "question": "s089",
+      "reply": "At an urban Ugandan diabetes clinic, **93%** (1,690 out of 1,818) of patients with type 2 diabetes were lost to follow-up over a 13-year period (July 2003 to September 2016), representing a rate of 34.9 patients per 100 person-years (95% CI: 33.2–36.6) [4]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        3
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 9.29889429998002,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00186525,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 9.299,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2292,
+          "output_tokens": 39,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "fa00b1f00510f4ea0562c5ea2219ece0",
+        "4fe4ac9640e914192769dcd012c22ebe",
+        "e2dd8e59f1852fc74aab488bdb7f1385",
+        "ff2c38ddda3492551e0545c9711404af",
+        "0d43df1e74b012eb0be59a89a3ba2746"
+      ],
+      "question": "s090",
+      "reply": "The correlation coefficient linking oral health care behavior scores to oral health care knowledge scores was **r = 0.687** (p < 0.001) [3]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.76875079999445,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.001914,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.769,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2422,
+          "output_tokens": 26,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "adfd64548499a1b1c14af15bfe0411d0",
+        "e352e5ec224637f559c7ba8e757a205c",
+        "bf19de05fd057aae3190094a40d1ffaa",
+        "ff6dba23c12c6d0e4c383cc050720d96",
+        "cb31bbb7b495229868875c80b7cfc3e7"
+      ],
+      "question": "s092",
+      "reply": "In the study by Chang et al., 68% of patients with proliferative diabetic retinopathy showed capillary tortuosity [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.506599600019399,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0019575,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.507,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2510,
+          "output_tokens": 20,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "96d6d32c5930d996006a02f594591688",
+        "fd4a469cda53a9cb5cd16b6aeddca6e5",
+        "e8bbf95847cb68f1649fa293c683f14f",
+        "7f87d6ae19218c47636970947f02721a",
+        "a91f1a6d79209a07b40833187c13ce92"
+      ],
+      "question": "s096",
+      "reply": "The sensitivity and specificity of the MMAS adherence scale are more than 70% [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 4.0872311999846715,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00179775,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 4.087,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2017,
+          "output_tokens": 76,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "10e333a67240208e4737600339d8698a",
+        "4370c05c5f1da317984e23ef57757599",
+        "285c415515df3f3d2fc8af806eb28b60",
+        "8dd19127675008dd587351c7ba82cc03",
+        "9ffcc3f92b3dfb742a35cf2c74e79291"
+      ],
+      "question": "s097",
+      "reply": "In patients with type 2 diabetes at target HbA1c (HbA1c ≤ 7%), HbA1cTIR (OR, 0.008; IQR: 0.001, 0.08; r < 0.001) was an independent risk factor for the number of involved vessels [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        2
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 3.518123199988622,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00227325,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 3.518,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2631,
+          "output_tokens": 80,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "a5523ee9e8bf62dbfb38ea08b46b28f4",
+        "d2c22160408e036f71016cd8d672a401",
+        "833ef54afc87ca66c2ae845e7b0a2626",
+        "f123967c1fdeb042cd18f56755f9c74a",
+        "4124ece21deb3841960f39581dbed998"
+      ],
+      "question": "s100",
+      "reply": "A deficit-accumulation frailty index quantifies the burden of age-related, clinically detectable health deficits and has been proposed as a measure of vulnerability and aging [1]. It is calculated as the proportion of health deficits present (with higher scores indicating greater frailty) and has been shown to estimate death, disability, healthcare costs, and poor outcomes following acute illnesses and stressful treatments [1][2]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.8385618999891449,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0022635,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.839,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2473,
+          "output_tokens": 109,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "84601c261b186e93897060a8de0ea715",
+        "f4b1ba897574991e1c30b2bfd094be14",
+        "85db24636684e158896034d629e2c555",
+        "5a8c667087661ce93edbd38a09aba247",
+        "7b56ef2295f41082d93ff28de9dd0f15"
+      ],
+      "question": "s103",
+      "reply": "A **family history of diabetes** was identified as a protective factor against depressive symptoms in patients with type 2 diabetes (OR 0.49; 95% CI: 0.26–0.90; P = 0.022) [1][2][3]. Patients with a family history of diabetes had a lower prevalence of depression symptoms compared to those without it (24.2% vs. 43.2%, P < 0.001) [4]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        2
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 2.257571399997687,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0021675,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 2.258,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2500,
+          "output_tokens": 78,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "f4aaa90202b52101dea854294987700c",
+        "670aa3155a254afb0f1f4fc4379577fc",
+        "587032eec0340dbc4e0f980a1c415cf4",
+        "d4aca3312a4e7a266fefc33b7d0a7ad6",
+        "e14d3b7631a517f868dcf4db1686c51e"
+      ],
+      "question": "s104",
+      "reply": "In a meta-analysis of 11 prospective studies (N = 210,819), individuals with the highest quartile intake of sugar-sweetened beverages (1–2 servings per day) had a **26% greater risk** of developing type 2 diabetes compared to those with the lowest quartile intake (none or <1 serving per month) [2]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.6662133000208996,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.001662,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.666,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2126,
+          "output_tokens": 18,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "03bad4be011dcef9ec8c42db973bbefd",
+        "9b2f03b9543518ddb6b01a5485702e2b",
+        "5613bb57c04c08294ca50f085748955f",
+        "de8763149ea975236a5e87192523e403",
+        "b8bab42ee188a84f7fae5ea8bf5170fa"
+      ],
+      "question": "s105",
+      "reply": "The \"bihormonal theory\" was proposed by Unger et al. [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.6731467999925371,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00216375,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.673,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2690,
+          "output_tokens": 39,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "321f23cb80c74c8ae50291b1d5322085",
+        "6198af38a47d3e31ada4e19d3311b0d1",
+        "02dbda47a80e99b9f826ffd13f9822c0",
+        "2f23de37f47174d20b33d748a4267a4c",
+        "3a7dbcbac47e94346aa4491bf78f1790"
+      ],
+      "question": "s107",
+      "reply": "The two populations that observed the best replication for TMEM154 (rs6813195) with type 2 diabetes are American Indians and the Danish population [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 10.013871700008167,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00220125,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 10.014,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2775,
+          "output_tokens": 32,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "246017410a0d37a74e1db2f01dad0486",
+        "d926e84bef7c16c3b560d0babe017e46",
+        "03d5af4870e6d8c1182c36d9fe6d3e2f",
+        "ae8b43ea6ef3b79d53af386a982ec233",
+        "f527b66b6844d1254a89e5e150d319af"
+      ],
+      "question": "s109",
+      "reply": "The Cronbach’s alpha for the total PACIC scale in the sample of adult patients with type 2 diabetes was 0.94 [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        2,
+        3
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 9.766913300001761,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0016965,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 9.767,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 1912,
+          "output_tokens": 70,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "b5ded7c49c16990a575f9c466d6350bd",
+        "69a0a695a4d7eb4165593cc5ed91728a",
+        "9152b5c1e1398db10a2c08965173768e",
+        "7cb88d3c58aefd5a6a5b5223f0674a50",
+        "50ecf275ca0891530fb5946c7219a134"
+      ],
+      "question": "s110",
+      "reply": "The arterial stiffness index shown for the first time to independently predict L1–L4 TBS in patients with type 2 diabetes is **baPWV** (brachial-ankle pulse wave velocity) [1][2][3]. It was identified as an independent risk factor negatively correlated with L1–L4 TBS [2][3]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.5098347999737598,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00174975,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.51,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2148,
+          "output_tokens": 37,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "5af8069557b2be01378d4c896fde47c8",
+        "916fcfea7b049894b85f3bb0afc792da",
+        "d58c5af13c779498882010e825cd9cb7",
+        "bb59d601c15351ef1ea5c081ae34239f",
+        "6cc197705aaa9734e84f4dd5d0652307"
+      ],
+      "question": "s111",
+      "reply": "In general, psoriasis affects around 2–3% of the population in Western countries, with higher rates reported in certain populations such as those in Scandinavia and the Caucasus region [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 2.5778817999816965,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00152925,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 2.578,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 1874,
+          "output_tokens": 33,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "a34696f5e44454899fd6594c5e095b8a",
+        "f4be01179803445ca113ac417b8a18cf",
+        "ba9a6374f460b8647a81e121e4a33ce3",
+        "33be3391f5f96ded4b01e8a86ac7fda4",
+        "3caa1a95c4a0513247c03e345d0e0214"
+      ],
+      "question": "s112",
+      "reply": "The **Concordance Correlation Coefficient (CCC)** is the statistic bounded between 0 and 1 that measured the concordance between predicted and measured REE [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        2
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.8971211000171024,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00194925,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.897,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2289,
+          "output_tokens": 62,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "d18d4edbdfdb8ca8c649bbc369701574",
+        "d083e2dbf0f7900571ee8b4c40be74ac",
+        "b95fe5223de34466c3624b3ac319acae",
+        "3c647d1095ecaa160ff392acb5141f19",
+        "52fefc98192bf7bcceb6fa566919c4fd"
+      ],
+      "question": "s113",
+      "reply": "In the initial time-to-onset follow-up analysis, **123 cases** of type 2 diabetes (T2D) and 721 controls were included [1]. In the independent validation cohort, there were **6 follow-up cases** for T2D [2]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 2.077818000019761,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00231525,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 2.078,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2527,
+          "output_tokens": 112,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "b8a7c7c5d373dff0e9daabaca1c498df",
+        "1af5290641d347214fc754b0ef2508f1",
+        "f0f6c4f6afb56ede81ebcab684e0b730",
+        "4281a9e1b5b19fa9acf026b8e563d262",
+        "7c6c32bca1d556518ac801039cf23573"
+      ],
+      "question": "s115",
+      "reply": "The **AA/TT** combined genotype of the *GLIS3* rs7034200C/A and *ADRB3* rs4994T/C polymorphisms was associated with an elevated risk of gestational diabetes mellitus (GDM) compared to the CC/TT reference genotype (OR = 1.708, 95% CI: 1.191–2.450; P = 0.004) [1][2][3][4][5]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.932039999985136,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.001944,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.932,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2347,
+          "output_tokens": 49,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "a14ad4321578b490cc4a1f9c7472461c",
+        "56ea176ac19b27d4c2f13c6332807cd8",
+        "0b4c0b0ecb4d57086847b67da7731d8f",
+        "f50f07ba5cff7ede2e94d6d4b229e155",
+        "5d9815faebfe08b4b118054536384646"
+      ],
+      "question": "s117",
+      "reply": "Even though body mass index (BMI) is positively associated with bone mineral density (BMD), the risk of fracture is not reduced as BMI increases [1]. Instead, more recent findings associate abdominal obesity with an increased risk of fractures [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 2.336686599999666,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00197475,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 2.337,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2443,
+          "output_tokens": 38,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "977cf47ad5db04685e081c50c3ccb680",
+        "0e3101fe63ac9e1b0084a01fe7660155",
+        "5770c825fb4e118810fdef71be1fc4d3",
+        "50797f658d775f7831639be67f1d344c",
+        "5a5b913d2295dee0ba0bef11fa802cc0"
+      ],
+      "question": "s118",
+      "reply": "Dietary modification aimed at reducing total energy and fat intake is an effective strategy for preventing type 2 diabetes mellitus (T2DM) and has superior outcomes compared to pharmacological interventions [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.6748005999834277,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0015735,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.675,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2008,
+          "output_tokens": 18,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "8a7d3188bd8c5fc58e7f983a85b5531a",
+        "fa1f16e1cbb98604cc1b092a1da714c3",
+        "50081889ef4915e8c9d1c7ce696a900e",
+        "831d3027947dd3dd4921fd730b0eafb5",
+        "8f5dea7c0f2e6a96be41aa757bd3150f"
+      ],
+      "question": "s120",
+      "reply": "During the control session, participants remained seated for 6 minutes at each station [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 6.112226900004316,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00177825,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 6.112,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2266,
+          "output_tokens": 21,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "365828de9b0f2c2f6c5613993912d3a7",
+        "49e0263afb199ab43e866f1b0c1a9dcd",
+        "1f2670b2631d3a9d8b56ea9b208da660",
+        "d98b8c6152f6bf3bff0904af6de5b747",
+        "ef7af31de20b76c7fcbb9e3c9dcc65bd"
+      ],
+      "question": "s121",
+      "reply": "Primary subcutaneous adipose tissue (SAT) has been shown to generate megakaryocytes and platelets [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        2
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 7.989752499997849,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.002235,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 7.99,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2870,
+          "output_tokens": 22,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "94e8d37e5b8bbc68744930c4f3ce9c58",
+        "37d2736f7ca15d0004c947a91dd76ff6",
+        "f26fc54610d66fbfa230076156741c0c",
+        "dafc712ea9de742ceaf1b2bde5530607",
+        "dacdc0f909f3bf04f8b77ba9da81943f"
+      ],
+      "question": "s122",
+      "reply": "Daily steps declined at each measurement period for **Group C** (the control group) [1][2]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 4.312051999993855,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00180375,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 4.312,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2315,
+          "output_tokens": 18,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "1642cc40e6f17cbf8a53c5111ce415e7",
+        "4743b2ee696413d1ddd4d737efbf77f2",
+        "c1ed399628073ee4bdd212fd15e5519f",
+        "87d0883b53b5d4b117990f866a88b999",
+        "159b18436c1d2d0c7859552ef324f34b"
+      ],
+      "question": "s124",
+      "reply": "Participants were excluded if their monthly attendance rate was less than 70% [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        2
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 2.2378335000248626,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00220425,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 2.238,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2584,
+          "output_tokens": 71,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "f3966cdd4935b0e27a5f3e9cf498e78b",
+        "7a83ba1c4c6371e93575fa83e4238d48",
+        "96df057ddbefcdb27b2c2bdb52d37e6d",
+        "5e9a324d9a5d760debfc58a0e9ed4548",
+        "ff785384b6aa4fd667a61c5bb2a99869"
+      ],
+      "question": "s126",
+      "reply": "In patients treated with 20 mg once-weekly taspoglutide, 72% attained the American Diabetes Association and European Association for the Study of Diabetes target HbA1c of < 7.0% after 8 weeks of treatment (from a baseline of 7.8–8.0%) [1][2]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.5833425000018906,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00163725,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.583,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2043,
+          "output_tokens": 28,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "e3f6027797786b62f63e768de4c1151f",
+        "34b0d56487085f0ff5c3e446b7a35f41",
+        "aa688d7594c0aeaac4620f4d4ea28bae",
+        "7eca9b9c8f76349d1fd2a2b17df0572a",
+        "64a379f66a6e5029059a6eaa0f612a63"
+      ],
+      "question": "s129",
+      "reply": "The suppressibility of glucagon secretion is most often studied during a 75 g oral glucose tolerance test (OGTT) [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 2.3606503999908455,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0018885,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 2.361,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2373,
+          "output_tokens": 29,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "04cc6920772dc9dca72090f648648f83",
+        "acd994dfd5bcd080aa946dc93d897a36",
+        "ee9d66999a83c49949b8e1d4c6785681",
+        "dd986c460bad80670bc830e55011feba",
+        "78cee3ebae0939dabd48544f81277139"
+      ],
+      "question": "s131",
+      "reply": "Review Manager 5.3 statistical software was used to analyze the different genetic models of the TLR4 Asp299Gly loci [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        2
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 3.235898199985968,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00173325,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 3.236,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2106,
+          "output_tokens": 41,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "3457542a581ce92c8258f8cc42e3301e",
+        "b4b849389fff93975df222cc3364ca4d",
+        "2ed9ed26dca9fa402891ace4bb71d12b",
+        "4c1e4613473433b8d3618b6178231b92",
+        "f94fcc6a2960cc1899b4c7191bb7ec15"
+      ],
+      "question": "s137r1",
+      "reply": "According to Krammer et al., semaglutide enhanced contractile function in human cardiomyocytes through the inhibition of late sodium current and a reduction in sarcoplasmic reticulum (SR) calcium leaks [1][2]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1,
+        2
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 3.039927000005264,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.001917,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 3.04,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2341,
+          "output_tokens": 43,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "bd26366b879b8fc16fea28870eba4091",
+        "e8a3a64b1368f023dde9022a07ec79e8",
+        "643895a979612f508cff03c6207410cb",
+        "a797bceee8f6a422cd29fc41c78dc9dc",
+        "61769702597b160f28415154bf67b5fd"
+      ],
+      "question": "s138",
+      "reply": "In parenchymal cells, the specific chaperone that stabilizes the LPL–LMF1 complex is Sel-1 suppressor of Lin-12-Like 1 (SEL1L) [1][2]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 9.473047200008295,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00184875,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 9.473,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2240,
+          "output_tokens": 45,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "165aac5c76e66571e3ec4bb7f06e4f3b",
+        "bc153d867cd30d2025ac03ff87a018ee",
+        "486e78f7529cea68af1b5f177c0004fe",
+        "68bf870710abf9267f0df755b163b90f",
+        "a357b00f88d70a0d477340df383a3167"
+      ],
+      "question": "s139",
+      "reply": "In patients with well-controlled T2DM, consuming one whole egg per day for breakfast for 5 weeks significantly reduced AST (aspartate aminotransferase) and TNFα compared to an oatmeal-based breakfast [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 12.474803499993868,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00166125,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 12.475,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2100,
+          "output_tokens": 23,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "ec47f6313168676ffb0ffba45472dae7",
+        "b2761ef4b41e7951c9bdbcc4d8d3dbad",
+        "2b085fc82a3615a79eafc8d983f838fc",
+        "df19f33d061ce9c298f0988780b0effe",
+        "3ceced0de00ac46ab04265a573b72dae"
+      ],
+      "question": "s140",
+      "reply": "Treatment of diabetic gastroparesis should be targeted primarily at the relief of specific, bothersome symptoms [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 8.758204600017052,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00174975,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 8.758,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2138,
+          "output_tokens": 39,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "b24657ed0891a427e8a1379b1a676c16",
+        "408f57fb811ee0e28ec7d0f093e3ae30",
+        "3bad4ad91159a7149091f72332a0ff53",
+        "c0693a76be0b287edf03f4f4757bc1ba",
+        "96fd3f17d00e02188a8bd64a5c4a57b2"
+      ],
+      "question": "s141",
+      "reply": "In the study by Craft et al., chronic administration of intranasal insulin for 4 months was evaluated in 104 patients with MCI or mild to moderate Alzheimer's disease [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.5469796999823302,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0022095,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.547,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2786,
+          "output_tokens": 32,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "b032b43329d07bad361153f31446e6b7",
+        "bbbc5fd9075e98c08f570e688d2ca29a",
+        "a41003aa47a7d9ba91dde3468a7ad7ce",
+        "370b70bd8ea7a474304f52fb2b228281",
+        "997c5168387a9b1621946aad4b479fdb"
+      ],
+      "question": "s143",
+      "reply": "Participants showed significantly greater reductions in fasting insulin above a HOMA-IR cut-off of >2.93 (the highest tertile) [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 10.290338699996937,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00173025,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 10.29,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2162,
+          "output_tokens": 29,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "7426f57bf51b51a9c00bbe12eec3d6ff",
+        "ca03c9b745d8c9d5847d6f6a476f58d9",
+        "07a946103d2c3d82c8bd456d09889907",
+        "7b90227427f8f45d1e959d1a6711718a",
+        "c49e8f800dffad8a5e2461c8658cfef1"
+      ],
+      "question": "s144",
+      "reply": "The mature RNA-induced silencing complex (RISC) represses gene expression by binding to the 3’-UTR of target mRNAs [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 9.555838500004029,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00186225,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 9.556,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2278,
+          "output_tokens": 41,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "6e3a17405c61858299a8ec41b0f7e479",
+        "34428c000a1212abcff3c396e9aebf2a",
+        "754b3ef9f3dfa0567ed25ed076aa426e",
+        "6a17f871b52b622a092c115632ec01ac",
+        "7b3bb62fbc1c6b50640874690a0cd96f"
+      ],
+      "question": "s146",
+      "reply": "In cultured adipocytes, cyanidin-3-O-glucoside (C3G) prevented palmitic acid-induced insulin resistance at a concentration of 5–10 µM [1]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        2
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 10.599514100002125,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.0016095,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 10.6,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 2046,
+          "output_tokens": 20,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "687261e9fdc10603c9e680d84924de33",
+        "e660e4836620cac3ffaf30307223d6f7",
+        "51c96f30eff3a911059ab8698ef4080d",
+        "f9d3ed777839e02d92eb09e0e58e857c",
+        "2aa0411f217254598e8afc973c8afd19"
+      ],
+      "question": "s147",
+      "reply": "Based on the provided research, the formula for JGSQW consists of eight medicines [2]."
+    },
+    {
+      "calls_sent": 1,
+      "cited": [
+        1
+      ],
+      "class": "answer",
+      "generation": {
+        "attempts": [
+          {
+            "elapsed_s": 1.6164267999993172,
+            "kind": "",
+            "model": "gemini-3.8-flash",
+            "outcome": "served",
+            "provider": "vertex",
+            "reason": ""
+          }
+        ],
+        "cost_usd": 0.00146775,
+        "fell_back": false,
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "reported_model": "gemini-3.8-flash",
+        "seconds": 1.616,
+        "settings": {
+          "location": "global",
+          "max_retries": 1,
+          "temperature": 1.0,
+          "thinking_level": "low",
+          "timeout": 60.0
+        },
+        "usage": {
+          "input_tokens": 1867,
+          "output_tokens": 18,
+          "thinking_tokens": 0
+        }
+      },
+      "gold_in_passages": true,
+      "invalid_citations": [],
+      "kind_of_row": "answer",
+      "passages": [
+        "93a41a317faefa9e1f49253e96794740",
+        "3d9a424536f0d3438abc8aedc71e66be",
+        "439be1234332d6486f9545233d20631f",
+        "9adc345bd8d138bcbac71ae9b54afb5c",
+        "154d3c5fdb31189f69b50c55d9751181"
+      ],
+      "question": "s148",
+      "reply": "The minimum sample size calculated for the study before being doubled was 34 [1]."
+    }
+  ],
+  "setup": "hybrid+medcpt-cross",
+  "summary": {
+    "answered": 85,
+    "classes": {
+      "answer": 83,
+      "did_not_follow": 0,
+      "fixed_sentence_with_extra": 0,
+      "invalid_citation": 0,
+      "not_supported": 2,
+      "uncited": 0
+    },
+    "cost_usd": {
+      "median": 0.001887,
+      "p95": 0.002263,
+      "total": 0.160359,
+      "unpriced_answers": 0
+    },
+    "questions_with_a_correct_passage_handed_on": 83,
+    "refused_despite_a_correct_passage": 0,
+    "refused_without_a_correct_passage": 2,
+    "seconds": {
+      "median": 2.835,
+      "p95": 10.594
+    },
+    "tokens": {
+      "input_tokens": 195237,
+      "output_tokens": 3715,
+      "thinking_tokens": 0
+    }
+  },
+  "what": "answers to every main question from the chosen setup's five passages, hosted model only"
+}

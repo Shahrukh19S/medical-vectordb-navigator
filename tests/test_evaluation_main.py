@@ -82,6 +82,16 @@ def test_no_paid_command_sends_anything_without_spend(argv, capsys):
     assert "Nothing sent: add --spend" in capsys.readouterr().out
 
 
+def test_the_answer_preview_never_calls_its_estimate_a_dollar_stop(capsys):
+    # The answer run is bounded by its call cap alone (no dollar check exists on its path), so its preview must not
+    # print a "dollar stop"; the grading run's stop IS checked before every send, so its preview keeps the word.
+    assert m.main(["answer"]) == 0
+    answer_text = capsys.readouterr().out
+    assert "dollar stop" not in answer_text and "the only bound" in answer_text and "not a stop" in answer_text
+    assert m.main(["grade"]) == 0
+    assert "dollar stop $16.00" in capsys.readouterr().out
+
+
 def test_blind_labels_are_refused_once_a_judge_run_has_started(capsys, monkeypatch):
     collected = []
     monkeypatch.setattr(m, "saved_items", lambda root=None: [])
@@ -202,6 +212,20 @@ def test_the_summary_reports_code_decided_recall_and_keeps_refusals_apart():
     assert summary["context_recall"]["decided_by_code"] == 1 and summary["correctness"]["counts"]["yes"] == 1
     refused = m.summary(*records(reply_class="not_supported", gold_in=False))
     assert refused["refusals"] == {"count": 1, "right": 1, "needs_review": ["s001"]}
+    # A refusal is scored on none of the four metrics, context recall included: the judge's "yes" on it decides only
+    # that the refusal needs review, never a recall count.
+    recall = refused["context_recall"]
+    assert recall["n"] == 0 and recall["decided_by_code"] == 0 and recall["decided_by_judge"] == 0
+
+
+def test_the_summary_reports_the_number_check_beside_the_judge():
+    assert m.summary(*records())["number_check"] is None  # no key and chunks: not computed
+    agrees = m.summary(*records(), key=KEY, chunks=CHUNKS)["number_check"]
+    assert agrees == {"answers_with_a_number": 1, "number_stated": 1, "differs_from_judge": []}
+    wrong_number = m.summary(*records(reply="They enrolled 35 [1]."), key=KEY, chunks=CHUNKS)["number_check"]
+    assert wrong_number == {"answers_with_a_number": 1, "number_stated": 0, "differs_from_judge": ["s001"]}
+    refused = m.summary(*records(reply_class="not_supported", gold_in=False), key=KEY, chunks=CHUNKS)
+    assert refused["number_check"]["answers_with_a_number"] == 0  # refusals are left out here too
 
 
 def blank(item_id: str) -> Grading:

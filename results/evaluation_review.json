@@ -1,0 +1,149 @@
+{
+  "agreement": {
+    "correctness": {
+      "agree": 8,
+      "outcome": "pass",
+      "random_agree": 5,
+      "random_reviewed": 5,
+      "reviewed": 9
+    },
+    "faithfulness": {
+      "agree": 8,
+      "outcome": "pass",
+      "random_agree": 5,
+      "random_reviewed": 5,
+      "reviewed": 9
+    },
+    "refusals": {
+      "agree_with_code": 2,
+      "reviewed": 2
+    }
+  },
+  "flag_counts": {
+    "recall_only": 0,
+    "reviewable": 6
+  },
+  "marks": [
+    {
+      "at": "2026-12-07T16:01:08+00:00",
+      "correct_fact": "yes",
+      "notes": "",
+      "question": "s110",
+      "refusal_row": false,
+      "unsupported": "no"
+    },
+    {
+      "at": "2026-12-07T16:03:23+00:00",
+      "correct_fact": "yes",
+      "notes": "",
+      "question": "s109",
+      "refusal_row": false,
+      "unsupported": "no"
+    },
+    {
+      "at": "2026-12-07T16:09:47+00:00",
+      "notes": "",
+      "question": "s004",
+      "refusal_right": "yes",
+      "refusal_row": true
+    },
+    {
+      "at": "2026-12-07T16:12:13+00:00",
+      "correct_fact": "yes",
+      "notes": "",
+      "question": "s140",
+      "refusal_row": false,
+      "unsupported": "no"
+    },
+    {
+      "at": "2026-12-07T16:18:45+00:00",
+      "notes": "",
+      "question": "s034",
+      "refusal_right": "yes",
+      "refusal_row": true
+    },
+    {
+      "at": "2026-12-07T16:20:44+00:00",
+      "correct_fact": "yes",
+      "notes": "",
+      "question": "s027r1",
+      "refusal_row": false,
+      "unsupported": "no"
+    },
+    {
+      "at": "2026-12-07T16:23:58+00:00",
+      "correct_fact": "yes",
+      "notes": "",
+      "question": "s126",
+      "refusal_row": false,
+      "unsupported": "no"
+    },
+    {
+      "at": "2026-12-07T16:26:16+00:00",
+      "correct_fact": "yes",
+      "notes": "",
+      "question": "s089",
+      "refusal_row": false,
+      "unsupported": "no"
+    },
+    {
+      "at": "2026-12-07T16:28:04+00:00",
+      "correct_fact": "yes",
+      "notes": "",
+      "question": "s047",
+      "refusal_row": false,
+      "unsupported": "no"
+    },
+    {
+      "at": "2026-12-07T16:37:50+00:00",
+      "changes": [
+        {
+          "at": "2026-12-07T19:38:53+00:00",
+          "field": "correct_fact",
+          "from": "yes",
+          "reason": "after the second read: the answer names female but ends by saying the passages do not settle which sex had higher odds, so it does not commit to its own answer and the passages also contradicts this",
+          "to": "partly"
+        }
+      ],
+      "correct_fact": "partly",
+      "notes": "The ANSWER TO MARK says this explicitly \"The passages do not provide further comparative data or explanation regarding which sex had higher odds.\" although after reading all passages i feel that the passages have provided enough data to answer the given question fully including comparative data or explanations given all 5 passages so explicitly saying this wasn't needed i think(note: not looked up externally)",
+      "question": "s007",
+      "refusal_row": false,
+      "unsupported": "no"
+    },
+    {
+      "at": "2026-12-07T16:41:09+00:00",
+      "correct_fact": "yes",
+      "notes": "",
+      "question": "s129",
+      "refusal_row": false,
+      "unsupported": "no"
+    }
+  ],
+  "random_items": [
+    "s027r1",
+    "s047",
+    "s109",
+    "s126",
+    "s140"
+  ],
+  "selected": [
+    "s034",
+    "s109",
+    "s007",
+    "s140",
+    "s110",
+    "s047",
+    "s129",
+    "s027r1",
+    "s089",
+    "s126",
+    "s004"
+  ],
+  "sizes": {
+    "fine_reviewed": 5,
+    "flagged": 6,
+    "flagged_reviewed": 6
+  },
+  "what": "a person's review of the locked judge on the main grading, chosen and shown by fixed seeded rules"
+}

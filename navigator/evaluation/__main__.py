@@ -1,7 +1,8 @@
 """Command line for the evaluation: `python -m navigator.evaluation <command>`.
 
 Every command that spends money refuses to send anything unless `--spend` is given: without it, it prints its cap,
-its dollar stop and what it would do, then exits. Every paid run keeps its progress and a ledger of every send in
+its dollar stop (or, for the answer run, which is bounded by its call cap only, its estimate) and what it would do,
+then exits. Every paid run keeps its progress and a ledger of every send in
 the git-ignored `data/evaluation/` folder, so a restart continues where it stopped and never resets a cap; each
 committed record is written once, at the end, and refused if it holds framing words.
 
@@ -147,9 +148,17 @@ def judge_run_started() -> bool:
     return any(files(name)[0].exists() for name in ("prompt_check", "audition", "audition_effort_high"))
 
 
-def preview(what: str, cap: int, stop: float) -> int:
-    """What a paid command would do, printed instead of running it (no `--spend`)."""
-    print(f"{what}\nCall cap {cap}, dollar stop ${stop:.2f}. Nothing sent: add --spend to run it.")
+def preview(what: str, cap: int, stop: float, stop_enforced: bool = True) -> int:
+    """What a paid command would do, printed instead of running it (no `--spend`).
+
+    `stop_enforced` is False for a run whose only bound is its call cap (the answer run): the dollar figure is then
+    an estimate's top, and the preview says so rather than calling it a stop the code does not check.
+    """
+    if stop_enforced:
+        limits = f"Call cap {cap}, dollar stop ${stop:.2f}."
+    else:
+        limits = f"Call cap {cap} (the only bound); estimate up to ${stop:.2f}, not a stop."
+    print(f"{what}\n{limits} Nothing sent: add --spend to run it.")
     return 0
 
 
@@ -357,8 +366,18 @@ def per_answer(grades_record: dict) -> dict[str, list[judge.Grading]]:
     return result
 
 
-def summary(answers_record: dict, grades_record: dict) -> dict:
-    """The reported numbers: four metrics with intervals, refusals apart, code-decided recall, noise."""
+def summary(
+    answers_record: dict,
+    grades_record: dict,
+    key: dict[str, dict] | None = None,
+    chunks: dict[str, dict] | None = None,
+) -> dict:
+    """The reported numbers: four metrics with intervals, refusals apart, code-decided recall, noise.
+
+    Refusals are counted in their own class and scored on none of the four metrics, context recall included (the
+    judge's recall grade on a refusal is still read, but only to decide whether that refusal needs a person's check).
+    With the key and the frozen chunks, the code's number check is reported beside the judge's correctness.
+    """
     rows = {r["question"]: r for r in answers_record["rows"]}
     graded = per_answer(grades_record)
     scores = {q: metrics.score_answer(g) for q, g in graded.items()}
@@ -367,9 +386,7 @@ def summary(answers_record: dict, grades_record: dict) -> dict:
     faith = {q: scores[q]["faithfulness"].value for q in answered if scores[q]["faithfulness"].value is not None}
     correct = [scores[q]["correctness"].value for q in answered if scores[q]["correctness"].value is not None]
     relevant = [scores[q]["relevance"].value for q in answered if scores[q]["relevance"].value is not None]
-    paths = {
-        q: metrics.recall_path(rows[q]["gold_in_passages"], scores[q]["context_recall"].value) for q in sorted(rows)
-    }
+    paths = {q: metrics.recall_path(rows[q]["gold_in_passages"], scores[q]["context_recall"].value) for q in answered}
     recall = [v for _, v in paths.values() if v is not None]
     return {
         "answers": len(rows),
@@ -399,6 +416,35 @@ def summary(answers_record: dict, grades_record: dict) -> dict:
         "noise": metrics.noise(list(scores.values())),
         "faithfulness_spread": metrics.faithfulness_spread(
             [metrics.grade_values(g, "faithfulness") for g in graded.values()]
+        ),
+        "number_check": number_check(rows, scores, answered, key, chunks),
+    }
+
+
+def number_check(
+    rows: dict[str, dict],
+    scores: dict[str, dict],
+    answered: list[str],
+    key: dict[str, dict] | None,
+    chunks: dict[str, dict] | None,
+) -> dict | None:
+    """Where the exact answer is a number: does the answer state it (code), and where does that differ from the judge.
+
+    The judge's correctness stays the headline; this count sits beside it. None without the key and chunks (the
+    exact answer is cut from the frozen chunks, which a fresh clone does not hold).
+    """
+    if key is None or chunks is None:
+        return None
+    checked = {}
+    for q in answered:
+        stated = metrics.numbers_stated(answers.reference(key[q], chunks)[1], rows[q]["reply"])
+        if stated is not None:
+            checked[q] = stated
+    return {
+        "answers_with_a_number": len(checked),
+        "number_stated": sum(checked.values()),
+        "differs_from_judge": sorted(
+            q for q, stated in checked.items() if stated != (scores[q]["correctness"].value == "yes")
         ),
     }
 
@@ -553,8 +599,13 @@ def run_report(root: Path = ROOT) -> int:
     if not (answers_path.exists() and grades_path.exists()):
         print("STOP: the main answers and grades are not recorded yet")
         return 2
+    # The number check needs the main key and the frozen chunks; without the chunks (a fresh clone) it reports None.
+    chunks_there = (root / index.CHUNKS_FILE).exists()
     report = summary(
-        json.loads(answers_path.read_text(encoding="utf-8")), json.loads(grades_path.read_text(encoding="utf-8"))
+        json.loads(answers_path.read_text(encoding="utf-8")),
+        json.loads(grades_path.read_text(encoding="utf-8")),
+        key=_key() if chunks_there else None,
+        chunks=answers.load_chunks(root) if chunks_there else None,
     )
     print(json.dumps(report, indent=1, sort_keys=True))
     return 0
@@ -603,7 +654,12 @@ def main(argv: list[str] | None = None) -> int:
             return run_audition(effort_high=args.effort_high)
         if args.command == "answer":
             if not args.spend:
-                return preview("Answer the 85 main questions on the hosted model.", answers.MAIN_CALL_CAP, 0.30)
+                return preview(
+                    "Answer the 85 main questions on the hosted model.",
+                    answers.MAIN_CALL_CAP,
+                    0.30,
+                    stop_enforced=False,  # the answer run checks only its call cap
+                )
             from navigator.answer_key.key_loader import load_key
 
             answers.answer_main({q["id"]: q for q in load_key("main")})
