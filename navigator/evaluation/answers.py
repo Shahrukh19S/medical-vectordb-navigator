@@ -133,15 +133,46 @@ def answer_main(
     scores = json.loads((root / SCORES_RECORD).read_text(encoding="utf-8"))
     if scores["winner"]["winner"] != CHOSEN_SETUP:
         raise AnswerStop(f"the chosen setup is {scores['winner']['winner']}, not {CHOSEN_SETUP}")
+    ids_of = {qid: scores["per_question"][CHOSEN_SETUP][qid]["top_ids"][:5] for qid in questions}
+    rows, cap = answer_all(questions, ids_of, chain, MAIN_CALL_CAP, progress)
+    record = {
+        "what": "answers to every main question from the chosen setup's five passages, hosted model only",
+        "prompt": {"version": prompt.PROMPT_VERSION, "fingerprint": prompt.PROMPT_FINGERPRINT},
+        "model": providers.VERTEX.model,
+        "setup": CHOSEN_SETUP,
+        "questions": len(questions),
+        "call_cap": {"cap": MAIN_CALL_CAP, "sent": cap.sent},
+        "summary": summarise_main(rows),
+        "rows": [r for r in rows if r["kind_of_row"] == "answer"],
+    }
+    words = framing_words(json.dumps(record))
+    if words:
+        raise AnswerStop(f"the record holds framing words {words}: not written")
+    write_once(record, root / MAIN_ANSWERS_RECORD)
+    return record
+
+
+def answer_all(
+    questions: dict[str, dict], ids_of: dict[str, list[str]], chain, call_cap: int, progress: Path
+) -> tuple[list[dict], providers.CallCap]:
+    """Answer every question once from its handed-on passages, resumably; return (every progress row, the cap).
+
+    Shared by the main run and the held-out run, so both produce an answer the same way. Each answer is appended
+    to `progress` the moment it arrives; a resume skips answered questions and counts the calls already sent
+    toward the same cap, so an interruption never loses a paid answer and never resets the allowance.
+
+    Raises:
+        AnswerStop: a call failed or the cap is used up (answers so far are kept; a resume continues).
+    """
     done = read_progress(progress)
-    cap = providers.CallCap(cap=MAIN_CALL_CAP, sent=sum(r.get("calls_sent", 0) for r in done))
+    cap = providers.CallCap(cap=call_cap, sent=sum(r.get("calls_sent", 0) for r in done))
     chain = chain or providers.ProviderChain(cap=cap)
     chain.cap = cap
     answered = {r["question"] for r in done if r["kind_of_row"] == "answer"}
     for qid in sorted(questions):
         if qid in answered:
             continue
-        ids = scores["per_question"][CHOSEN_SETUP][qid]["top_ids"][:5]
+        ids = ids_of[qid]
         passages = load_passages(ids)
         before = cap.sent
         try:
@@ -170,19 +201,4 @@ def answer_main(
                 "calls_sent": cap.sent - before,
             },
         )
-    rows = read_progress(progress)
-    record = {
-        "what": "answers to every main question from the chosen setup's five passages, hosted model only",
-        "prompt": {"version": prompt.PROMPT_VERSION, "fingerprint": prompt.PROMPT_FINGERPRINT},
-        "model": providers.VERTEX.model,
-        "setup": CHOSEN_SETUP,
-        "questions": len(questions),
-        "call_cap": {"cap": MAIN_CALL_CAP, "sent": cap.sent},
-        "summary": summarise_main(rows),
-        "rows": [r for r in rows if r["kind_of_row"] == "answer"],
-    }
-    words = framing_words(json.dumps(record))
-    if words:
-        raise AnswerStop(f"the record holds framing words {words}: not written")
-    write_once(record, root / MAIN_ANSWERS_RECORD)
-    return record
+    return read_progress(progress), cap

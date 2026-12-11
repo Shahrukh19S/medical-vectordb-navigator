@@ -17,7 +17,8 @@ What it scores (the sealed held-out plan):
 
 What it never does: open a key. The questions are always passed in. This file holds no call that opens a gated
 key group, and it never names the file holding the held-out questions (both enforced by tests): the opening is
-separate code, written later, that pins this file's hash before it runs.
+separate code (`navigator/evaluation/heldout_answers.py` and `python -m navigator.evaluation heldout-open`), which
+refuses to run unless this file's hash still equals the one in its pin record.
 
 The rehearsal (`rehearse`) runs everything on the main 85, whose results are already sealed, and passes only on
 two checks fixed before it ran:

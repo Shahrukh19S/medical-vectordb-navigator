@@ -1,0 +1,636 @@
+{
+  "answers": {
+    "call_cap": 24,
+    "model": "gemini-3.8-flash",
+    "prompt_fingerprint": "09d65f4bab88",
+    "prompt_version": "v2"
+  },
+  "edited_after_rehearsal": [
+    {
+      "change": "docstring wording only",
+      "file": "navigator/retrieval/__main__.py",
+      "pinned_sha256": "d6fb0e4f2c6c9e0d415831fce445ab9568115f5348bfb6d59e5d18b262fb9b6b",
+      "proof": "syntax trees with every docstring removed are identical (comments are not in the tree)",
+      "rehearsed_sha256": "e6c6b0d838658ffaa43af10401681ece525395bdbe7918c7aeee5c4c10f44188"
+    },
+    {
+      "change": "docstring wording only",
+      "file": "navigator/retrieval/heldout.py",
+      "pinned_sha256": "99b62633779a2539983c69ee240e31427741c7fa87202a00fb6cf3717329b07b",
+      "proof": "syntax trees with every docstring removed are identical (comments are not in the tree)",
+      "rehearsed_sha256": "384121357ec8da6427844f54c8042ea72a4066ed1b3b8c80e18da84a83364841"
+    }
+  ],
+  "files": {
+    "navigator/__init__.py": "d8ad076e3deff6b670551cec483a3a22d072b679d29ab96f4b606539daafb2d7",
+    "navigator/answer_key/__init__.py": "d67a6c5bf7973c3a2719f8cc49d29fa21c4b108d4282f0f263b7cc9fa0c37266",
+    "navigator/answer_key/bm25.py": "b297700de45909a7923db8649275824f395abe925e21a4866f01390e9281c448",
+    "navigator/answer_key/confirm_seal.py": "e7abd744aeca0fa4cdf1aef911a01d4afac4cb26129ac3c14e5740610e0d80dd",
+    "navigator/answer_key/freeze.py": "e04a439a5272acfee64183e055abd78e5ec6e3d60a02c9561e8abf872ca51fa3",
+    "navigator/answer_key/key_loader.py": "906e766fb5b1e3813e992a61da0cce99a3fa450b77bec4e526b54c013ad01239",
+    "navigator/answer_key/stages.py": "5e43513767d151ba7ae26ef671f870063b30f10354b1dd9ce4176b803c61c17b",
+    "navigator/chunks/__init__.py": "62e901046b964085d50cb612702088cf812b81fbf04eecc9a930fc43e7aef20b",
+    "navigator/chunks/fetch.py": "25ab2c55c30022f6d45d647d4b968a610042e874fb5decd75abbe81c8bcaa183",
+    "navigator/chunks/fit.py": "b45744925d2405e1881c0f40bc015e8aba81f7182ab0f634dcd51d2f599e10cd",
+    "navigator/chunks/models.py": "11846c791aaa100546faa5c84f48c6c12619c11953df123f1f9970538197bbe3",
+    "navigator/chunks/tokens.py": "60c4c80fb61bf1dcfac22395b358afcc77053181351227af60e9d18857b9ebac",
+    "navigator/embeddings/__init__.py": "00e29ae1a6bec8d9029870dd5a85058f96b775494293ee67ac7abd7dc7fe8fb6",
+    "navigator/embeddings/build.py": "922eecc343881e7c80a3eaf66d39cd9c610bd03571929a630bc102dd0876a366",
+    "navigator/embeddings/encoders.py": "05b3776e4d89f252f26119899f1af015d2bd5c410915f04f116087c7e54464d8",
+    "navigator/embeddings/score.py": "413faa74c8b5ba76bdb0984a7db862b3a249d46c58d7d780a1fe522104350c2f",
+    "navigator/embeddings/seal.py": "246f14ae4760e33c542dbcd41ce92617e0d03624abf454a99a72ca64fb552b40",
+    "navigator/embeddings/search.py": "52f3daa170331ac1f221644ef5d4884881bcbfbd137837402ff911be52e7e278",
+    "navigator/embeddings/significance.py": "32837d0923b7907c330647937e5baf17a7467f78190a82fd0116f847a8d9201d",
+    "navigator/embeddings/weights.py": "8ee46d6d9f799d78ee8dc9687f0ee4841453628b95d4a8f37c999eed6a830e4f",
+    "navigator/evaluation/__init__.py": "def7e6ecf6923bc97a0ada196662fbb358b60a912ca1bd9b07de39ea444b05d9",
+    "navigator/evaluation/__main__.py": "c7acf74c8ddd74a419b918ad85063bdd298385e333172ce187178ff01467fe6d",
+    "navigator/evaluation/answers.py": "47dd7ff91f6fa7dde4cad1d05a11751ddcba5f07076944667e3c0d2eaa3ed04e",
+    "navigator/evaluation/controls.py": "2d1a24f19ccafea0f2ab65d8251ab035f535391d677f9397ce79689159e1af78",
+    "navigator/evaluation/heldout_answers.py": "6ec531ea931b22b185340ead41b5ae0607b1b7fedae3fe077b46ccf05ccb5462",
+    "navigator/evaluation/judge.py": "b0d808f8c6ce903cf388b13ecf52173301f3713f58ffadc83a9cc3a486eae5c0",
+    "navigator/evaluation/judge_selection.py": "8943994a5711e62877b1f194c3ca01bd47ad0d54afdd0b86aabaaa2328452283",
+    "navigator/evaluation/metrics.py": "787ef2839ecdf5249e15fc0007cf2a42af5759f6dc8581cc24eb2989d7a7c569",
+    "navigator/evaluation/review.py": "58d06123d552105216dd0d9f0a85ac58ddab2dffbb9534cf61bc66493430f0b6",
+    "navigator/generation/__init__.py": "3d32734223da6b3fc7fc8cbed47a1dec742e97b3d0560894d444319108b74ee0",
+    "navigator/generation/__main__.py": "dd3838e180bc2594949fb72a9d0f732e871026844e4cfcd766d959a4626fee81",
+    "navigator/generation/pricing.py": "49bc5e1da4aa29e2d58c93d8a84a2778b9d6788bdeed605f6702b3f7eff72409",
+    "navigator/generation/prompt.py": "571ae4df9917719bcc73faeb88e3ed7d8095e09befdab822eef9257076e3f11a",
+    "navigator/generation/providers.py": "d7cad2349b9e422c3e36fa28caf42c4afc5f683d2894bc10b8110b55674f2464",
+    "navigator/records.py": "00da69fd2856081d60247ab6fcd5a7ec0fd30754da65870e55cd613882a11ae5",
+    "navigator/retrieval/__init__.py": "ffe2e46afb0da2590a2e847e9cf8cafd3713583cec0363a8e86368d085980acf",
+    "navigator/retrieval/__main__.py": "d6fb0e4f2c6c9e0d415831fce445ab9568115f5348bfb6d59e5d18b262fb9b6b",
+    "navigator/retrieval/citations.py": "887be20d99f98c18ff2288e1ba12ea57efb53c54157f9646fb27a083469b2bf9",
+    "navigator/retrieval/fusion_rrf.py": "fcb0b604de15d92da13de6325ca5fcb12a92edc5d54541da109ed5161ba70afd",
+    "navigator/retrieval/heldout.py": "99b62633779a2539983c69ee240e31427741c7fa87202a00fb6cf3717329b07b",
+    "navigator/retrieval/hybrid_pipeline.py": "dd3116f382fb2466ed15ce681dfcfe4575c4b22fcfbcaf78b052212924539cfc",
+    "navigator/retrieval/index.py": "4afee0a2f51d9e225759dfd445930016e39595a15eb4a701f85f3ab22a4796f6",
+    "navigator/retrieval/keywords.py": "5e291071712230ad7d5de1f6c6fd2c2741d3059145cc421af707e2ed8acc01fd",
+    "navigator/retrieval/rerankers.py": "fc89476672d14887c180a2bbefa6d62915f67d451b597b5db5bc15d774db6498",
+    "navigator/retrieval/retrieval_score.py": "8c8752ea36bc65a4e7e9d6edbc913eca5ff6a5f5516187a91ad9589aafbe8858",
+    "navigator/retrieval/retrieval_seal.py": "b687663d12126bf213a982746847b4b911d68610010e41841b6a24d3d0a220f4"
+  },
+  "judge": {
+    "call_cap": 66,
+    "dollar_stop": 6.0,
+    "effort": "medium",
+    "gradings_per_answer": 3,
+    "max_tokens": 4000,
+    "model": "claude-sonnet-5-5",
+    "prompt_fingerprint": "ed94fc31a762",
+    "prompt_version": "j1"
+  },
+  "opening_rehearsal": {
+    "checks": {
+      "answer_summary_equal": true,
+      "embedding_comparison": [],
+      "flagged_count": {
+        "main": 6,
+        "produced": 6
+      },
+      "numbers_differ": [],
+      "passages_differ": [],
+      "pipeline": []
+    },
+    "passed": true,
+    "produced": {
+      "numbers": {
+        "answers": 85,
+        "context_recall": {
+          "count": 83,
+          "decided_by_code": 83,
+          "decided_by_judge": 0,
+          "high": 1.0,
+          "judge_errors_where_gold_was_handed_on": 0,
+          "low": 0.9557631365612795,
+          "n": 83,
+          "share": 1.0
+        },
+        "correctness": {
+          "counts": {
+            "no": 0,
+            "partly": 0,
+            "yes": 83
+          },
+          "yes": {
+            "count": 83,
+            "high": 1.0,
+            "low": 0.9557631365612795,
+            "n": 83,
+            "share": 1.0
+          }
+        },
+        "faithfulness": {
+          "high": 1.0,
+          "low": 0.9879518072289156,
+          "mean": 0.995983935742972,
+          "n": 83,
+          "resamples": 20000,
+          "seed": 20260914
+        },
+        "faithfulness_spread": {
+          "answers": 83,
+          "max": 0.5,
+          "median": 0.0
+        },
+        "noise": {
+          "context_recall": {
+            "answers": 85,
+            "not_all_equal": 0
+          },
+          "correctness": {
+            "answers": 85,
+            "not_all_equal": 0
+          },
+          "faithfulness": {
+            "answers": 83,
+            "not_all_equal": 2
+          },
+          "relevance": {
+            "answers": 85,
+            "not_all_equal": 0
+          }
+        },
+        "number_check": {
+          "answers_with_a_number": 38,
+          "differs_from_judge": [
+            "s089"
+          ],
+          "number_stated": 37
+        },
+        "refusals": {
+          "count": 2,
+          "needs_review": [],
+          "right": 2
+        },
+        "relevance": {
+          "count": 83,
+          "high": 1.0,
+          "low": 0.9557631365612795,
+          "n": 83,
+          "share": 1.0
+        },
+        "unscored": {
+          "context_recall": [],
+          "correctness": [],
+          "faithfulness": [
+            "s004",
+            "s034"
+          ],
+          "relevance": []
+        }
+      },
+      "retrieval": {
+        "embedding_comparison": {
+          "bge-m3": {
+            "article_hit_count": 84,
+            "hit_counts": {
+              "10": 78,
+              "30": 83,
+              "5": 73,
+              "50": 84
+            },
+            "hit_rates": {
+              "10": 0.9176,
+              "30": 0.9765,
+              "5": 0.8588,
+              "50": 0.9882
+            },
+            "mean_unjudged_share": 0.6514,
+            "mrr": "16931/23800",
+            "mrr_value": 0.7114,
+            "primary_hit_count": 83,
+            "primary_wilson_95": [
+              0.9182,
+              0.9935
+            ],
+            "questions": 85
+          },
+          "bge-small": {
+            "article_hit_count": 83,
+            "hit_counts": {
+              "10": 78,
+              "30": 82,
+              "5": 71,
+              "50": 84
+            },
+            "hit_rates": {
+              "10": 0.9176,
+              "30": 0.9647,
+              "5": 0.8353,
+              "50": 0.9882
+            },
+            "mean_unjudged_share": 0.6259,
+            "mrr": "143869/214200",
+            "mrr_value": 0.6717,
+            "primary_hit_count": 82,
+            "primary_wilson_95": [
+              0.9013,
+              0.9879
+            ],
+            "questions": 85
+          },
+          "bm25": {
+            "article_hit_count": 85,
+            "hit_counts": {
+              "10": 81,
+              "30": 85,
+              "5": 78,
+              "50": 85
+            },
+            "hit_rates": {
+              "10": 0.9529,
+              "30": 1.0,
+              "5": 0.9176,
+              "50": 1.0
+            },
+            "mean_unjudged_share": 0.4741,
+            "mrr": "167317/214200",
+            "mrr_value": 0.7811,
+            "primary_hit_count": 85,
+            "primary_wilson_95": [
+              0.9568,
+              1.0
+            ],
+            "questions": 85
+          },
+          "medcpt-article": {
+            "article_hit_count": 82,
+            "hit_counts": {
+              "10": 74,
+              "30": 81,
+              "5": 68,
+              "50": 82
+            },
+            "hit_rates": {
+              "10": 0.8706,
+              "30": 0.9529,
+              "5": 0.8,
+              "50": 0.9647
+            },
+            "mean_unjudged_share": 0.6204,
+            "mrr": "17531/26775",
+            "mrr_value": 0.6548,
+            "primary_hit_count": 81,
+            "primary_wilson_95": [
+              0.8852,
+              0.9816
+            ],
+            "questions": 85
+          }
+        },
+        "hit_count": 83,
+        "pipeline": {
+          "dense": {
+            "article_hit_count": 81,
+            "hit_counts": {
+              "10": 78,
+              "25": 83,
+              "30": 83,
+              "5": 73,
+              "50": 83
+            },
+            "hit_rates": {
+              "10": 0.9176,
+              "25": 0.9765,
+              "30": 0.9765,
+              "5": 0.8588,
+              "50": 0.9765
+            },
+            "mean_unjudged_share": 0.3529,
+            "mrr": "16931/23800",
+            "mrr_value": 0.7114,
+            "primary_hit_count": 73,
+            "primary_wilson_95": [
+              0.7693,
+              0.9174
+            ],
+            "questions": 85
+          },
+          "hybrid": {
+            "article_hit_count": 84,
+            "hit_counts": {
+              "10": 84,
+              "25": 84,
+              "30": 84,
+              "5": 79,
+              "50": 85
+            },
+            "hit_rates": {
+              "10": 0.9882,
+              "25": 0.9882,
+              "30": 0.9882,
+              "5": 0.9294,
+              "50": 1.0
+            },
+            "mean_unjudged_share": 0.2541,
+            "mrr": "3449/4200",
+            "mrr_value": 0.8212,
+            "primary_hit_count": 79,
+            "primary_wilson_95": [
+              0.8544,
+              0.9672
+            ],
+            "questions": 85
+          },
+          "hybrid+medcpt-cross": {
+            "article_hit_count": 84,
+            "hit_counts": {
+              "10": 84,
+              "25": 85,
+              "30": 85,
+              "5": 83,
+              "50": 85
+            },
+            "hit_rates": {
+              "10": 0.9882,
+              "25": 1.0,
+              "30": 1.0,
+              "5": 0.9765,
+              "50": 1.0
+            },
+            "mean_unjudged_share": 0.2588,
+            "mrr": "694/765",
+            "mrr_value": 0.9072,
+            "primary_hit_count": 83,
+            "primary_wilson_95": [
+              0.9182,
+              0.9935
+            ],
+            "questions": 85
+          }
+        },
+        "questions": 85,
+        "setup": "hybrid+medcpt-cross"
+      }
+    }
+  },
+  "retrieval_rehearsal": {
+    "dense_question_vectors_equal": true,
+    "judged_ids_equal": true,
+    "live_summaries": {
+      "dense": {
+        "article_hit_count": 81,
+        "hit_counts": {
+          "10": 78,
+          "25": 83,
+          "30": 83,
+          "5": 73,
+          "50": 83
+        },
+        "hit_rates": {
+          "10": 0.9176,
+          "25": 0.9765,
+          "30": 0.9765,
+          "5": 0.8588,
+          "50": 0.9765
+        },
+        "mean_unjudged_share": 0.3529,
+        "mrr": "16931/23800",
+        "mrr_value": 0.7114,
+        "primary_hit_count": 73,
+        "primary_wilson_95": [
+          0.7693,
+          0.9174
+        ],
+        "questions": 85
+      },
+      "hybrid": {
+        "article_hit_count": 84,
+        "hit_counts": {
+          "10": 84,
+          "25": 84,
+          "30": 84,
+          "5": 79,
+          "50": 85
+        },
+        "hit_rates": {
+          "10": 0.9882,
+          "25": 0.9882,
+          "30": 0.9882,
+          "5": 0.9294,
+          "50": 1.0
+        },
+        "mean_unjudged_share": 0.2541,
+        "mrr": "3449/4200",
+        "mrr_value": 0.8212,
+        "primary_hit_count": 79,
+        "primary_wilson_95": [
+          0.8544,
+          0.9672
+        ],
+        "questions": 85
+      },
+      "hybrid+medcpt-cross": {
+        "article_hit_count": 84,
+        "hit_counts": {
+          "10": 84,
+          "25": 85,
+          "30": 85,
+          "5": 83,
+          "50": 85
+        },
+        "hit_rates": {
+          "10": 0.9882,
+          "25": 1.0,
+          "30": 1.0,
+          "5": 0.9765,
+          "50": 1.0
+        },
+        "mean_unjudged_share": 0.2588,
+        "mrr": "694/765",
+        "mrr_value": 0.9072,
+        "primary_hit_count": 83,
+        "primary_wilson_95": [
+          0.9182,
+          0.9935
+        ],
+        "questions": 85
+      }
+    },
+    "passed": true,
+    "produced_embedding_summaries": {
+      "bge-m3": {
+        "article_hit_count": 84,
+        "hit_counts": {
+          "10": 78,
+          "30": 83,
+          "5": 73,
+          "50": 84
+        },
+        "hit_rates": {
+          "10": 0.9176,
+          "30": 0.9765,
+          "5": 0.8588,
+          "50": 0.9882
+        },
+        "mean_unjudged_share": 0.6514,
+        "mrr": "16931/23800",
+        "mrr_value": 0.7114,
+        "primary_hit_count": 83,
+        "primary_wilson_95": [
+          0.9182,
+          0.9935
+        ],
+        "questions": 85
+      },
+      "bge-small": {
+        "article_hit_count": 83,
+        "hit_counts": {
+          "10": 78,
+          "30": 82,
+          "5": 71,
+          "50": 84
+        },
+        "hit_rates": {
+          "10": 0.9176,
+          "30": 0.9647,
+          "5": 0.8353,
+          "50": 0.9882
+        },
+        "mean_unjudged_share": 0.6259,
+        "mrr": "143869/214200",
+        "mrr_value": 0.6717,
+        "primary_hit_count": 82,
+        "primary_wilson_95": [
+          0.9013,
+          0.9879
+        ],
+        "questions": 85
+      },
+      "bm25": {
+        "article_hit_count": 85,
+        "hit_counts": {
+          "10": 81,
+          "30": 85,
+          "5": 78,
+          "50": 85
+        },
+        "hit_rates": {
+          "10": 0.9529,
+          "30": 1.0,
+          "5": 0.9176,
+          "50": 1.0
+        },
+        "mean_unjudged_share": 0.4741,
+        "mrr": "167317/214200",
+        "mrr_value": 0.7811,
+        "primary_hit_count": 85,
+        "primary_wilson_95": [
+          0.9568,
+          1.0
+        ],
+        "questions": 85
+      },
+      "medcpt-article": {
+        "article_hit_count": 82,
+        "hit_counts": {
+          "10": 74,
+          "30": 81,
+          "5": 68,
+          "50": 82
+        },
+        "hit_rates": {
+          "10": 0.8706,
+          "30": 0.9529,
+          "5": 0.8,
+          "50": 0.9647
+        },
+        "mean_unjudged_share": 0.6204,
+        "mrr": "17531/26775",
+        "mrr_value": 0.6548,
+        "primary_hit_count": 81,
+        "primary_wilson_95": [
+          0.8852,
+          0.9816
+        ],
+        "questions": 85
+      }
+    },
+    "produced_pipeline_summaries": {
+      "dense": {
+        "article_hit_count": 81,
+        "hit_counts": {
+          "10": 78,
+          "25": 83,
+          "30": 83,
+          "5": 73,
+          "50": 83
+        },
+        "hit_rates": {
+          "10": 0.9176,
+          "25": 0.9765,
+          "30": 0.9765,
+          "5": 0.8588,
+          "50": 0.9765
+        },
+        "mean_unjudged_share": 0.3529,
+        "mrr": "16931/23800",
+        "mrr_value": 0.7114,
+        "primary_hit_count": 73,
+        "primary_wilson_95": [
+          0.7693,
+          0.9174
+        ],
+        "questions": 85
+      },
+      "hybrid": {
+        "article_hit_count": 84,
+        "hit_counts": {
+          "10": 84,
+          "25": 84,
+          "30": 84,
+          "5": 79,
+          "50": 85
+        },
+        "hit_rates": {
+          "10": 0.9882,
+          "25": 0.9882,
+          "30": 0.9882,
+          "5": 0.9294,
+          "50": 1.0
+        },
+        "mean_unjudged_share": 0.2541,
+        "mrr": "3449/4200",
+        "mrr_value": 0.8212,
+        "primary_hit_count": 79,
+        "primary_wilson_95": [
+          0.8544,
+          0.9672
+        ],
+        "questions": 85
+      },
+      "hybrid+medcpt-cross": {
+        "article_hit_count": 84,
+        "hit_counts": {
+          "10": 84,
+          "25": 85,
+          "30": 85,
+          "5": 83,
+          "50": 85
+        },
+        "hit_rates": {
+          "10": 0.9882,
+          "25": 1.0,
+          "30": 1.0,
+          "5": 0.9765,
+          "50": 1.0
+        },
+        "mean_unjudged_share": 0.2588,
+        "mrr": "694/765",
+        "mrr_value": 0.9072,
+        "primary_hit_count": 83,
+        "primary_wilson_95": [
+          0.9182,
+          0.9935
+        ],
+        "questions": 85
+      }
+    },
+    "questions_with_differing_lists": 0,
+    "unexplained": [],
+    "untraced_hit_changes": []
+  },
+  "retrieval_seal_sha256": "97f1c73c592816ebbda0756085c6cb4f46b363b09b579d5a34b2725191c391d5",
+  "setup": "hybrid+medcpt-cross",
+  "what": "what the one held-out opening may run: pinned files, settings and both rehearsals' compared numbers"
+}

@@ -111,7 +111,8 @@ def build_page(engine: logic.Engine) -> gr.Blocks:
     """The page for this engine.
 
     The hosted page is exactly the search controls and results, with no tabs and no control for a written answer. The
-    local page puts the same search in a "Search" tab beside a read-only "Cost and speed" tab. Gradio basics: a
+    local page puts the same search in a "Search" tab beside two read-only tabs, "Cost and speed" and "What we
+    measured", built the same way (plain-text sections from committed records, one stylesheet class). Gradio basics: a
     `gr.Tabs()` holds `gr.Tab("label")` sections and the components created inside a tab belong to it. The notices are
     created AFTER the tabs, outside them, so they sit under whichever tab is open.
     """
@@ -121,7 +122,8 @@ def build_page(engine: logic.Engine) -> gr.Blocks:
         if engine.hosted:
             controls, search, question, outputs = _search_ui(engine)
         else:
-            # Imported only here: the hosted page never reaches this line and the Space bundle excludes the package.
+            # Imported only here: the hosted page never reaches these lines and the Space bundle excludes both packages.
+            from navigator.evaluation import results_tab
             from navigator.operations import dashboard
 
             with gr.Tabs():
@@ -129,6 +131,10 @@ def build_page(engine: logic.Engine) -> gr.Blocks:
                     controls, search, question, outputs = _search_ui(engine)
                 with gr.Tab(dashboard.TAB_LABEL):
                     for section in dashboard.sections():
+                        gr.Markdown(section, elem_classes=["ops-tab"])
+                # The results tab is built like the Cost and speed tab and styled by the same class.
+                with gr.Tab(results_tab.TAB_LABEL):
+                    for section in results_tab.sections():
                         gr.Markdown(section, elem_classes=["ops-tab"])
         # The notices: a fixed block. It is deliberately not an output of any event, so no search can change it.
         gr.Markdown(logic.notices_markdown(), elem_classes=["notice-box"])

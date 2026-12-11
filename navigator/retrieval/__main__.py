@@ -717,24 +717,23 @@ def run_filters(preview: bool) -> int:
     return 0 if record["passed"] else 2
 
 
-def run_heldout(rehearse: bool) -> int:
-    """`heldout --rehearse`: the held-out scoring code on the main questions, both checks, a scratch record.
+def heldout_services(chunks: list[dict]) -> dict:
+    """The real models and services the held-out scoring code takes as arguments (tests pass fakes instead).
 
-    Without `--rehearse` nothing runs: the held-out questions are opened by separate code, written later.
+    One factory for both callers, the retrieval rehearsal here and the held-out opening in the evaluation package,
+    so the opening searches exactly as the rehearsal that proved it: the question encoders (GPU when present), the
+    MedCPT query token counter, the stored chunk vectors, the live first stage on the hosted index, the exact local
+    keyword scores and the reranker.
     """
-    if not rehearse:
-        print("Only `heldout --rehearse` exists: the held-out questions are opened by separate code, written later.")
-        return 2
+    # numpy: the stored chunk vectors are .npy files
     import numpy as np
 
     from navigator.answer_key.bm25 import passage
-    from navigator.answer_key.key_loader import load_key
     from navigator.embeddings.encoders import load_tokenizer, query_input, token_counts
     from navigator.embeddings.score import encode_questions
-    from navigator.retrieval import heldout, hybrid_pipeline, keywords
+    from navigator.retrieval import hybrid_pipeline, keywords
     from navigator.retrieval.rerankers import Reranker
 
-    chunks = [json.loads(line) for line in (index.ROOT / index.CHUNKS_FILE).open(encoding="utf-8")]
     number = load_number()
     engine = keywords.FallbackBM25({c["id"]: passage(c) for c in chunks})
     ix = connect().index(name=cfg.INDEX_NAME)
@@ -743,17 +742,30 @@ def run_heldout(rehearse: bool) -> int:
         tokenizer = load_tokenizer("medcpt-query")
         return token_counts(tokenizer, [query_input("medcpt-query", t) for t in texts])
 
+    return {
+        "encode": encode_questions,
+        "count_tokens": count_tokens,
+        "load_vectors": lambda name: np.load(index.ROOT / name),
+        "first_stage": lambda text, vector: hybrid_pipeline.first_stage(ix, text, vector, number),
+        "keyword_scores": engine.scores,
+        "load_reranker": Reranker,
+    }
+
+
+def run_heldout(rehearse: bool) -> int:
+    """`heldout --rehearse`: the held-out scoring code on the main questions, both checks, a scratch record.
+
+    Without `--rehearse` nothing runs: the held-out questions are opened by `python -m navigator.evaluation heldout-open`.
+    """
+    if not rehearse:
+        print("Only `heldout --rehearse` exists here: the held-out questions are opened by `evaluation heldout-open`.")
+        return 2
+    from navigator.answer_key.key_loader import load_key
+    from navigator.retrieval import heldout
+
+    chunks = [json.loads(line) for line in (index.ROOT / index.CHUNKS_FILE).open(encoding="utf-8")]
     try:
-        record = heldout.rehearse(
-            load_key("main"),
-            chunks,
-            encode=encode_questions,
-            count_tokens=count_tokens,
-            load_vectors=lambda name: np.load(index.ROOT / name),
-            first_stage=lambda text, vector: hybrid_pipeline.first_stage(ix, text, vector, number),
-            keyword_scores=engine.scores,
-            load_reranker=Reranker,
-        )
+        record = heldout.rehearse(load_key("main"), chunks, **heldout_services(chunks))
     except heldout.HeldOutError as error:
         print(f"STOP: {error}")
         return 2

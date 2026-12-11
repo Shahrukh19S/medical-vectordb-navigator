@@ -2,7 +2,8 @@
 
 Offline. The text builders are checked against the REAL committed measurement record (results/operations_cost_speed.json) and
 against small synthetic records for the branches the real one does not take. The page tests build the page with the same
-fakes the other page tests use: the hosted page must have no tabs at all, the local page two, and the notice block must stay
+fakes the other page tests use: the hosted page must have no tabs at all, the local page three (Search, Cost and speed, and
+What we measured, tested in test_evaluation_results_tab.py), and the notice block must stay
 last and outside the tabs.
 """
 
@@ -198,7 +199,7 @@ def markdown_ids(page):
 
 def test_the_local_page_has_a_search_tab_and_a_cost_and_speed_tab():
     page = app.build_page(engine(hosted=False))
-    assert [tab.label for tab in tabs_of(page)] == ["Search", "Cost and speed"]
+    assert [tab.label for tab in tabs_of(page)] == ["Search", "Cost and speed", "What we measured"]
     assert any(isinstance(b, gr.Tabs) for b in page.blocks.values())
 
 

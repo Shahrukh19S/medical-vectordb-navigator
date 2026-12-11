@@ -17,6 +17,10 @@ committed record is written once, at the end, and refused if it holds framing wo
 - `grade`: every main answer graded by the locked judge, the planned number of times, written once.
 - `review --sample`: the review sample of the main grading, chosen and shown by fixed seeded rules.
 - `report`: the four metrics with intervals, judge noise and the cases code decides, from the committed records.
+- `heldout-open`: the one opening of the 20 held-out questions (retrieval, answers, three gradings each), refused
+  unless every pinned file is unchanged and `--reason` names the pin; `--rehearse` runs the same path on the main
+  questions with recorded answers and gradings replayed (free, scratch output only); `--pin` writes the pin once
+  after both rehearsals pass.
 """
 
 from __future__ import annotations
@@ -38,6 +42,7 @@ from pathlib import Path
 
 from navigator.embeddings.build import framing_words
 from navigator.evaluation import DATA_DIR, answers, controls, judge, judge_selection, metrics, review
+from navigator.evaluation import heldout_answers as ha
 from navigator.records import write_once
 from navigator.retrieval import index
 
@@ -599,15 +604,220 @@ def run_report(root: Path = ROOT) -> int:
     if not (answers_path.exists() and grades_path.exists()):
         print("STOP: the main answers and grades are not recorded yet")
         return 2
-    # The number check needs the main key and the frozen chunks; without the chunks (a fresh clone) it reports None.
-    chunks_there = (root / index.CHUNKS_FILE).exists()
-    report = summary(
+    report = report_numbers(
         json.loads(answers_path.read_text(encoding="utf-8")),
         json.loads(grades_path.read_text(encoding="utf-8")),
+        root,
+    )
+    print(json.dumps(report, indent=1, sort_keys=True))
+    return 0
+
+
+def report_numbers(answers_record: dict, grades_record: dict, root: Path = ROOT) -> dict:
+    """The reported numbers for the main records; the one place both this command and the results tab get them from.
+
+    The number check needs the main key and the frozen chunks; without the chunks (a fresh clone) it reports None.
+    """
+    chunks_there = (root / index.CHUNKS_FILE).exists()
+    return summary(
+        answers_record,
+        grades_record,
         key=_key() if chunks_there else None,
         chunks=answers.load_chunks(root) if chunks_there else None,
     )
-    print(json.dumps(report, indent=1, sort_keys=True))
+
+
+def reviewable_count(flagged_by: dict[str, list[str]]) -> int:
+    """How many answers carry a flag that asks for a person's check (a recall-only flag is counted, never reviewed)."""
+    return sum(1 for reasons in flagged_by.values() if set(reasons) != {RECALL_ONLY})
+
+
+def run_heldout_open(
+    reason: str | None = None,
+    rehearse: bool = False,
+    root: Path = ROOT,
+    load=None,
+    services: dict | None = None,
+    chain=None,
+    grader=None,
+) -> int:
+    """The held-out opening, or (`rehearse`) the same command path on the main questions with nothing sent.
+
+    The opening: the pin checked (every pinned file unchanged, the reason naming the pin), the key opened once
+    (a resume reads the saved questions instead), retrieval scored and saved, 20 answers on the hosted model, three
+    gradings each by the locked judge, every reply's model id checked against the pin, the pin checked again, and
+    the record written once.
+
+    The rehearsal: the main questions through the very same steps, live retrieval included; the answer model and
+    the judge are replaced by replays of the recorded main answers and gradings, so it costs nothing, opens no gated
+    key and writes only to the scratch folder. It passes only if it reproduces main exactly (see
+    `heldout_answers.compare_with_main`).
+
+    `load`, `services`, `chain` and `grader` are injectable so tests run the whole path on stand-ins.
+    """
+    if JUDGE_MAX_TOKENS is None:
+        print("STOP: the judge's output bound is not set yet")
+        return 2
+    from navigator.answer_key.key_loader import load_key
+    from navigator.generation import prompt, providers
+    from navigator.generation.__main__ import summarise_main
+
+    load = load or load_key
+    selection = json.loads((root / SELECTION_RECORD).read_text(encoding="utf-8"))
+    if rehearse:
+        files = ha.rehearsal_files(root)
+        questions = load("main")
+        key = {q["id"]: q for q in questions}
+        main_answers = json.loads((root / answers.MAIN_ANSWERS_RECORD).read_text(encoding="utf-8"))
+        chain = ha.ReplayChain(main_answers["rows"], key)
+        expected = {"answer_model": providers.VERTEX.model, "judge_model": selection["winner"]}
+    else:
+        pin = ha.check_pin(root)
+        reason = ha.check_reason(reason, ha.pin_id(root))
+        if (
+            selection["winner"] != pin["judge"]["model"]
+            or judge.JUDGE_FINGERPRINT != pin["judge"]["prompt_fingerprint"]
+        ):
+            raise ha.HeldOutOpenError("the locked judge or its prompt differs from the pin")
+        files = ha.opening_files(DATA_DIR)
+        questions = ha.open_questions(reason, files, root / "results", load=load)
+        key = {q["id"]: q for q in questions}
+        expected = {"answer_model": pin["answers"]["model"], "judge_model": pin["judge"]["model"]}
+
+    chunks = answers.load_chunks(root)
+    retrieval = ha.saved_or_scored(questions, list(chunks.values()), services, files, root)
+    # The rehearsal answers the 85 main questions, so it runs under the main answers' own carried cap; the opening
+    # answers 20 and keeps its cap of 24.
+    call_cap = answers.MAIN_CALL_CAP if rehearse else ha.HELDOUT_CALL_CAP
+    rows, cap = ha.answer_rows(key, retrieval, chain, files, call_cap)
+    items = answers.real_items(rows, key, chunks)
+    if rehearse:
+        grader = ha.ReplayGrader(per_answer(json.loads((root / GRADES_RECORD).read_text(encoding="utf-8"))))
+        ledger = None
+    else:
+        ledger = judge.Ledger(files.ledger, HELDOUT_GRADING_CAP, HELDOUT_GRADING_STOP)
+        grader = grader or judge.Judge(
+            judge.make_client(),
+            pin["judge"]["model"],
+            JUDGE_MAX_TOKENS,
+            ledger,
+            "heldout",
+            effort=pin["judge"]["effort"],
+        )
+    grade_with_one_regrade(grader, items, GRADINGS_PER_ANSWER, files.grades)
+    final, replaced = final_and_replaced(read_jsonl(files.grades))
+    answers_record, grades_record = {"rows": rows}, {"gradings": final}
+    numbers = summary(answers_record, grades_record, key=key, chunks=chunks)
+    flagged_by = flags(answers_record, grades_record, key, chunks)
+    problems = ha.model_problems(rows, final, expected["answer_model"], expected["judge_model"])
+
+    if rehearse:
+        from navigator.retrieval import heldout
+
+        record = {
+            "what": "rehearsal of the held-out opening path on the main questions, with recorded answers and gradings",
+            **ha.compare_with_main(retrieval, rows, numbers, reviewable_count(flagged_by), root),
+            "model_problems": problems,
+            "modules": heldout.module_hashes(),
+        }
+        record["passed"] = record["passed"] and not problems
+        words = framing_words(json.dumps(record))
+        if words:
+            raise ha.HeldOutOpenError(f"the rehearsal record holds framing words {words}: not written")
+        path = root / ha.OPENING_REHEARSAL
+        path.parent.mkdir(parents=True, exist_ok=True)
+        ha.write_record(record, path, True, ha.HeldOutOpenError)
+        checks = record["checks"]
+        print(
+            f"retrieval: embedding {checks['embedding_comparison'] or 'equal'}, pipeline {checks['pipeline'] or 'equal'}"
+        )
+        print(f"passages differing from main: {checks['passages_differ'] or 'none'}")
+        print(
+            f"answer summary equal: {checks['answer_summary_equal']}; numbers differing: {checks['numbers_differ'] or 'none'}"
+        )
+        print(f"flagged: {checks['flagged_count']}; model id problems: {problems or 'none'}")
+        print("REHEARSAL", "PASSED" if record["passed"] else "FAILED", f"- written: {ha.OPENING_REHEARSAL}")
+        return 0 if record["passed"] else 2
+
+    if problems:
+        raise ha.HeldOutOpenError(f"replies from another model than the pin's: {problems}; nothing written")
+    from navigator.retrieval import heldout
+
+    ha.check_pin(root, loaded=heldout.module_hashes())
+    opening = json.loads(ha.openings("heldout", root / "results")[0].read_text(encoding="utf-8"))
+    sends, dollars = ledger.totals()
+    write_record(
+        {
+            "schema": ha.SCHEMA,
+            "what": "the one held-out run: retrieval, answers and gradings on the 20 held-out questions, under the pin",
+            "pin": ha.pin_id(root),
+            "opening": {k: opening[k] for k in ("number", "date", "key_fingerprint")},
+            "retrieval": retrieval,
+            "answers": {
+                "model": expected["answer_model"],
+                "prompt": {"version": prompt.PROMPT_VERSION, "fingerprint": prompt.PROMPT_FINGERPRINT},
+                "call_cap": {"cap": ha.HELDOUT_CALL_CAP, "sent": cap.sent},
+                "summary": summarise_main(rows),
+                "rows": rows,
+            },
+            "grading": {
+                "judge": {
+                    "model": expected["judge_model"],
+                    "effort": pin["judge"]["effort"],
+                    "max_tokens": JUDGE_MAX_TOKENS,
+                },
+                "judge_prompt": {"version": judge.JUDGE_PROMPT_VERSION, "fingerprint": judge.JUDGE_FINGERPRINT},
+                "gradings_per_answer": GRADINGS_PER_ANSWER,
+                "spend": {"sends": sends, "dollars": round(dollars, 4)},
+                "gradings": final,
+                "blank_regrades": {"count": len(replaced), "replaced": replaced},
+            },
+            "summary": numbers,
+            "flagged_count": reviewable_count(flagged_by),
+            "flags": flagged_by,
+        },
+        ha.HELDOUT_RECORD,
+        root,
+    )
+    print(f"{ha.HELDOUT_RECORD} written.")
+    return 0
+
+
+def run_heldout_pin(root: Path = ROOT) -> int:
+    """Write the pin once: both rehearsals passed, both seals verify, every file they ran is unchanged."""
+    from navigator.generation import prompt, providers
+    from navigator.retrieval import heldout
+    from navigator.retrieval import retrieval_seal as seal
+
+    paths = (root / heldout.REHEARSAL_FILE, root / ha.OPENING_REHEARSAL)
+    if not all(p.exists() for p in paths):
+        print("STOP: run both rehearsals first (`retrieval heldout --rehearse`, `evaluation heldout-open --rehearse`)")
+        return 2
+    sealed = heldout.sealed_inputs(root)  # verifies both seals
+    selection = json.loads((root / SELECTION_RECORD).read_text(encoding="utf-8"))
+    settings = {
+        "judge": {
+            "model": selection["winner"],
+            "effort": selection["effort"],
+            "max_tokens": JUDGE_MAX_TOKENS,
+            "prompt_version": judge.JUDGE_PROMPT_VERSION,
+            "prompt_fingerprint": judge.JUDGE_FINGERPRINT,
+            "call_cap": HELDOUT_GRADING_CAP,
+            "dollar_stop": HELDOUT_GRADING_STOP,
+            "gradings_per_answer": GRADINGS_PER_ANSWER,
+        },
+        "answers": {
+            "model": providers.VERTEX.model,
+            "prompt_version": prompt.PROMPT_VERSION,
+            "prompt_fingerprint": prompt.PROMPT_FINGERPRINT,
+            "call_cap": ha.HELDOUT_CALL_CAP,
+        },
+        "setup": sealed["chosen"],
+        "retrieval_seal_sha256": json.loads((root / seal.SEAL_FILE).read_text(encoding="utf-8"))["body_sha256"],
+    }
+    rehearsals = [json.loads(p.read_text(encoding="utf-8")) for p in paths]
+    write_record(ha.build_pin(*rehearsals, settings), ha.PIN_RECORD, root)
+    print(f"{ha.PIN_RECORD} written; pin id {ha.pin_id(root)} (the opening reason must contain it).")
     return 0
 
 
@@ -635,6 +845,14 @@ def main(argv: list[str] | None = None) -> int:
         "--record", action="store_true", help="second sitting: change any mark, then write the review record once"
     )
     sub.add_parser("report", help="the reported numbers from the committed records")
+    open_parser = sub.add_parser("heldout-open", help="the one held-out opening, its rehearsal on main, or its pin")
+    stage = open_parser.add_mutually_exclusive_group()
+    stage.add_argument(
+        "--rehearse", action="store_true", help="the same path on the main questions, replaying recorded answers"
+    )
+    stage.add_argument("--pin", action="store_true", help="after both rehearsals pass: write the pin record once")
+    open_parser.add_argument("--reason", help="why the key is opened; must contain the pin id")
+    open_parser.add_argument("--spend", action="store_true", help="actually open the key and send paid calls")
     args = parser.parse_args(argv)
     try:
         if args.command == "select-judge" and args.prompt_check:
@@ -683,7 +901,25 @@ def main(argv: list[str] | None = None) -> int:
             return run_review_sample()
         if args.command == "report":
             return run_report()
-    except (judge.JudgeStop, answers.AnswerStop) as error:
+        if args.command == "heldout-open":
+            if args.rehearse:
+                return run_heldout_open(rehearse=True)
+            if args.pin:
+                return run_heldout_pin()
+            if not args.spend:
+                preview(
+                    "Held-out opening, answers: 20 held-out questions on the hosted model.",
+                    ha.HELDOUT_CALL_CAP,
+                    ha.HELDOUT_ANSWER_ESTIMATE,
+                    stop_enforced=False,  # the answer step checks only its call cap
+                )
+                return preview(
+                    f"Held-out opening, grading: every held-out answer {GRADINGS_PER_ANSWER} times.",
+                    HELDOUT_GRADING_CAP,
+                    HELDOUT_GRADING_STOP,
+                )
+            return run_heldout_open(reason=args.reason)
+    except (judge.JudgeStop, answers.AnswerStop, ha.HeldOutOpenError, ha.heldout.HeldOutError) as error:
         print(f"STOP: {error}")
         return 2
     return 1
