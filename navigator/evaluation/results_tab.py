@@ -12,8 +12,8 @@ What the tab says, in story order:
 4. answer quality on the 85 main questions: four measures with intervals, refusals counted apart, the code's number
    check beside correctness, and how often the three grades of one answer differed;
 5. the held-out check: "not opened yet" until the one opening, then the held-out figures beside main's;
-6. how far to trust it: the judge's audition, a person's review of the judge, a pointer to the pre-registration (its
-   rules and disclosures are not repeated here) and its list of departures.
+6. how far to trust it: the judge's audition, a person's review of the judge, and a pointer to the pre-registration
+   (its rules, disclosures, departures and plain-word notes are read there, never repeated here).
 
 Each section is built on its own, so a missing or unreadable record turns only its own section into a message; the tab
 never takes the page down. Results are shown as one question line, one line per system with its count and a second
@@ -23,9 +23,8 @@ descriptive figures with their intervals only, and for the held-out set no claim
 
 from __future__ import annotations
 
-# json: read the records; re: cut sections out of the pre-registration; pathlib.Path: where the records live
+# json: read the records; pathlib.Path: where the records live
 import json
-import re
 from collections.abc import Callable
 from pathlib import Path
 
@@ -290,31 +289,23 @@ def heldout_section(heldout: dict | None, main_summary: dict, main_retrieval: di
     )
 
 
-def _doc_parts(text: str, heading: str) -> list[str]:
-    """The body under EVERY Markdown heading that starts with `heading`, each up to the next heading of the same or a
-    higher level."""
-    level = len(heading) - len(heading.lstrip("#"))
-    pattern = rf"^{re.escape(heading)}[^\n]*\n(.*?)(?=^#{{1,{level}}} |\Z)"
-    return [body.strip() for body in re.findall(pattern, text, flags=re.MULTILINE | re.DOTALL)]
-
-
 # A short pointer to the pre-registration, in the same indigo box the search page uses for its stage times (class
-# "stage-times"), so it reads as a note and needs no new styling. The disclosures themselves are not repeated here:
-# they are in that file, word for word, and the tab shows only what the file does not already say.
+# "stage-times"), so it reads as a note and needs no new styling. Nothing from that file is repeated here: its rules and
+# disclosures (written before the measurements) and its closing departures and plain-word notes (added after every run)
+# are read in the file itself, word for word.
 PREREGISTRATION_NOTE = (
     '<div class="stage-times"><p>Every rule behind these figures, and the disclosures a reader should know about, were '
-    "written down before the measurements, in <code>docs/EVALUATION-PREREGISTRATION.md</code>.</p></div>"
+    "written down before the measurements, in <code>docs/EVALUATION-PREREGISTRATION.md</code>. The same file ends "
+    "with every departure from those rules and a few notes in plain words, added after every run.</p></div>"
 )
 
 
-def trust_section(selection: dict, review: dict, preregistration: str) -> str:
-    """How far to trust the figures: the audition, the person's review, a pointer to the pre-registration, departures."""
+def trust_section(selection: dict, review: dict) -> str:
+    """How far to trust the figures: the audition, the person's review, and a pointer to the pre-registration."""
     winner = selection["winner"]
     chosen = selection["candidates"][winner]
     agreement = review["agreement"]
     sizes = review["sizes"]
-    departures_found = _doc_parts(preregistration, "## Departures")
-    departures = departures_found[0] if departures_found else None
     return (
         "#### 6. How far to trust it\n\n"
         f"The judge was chosen by a trial written in advance between {len(selection['candidates'])} candidates "
@@ -337,10 +328,7 @@ def trust_section(selection: dict, review: dict, preregistration: str) -> str:
         f"of {agreement['faithfulness']['random_reviewed']};\n"
         f"- refusals, against the code's verdict: {agreement['refusals']['agree_with_code']} of "
         f"{agreement['refusals']['reviewed']}.\n\n"
-        "The pass line, written before any grade existed, is 80 percent.\n\n"
-        + PREREGISTRATION_NOTE
-        + "\n\n#### Departures from the pre-registration\n\n"
-        + (departures or "None listed yet: the list is written at the close of the evaluation.")
+        "The pass line, written before any grade existed, is 80 percent.\n\n" + PREREGISTRATION_NOTE
     )
 
 
@@ -383,8 +371,7 @@ def sections(root: Path = ROOT) -> list[str]:
         return heldout_section(read_record(HELDOUT, root), main_summary(root), chosen)
 
     def trust_text() -> str:
-        text = (root / PREREGISTRATION).read_text(encoding="utf-8")
-        return trust_section(_required(JUDGE_SELECTION, root), _required(REVIEW, root), text)
+        return trust_section(_required(JUDGE_SELECTION, root), _required(REVIEW, root))
 
     return [
         _safe(lambda: key_section(_required(KEY_REPORT, root)), "question key"),

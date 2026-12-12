@@ -115,7 +115,7 @@ def test_the_trust_section_shows_the_audition_and_the_review(built):
     assert f"{review['sizes']['flagged_reviewed']} flagged and {review['sizes']['fine_reviewed']} drawn" in text
     assert ", ".join(sorted(selection["candidates"])) in text and "items twice" in text
     assert tab.PICKED_BY[selection["decided_by"]] in text and "rung" not in text  # the rule's inner step names stay out
-    assert "#### Departures from the pre-registration" in text
+    assert "Departures" not in text  # the departures are read in the pre-registration itself, never shown here
 
 
 def test_the_trust_section_points_to_the_pre_registration_and_does_not_repeat_its_disclosures(built):
@@ -128,13 +128,14 @@ def test_the_trust_section_points_to_the_pre_registration_and_does_not_repeat_it
     assert "Disclosures" not in text
 
 
-def test_departures_are_read_from_the_document_and_say_none_until_written():
-    selection, review = record(tab.JUDGE_SELECTION), record(tab.REVIEW)
-    doc = "## Part 1: x\n\n### Disclosures\n\n- one\n"
-    assert "None listed yet" in tab.trust_section(selection, review, doc)
-    written = doc + "\n## Departures (2026-12-20)\n\n- The cost was re-checked by hand after the run.\n"
-    shown = tab.trust_section(selection, review, written)
-    assert "- The cost was re-checked by hand after the run." in shown and "None listed yet" not in shown
+def test_the_note_points_to_the_departures_and_the_tab_repeats_none_of_them(built):
+    # The note says the departures and plain-word notes close the same file; none of their lines appears in the tab.
+    assert "every departure from those rules and a few notes in plain words" in tab.PREREGISTRATION_NOTE
+    doc = (ROOT / tab.PREREGISTRATION).read_text(encoding="utf-8")
+    appendix = doc[doc.index("## Departures") :] if "## Departures" in doc else ""
+    tab_text = "\n".join(built)
+    lines = [line.strip("- ").strip() for line in appendix.splitlines() if line.startswith("- ")]
+    assert all(line not in tab_text for line in lines)
 
 
 # --- the held-out section, before and after the opening ------------------------------------------------------------------
@@ -167,8 +168,27 @@ def test_each_answer_line_shows_its_own_count_and_total(summary):
     )
 
 
-def test_the_held_out_section_says_not_opened_yet_before_the_opening(built):
-    assert "Not opened yet." in built[4]
+def test_the_held_out_section_says_not_opened_yet_before_the_opening(summary):
+    # Built with no held-out record, as before the opening (the real record now exists, so the real tab cannot show this).
+    main_retrieval = record(tab.RETRIEVAL_SCORES)["summaries"]["hybrid+medcpt-cross"]
+    assert "Not opened yet." in tab.heldout_section(None, summary, main_retrieval)
+
+
+def test_the_real_held_out_section_shows_the_written_record(built):
+    # Each held-out figure on the real tab is read from results/evaluation_heldout.json; it is skipped in a fresh clone
+    # only if that record is absent.
+    path = ROOT / tab.HELDOUT
+    if not path.exists():
+        pytest.skip("no held-out record: the held-out key has not been opened")
+    held = record(tab.HELDOUT)
+    text = built[4]
+    assert "Not opened yet." not in text
+    hits = held["retrieval"]["hit_count"]
+    assert f"| Correct passage among the 5 handed on | 83 of 85 | {hits} of 20 |" in text
+    correct = held["summary"]["correctness"]["yes"]
+    assert f"| States the exact answer | 83 of 83 | {correct['count']} of {correct['n']} |" in text
+    assert f"| Refusals | 2 | {held['summary']['refusals']['count']} |" in text
+    assert f"flagged by the same rules as main: {held['flagged_count']} " in text
 
 
 def test_the_held_out_section_sets_held_out_beside_main_with_no_claim_of_a_difference(summary):

@@ -185,3 +185,27 @@ def test_the_document_is_clean_public_copy():
         assert character not in text
     assert framing_words(text) == []
     assert not re.search(r"\b(?:[MPSRD]\d*|RV\d)-[A-Z0-9]\b", text), "an internal decision id"
+
+
+def test_the_closing_section_quotes_the_numbers_the_records_hold():
+    # The section added after every run quotes measured figures; each is compared with the committed record it comes
+    # from, so a later edit of either cannot drift unseen. Skipped only when a record is absent (it is committed).
+    text = DOC.read_text(encoding="utf-8")
+    assert "## Departures and plain-word notes" in text
+    closing = text[text.index("## Departures and plain-word notes") :]
+    held_path, main_path = (
+        ROOT / "results" / "evaluation_heldout.json",
+        ROOT / "results" / "evaluation_grades_main.json",
+    )
+    if not (held_path.exists() and main_path.exists()):
+        pytest.skip("the main grading or held-out record is absent")
+    held = json.loads(held_path.read_text(encoding="utf-8"))
+    main = json.loads(main_path.read_text(encoding="utf-8"))
+    flat = " ".join(closing.split())  # the quoted phrases may wrap across lines
+    assert f"main {main['spend']['sends']} gradings, {main['spend']['dollars']:.2f} dollars" in flat
+    assert f"held-out {held['grading']['spend']['sends']} gradings, {held['grading']['spend']['dollars']:.2f}" in flat
+    cap = held["answers"]["call_cap"]
+    assert f"Four of the {cap['cap']} answer calls" in flat and cap["sent"] == cap["cap"]
+    assert cap["sent"] - len(held["answers"]["rows"]) == 4  # the calls that went to failed or repeated calls
+    assert f"each whole cap was under its stop (main about 15.03 dollars against {m.GRADING_STOP:g}" in flat
+    assert f"held-out about 3.55 against {m.HELDOUT_GRADING_STOP:g})" in flat

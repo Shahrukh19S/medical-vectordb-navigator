@@ -326,3 +326,42 @@ own call cap above. Every departure from this file is listed by name in the resu
 - The assistant that reads the review items after the person's marks comes from the same model family as the judge.
 - The 45 extension questions drafted with the key are not used: the comparison that could have needed them never came
   close to its trigger.
+
+## Departures and plain-word notes (added 2026-12-12, after every run)
+
+Parts 1 and 2 above are unchanged since they were committed. This section was added after all the measurements. It
+lists every place the work departed from them and restates a few points in plainer words; it changes no rule above.
+
+**Departures**
+
+- The cost is not re-estimated from the first calls by the code, for the main grading or the held-out grading. It was
+  done by hand after each run instead. It could not have paused either run: the largest possible cost of each whole cap
+  was under its stop (main about 15.03 dollars against 16, held-out about 3.55 against 6). Measured: main 255 gradings, 2.63
+  dollars; held-out 60 gradings, 0.61 dollars, the first five averaging about 0.0098 dollars each.
+- The number check misses a number written with a thousands comma: in one main answer (s089) it did not find "1,690".
+  The check is reported beside correctness as it is, not changed.
+- Two files fixed for the held-out run had their docstrings reworded after the rehearsals. The record that fixes the
+  held-out code holds both versions' fingerprints and the proof that the code itself is unchanged: with docstrings
+  removed, both versions give identical syntax trees.
+- The held-out answers were written in three goes. The answer service refused calls twice (a rate limit, then two
+  gateway time-outs), and each break was resumed with the same command, which read back the saved questions; the
+  held-out key was opened once. Four of the 24 answer calls went to failed or repeated calls, so the answers used their
+  cap exactly.
+- Before the opening and before the last resume, the answer model's identity was checked with short calls outside the
+  answer cap (four calls, no question text, about 0.0003 dollars). Each reported gemini-3.8-flash.
+
+**Plain-word notes**
+
+- The blind labels: a person without clinical training labelled the 20 real answers before any judge call of any kind.
+  The labelling code stamped every row with its time, which is how that order is known. The labels file is kept
+  private; only its fingerprint is published above.
+- "The private hosted page" in part 2 is this project's Hugging Face Space, which was private when those five searches
+  were made.
+- How the judge was chosen, in one sentence: two candidates, claude-sonnet-5-5 and claude-opus-5-5, each graded the
+  same 40 items twice (the 20 real answers and 20 copies carrying one planted fault each, 80 gradings per candidate),
+  and the fixed order of rules in part 1 chose claude-sonnet-5-5 at its fifth step, speed.
+- The metformin observation, looked into after the opening: on the hosted Space, a search on metformin and
+  cardiovascular risk showed a tuberculosis passage first. The words typed were not kept. The same search run locally
+  with three wordings put no tuberculosis passage in the top five; the nearest was 23rd. Those passages come from a
+  review of metformin and the risk of tuberculosis in people with diabetes: about the drug, not about the heart. The
+  observation was not reproduced, and the sealed search is unchanged.
