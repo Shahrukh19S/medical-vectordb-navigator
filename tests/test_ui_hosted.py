@@ -144,8 +144,12 @@ def test_load_engine_off_the_host_is_unchanged_and_still_warms_the_reranker(monk
     assert engine.reranker.warmed == 1
 
 
-def test_run_hosted_downloads_then_loads_then_builds_then_launches_without_a_fixed_address(monkeypatch):
+def test_run_hosted_connects_then_downloads_then_loads_then_builds_then_launches_without_a_fixed_address(monkeypatch):
+    # the client is made first (a missing search key stops the start-up before the downloads) and handed to the engine
+    from navigator.retrieval import __main__ as command
+
     steps, launched = [], {}
+    client = object()
 
     class FakePage:
         def launch(self, **options):
@@ -153,24 +157,30 @@ def test_run_hosted_downloads_then_loads_then_builds_then_launches_without_a_fix
             launched.update(options)
 
     gpu = FakeGpu()
+    monkeypatch.setattr(command, "connect", lambda: steps.append("connect") or client)
     monkeypatch.setattr(app, "download_models", lambda: steps.append("download"))
     monkeypatch.setattr(
         app,
         "load_engine",
-        lambda hosted, gpu=None: steps.append(f"load hosted={hosted} gpu={gpu is not None}") or "engine",
+        lambda hosted, gpu=None, client=None: (
+            steps.append(f"load hosted={hosted} gpu={gpu is not None} client={client is not None}") or "engine"
+        ),
     )
     monkeypatch.setattr(app, "build_page", lambda engine: steps.append(f"build {engine}") or FakePage())
     app.run_hosted(gpu)
-    assert steps == ["download", "load hosted=True gpu=True", "build engine", "launch"]
+    assert steps == ["connect", "download", "load hosted=True gpu=True client=True", "build engine", "launch"]
     assert "server_name" not in launched and launched["ssr_mode"] is False
 
 
 def test_run_hosted_can_stop_before_the_launch(monkeypatch):
+    from navigator.retrieval import __main__ as command
+
     class FakePage:
         def launch(self, **options):
             raise AssertionError("must not launch")
 
+    monkeypatch.setattr(command, "connect", lambda: object())
     monkeypatch.setattr(app, "download_models", lambda: None)
-    monkeypatch.setattr(app, "load_engine", lambda hosted, gpu=None: "engine")
+    monkeypatch.setattr(app, "load_engine", lambda hosted, gpu=None, client=None: "engine")
     monkeypatch.setattr(app, "build_page", lambda engine: FakePage())
     assert isinstance(app.run_hosted(FakeGpu(), launch=False), FakePage)

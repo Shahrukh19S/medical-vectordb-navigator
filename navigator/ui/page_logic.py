@@ -54,6 +54,18 @@ LOCAL_NOTICE = "Running locally. A written answer, if you ask for one, uses the 
 INTRO = "Ask a question about type 2 diabetes or fatty liver disease. You get the passages that answer it, with their sources."
 STUDY_TYPE_LABEL = "Publication type"  # what the filter is called on the page (an "Unspecified" group exists)
 
+# What the page says when a search fails. The search library (Pinecone's Python client) already tries a failed search up
+# to four times on its own when the service is busy or a server error occurs, so the page adds no retry of its own (a
+# second layer would multiply the requests and lengthen the wait). What the page adds is a message that says which kind of
+# failure the library finally gave up with. A rate limit (HTTP 429) is also what the service answers when the free plan's
+# monthly allowance is used up, so that message names both causes.
+SEARCH_FAILED = "The search did not complete. Please try again."
+SEARCH_REFUSING = "The search service is refusing requests for now (it is busy, or its free allowance is used up). Please try again later."
+SEARCH_KEY_REFUSED = "The search service refused the key. Check PINECONE_API_KEY in your settings."  # the local page
+SEARCH_UNAVAILABLE = (
+    "Search is not available right now. Please try again later."  # the hosted page: readers hold no key
+)
+
 
 class PageError(Exception):
     """A reader's input cannot be searched; the message is shown to them as written."""
@@ -75,9 +87,37 @@ class Views:
     answer: str = ""  # the written answer (local page only)
 
 
-def notices_markdown() -> str:
-    """The two notices as the fixed block of the page: the statement first and bold, the attribution under it."""
-    return f"**{citations.NON_DIAGNOSTIC_STATEMENT}**  \n{citations.ATTRIBUTION_LINE}"
+# Each article's authors, title, journal, year and licence are listed in one file of the project's repository; the page
+# points to it rather than repeating the authors on every citation.
+ATTRIBUTION_FILE = "manifest/ATTRIBUTION.md"
+# The address of that file in the published repository. Empty until the repository is published: while it is empty the
+# page names the file without a link, and the hosted page's folder refuses to build (the hosted page must carry the link).
+ATTRIBUTION_URL = ""
+
+
+def attribution_pointer(url: str | None = None) -> str:
+    """The line that points to the attribution file: a link when the address is a plain https link, else the file's name.
+
+    The link opens in a new tab, so a reader keeps their search results: it is written as an HTML anchor with
+    `target="_blank"` (a Markdown link has no way to say "new tab") and `rel="noopener noreferrer"` (the opened page gets
+    no handle back to this one and is not told where the reader came from). The address is HTML-escaped inside the
+    attribute, so even a stray quote in it cannot end the attribute early.
+    `url` defaults to ATTRIBUTION_URL, read when called (so the value in effect is the one used, not the one at import).
+    """
+    url = ATTRIBUTION_URL if url is None else url
+    link = safe_link(url)
+    if not link:
+        return f"Authors and licence of every article: {ATTRIBUTION_FILE} in the project's repository."
+    anchor = (
+        f'<a href="{html.escape(link, quote=True)}" target="_blank" rel="noopener noreferrer">'
+        f"{ATTRIBUTION_FILE} (CLICK TO READ)</a>"
+    )
+    return f"Authors and licence of every article: {anchor}."
+
+
+def notices_markdown(url: str | None = None) -> str:
+    """The notices as the fixed block of the page: the statement first and bold, the attribution and its pointer under it."""
+    return f"**{citations.NON_DIAGNOSTIC_STATEMENT}**  \n{citations.ATTRIBUTION_LINE}  \n{attribution_pointer(url)}"
 
 
 def initial_view() -> Views:
@@ -242,6 +282,27 @@ def render_passages(passages: list[tuple[citations.Citation, str]]) -> str:
 # --- the search -------------------------------------------------------------------------------------------------------
 
 
+def search_failure_message(error: BaseException, hosted: bool) -> str:
+    """The message for a search that failed, by the kind of failure; never the error's own text (it can hold a setting).
+
+    The kind is read from the search library's error classes, and from the HTTP status the error carries when it is not
+    one of them (another wrapper around the same status). A refused key gets a different message on each page: on the
+    local page the reader owns the key and can fix it; on the hosted page readers hold no key, so they are only told to
+    come back later.
+    """
+    # pinecone: its error classes, imported here so that loading the page's logic (for `--help`, or in tests) does not
+    # load the search library
+    from pinecone import ForbiddenError, RateLimitError, UnauthorizedError
+
+    status = getattr(error, "status_code", None)
+    status = status if isinstance(status, int) else None
+    if isinstance(error, RateLimitError) or status == 429:
+        return SEARCH_REFUSING
+    if isinstance(error, UnauthorizedError | ForbiddenError) or status in (401, 403):
+        return SEARCH_UNAVAILABLE if hosted else SEARCH_KEY_REFUSED
+    return SEARCH_FAILED
+
+
 def run_search(
     engine: Engine,
     question: str | None,
@@ -275,13 +336,16 @@ def run_search(
             lambda key: citations.Resident(engine.reranker),
             first_stage=filters.first_stage_for(flt),
         )
-    except Exception:  # noqa: BLE001 - a page must never show a traceback or a setting, so any failure is a message
-        return message_view("The search did not complete. Please try again.")
+    except Exception as error:  # noqa: BLE001 - a page must never show a traceback or a setting, so any failure is a message
+        return message_view(search_failure_message(error, engine.hosted))
     if not result.passages:
         return message_view(f"{filters.NO_MATCH} Try removing a filter.")
     answer = ""
     if want_answer and engine.answer_fn is not None:
-        answer = engine.answer_fn(cleaned, result.passages)
+        try:
+            answer = engine.answer_fn(cleaned, result.passages)
+        except Exception:  # noqa: BLE001 - an answer that fails must not take the found passages down with it
+            answer = ANSWER_FAILED
     return Views(passages=render_passages(result.passages), times=render_times(result.steps), answer=answer)
 
 
@@ -303,12 +367,36 @@ def build_answer_fn(chain: Any) -> Callable[[str, list], str]:
     def answer(question: str, passages: list) -> str:
         try:
             generation = chain.generate(prompt.build_messages(question, passages))
-        except providers.ProvidersExhausted:
-            return "### No answer\n\nNo answer model replied. The passages below are still the evidence found."
+        except providers.ProvidersExhausted as exhausted:
+            return no_answer_markdown(exhausted.attempts)
         outcome = prompt.classify(generation.text, len(passages))
         return answer_markdown(outcome.kind, generation.text, generation.model, generation.fell_back, outcome.invalid)
 
     return answer
+
+
+# What the reader sees for each answer model, by the name the answer chain gives it.
+MODEL_LABELS = {"vertex": "Google Cloud (Vertex)", "openrouter": "OpenRouter", "ollama": "Ollama (on this computer)"}
+NO_ANSWER = "No answer model replied. The passages below are still the evidence found."
+ANSWER_FAILED = (
+    "### No answer\n\nNo answer could be written this time. The passages below are still the evidence found."
+)
+
+
+def no_answer_markdown(attempts: Any) -> str:
+    """The answer card when no model replied: why each one was not used, so the reader knows what to set.
+
+    Each reason comes from the answer chain's record of its attempts, which holds setting NAMES, an error's type and
+    HTTP status, a fixed hint, and for the local Ollama model the address it could not reach; never a provider's error
+    message (one can echo part of a key back) or a key. A model tried more than once with the same outcome is listed once.
+    """
+    lines = []
+    for attempt in attempts:
+        line = f"- {escape(MODEL_LABELS.get(attempt.provider, attempt.provider))}: {escape(attempt.reason or attempt.outcome)}"
+        if line not in lines:
+            lines.append(line)
+    why = "\n\n**Why each answer model was not used:**\n\n" + "\n".join(lines) if lines else ""
+    return f"### No answer\n\n{NO_ANSWER}{why}"
 
 
 # What the answer card's heading says for each way a reply can end (the kinds the answer prompt sorts replies into).

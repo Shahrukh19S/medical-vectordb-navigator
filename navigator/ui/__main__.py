@@ -25,7 +25,14 @@ def main(argv: list[str] | None = None) -> int:
     if args.build_space:
         from navigator.ui import space_bundle  # imported here so the other commands do not load it
 
-        files = space_bundle.build()
+        # A refusal (address not set, folder in the way, file missing, scan hit) is a message for the person running the
+        # command, so it prints as one plain line and the command ends with a failure status, not a Python traceback.
+        # Only the build's own error is caught: anything else is a bug and should show its traceback.
+        try:
+            files = space_bundle.build()
+        except space_bundle.BundleError as error:
+            print(f"The Space folder was not built: {error}", file=sys.stderr)
+            return 1
         print(
             f"Wrote {len(files)} files to {space_bundle.SPACE_DIR}/ (hygiene scan clean). Upload that folder's contents."
         )

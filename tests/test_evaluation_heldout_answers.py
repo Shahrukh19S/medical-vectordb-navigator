@@ -468,6 +468,20 @@ def test_the_pin_check_refuses_a_changed_file_and_code_that_ran_outside_the_pin(
         ha.check_pin(tmp_path, tmp_path)
 
 
+def test_the_real_repository_still_matches_the_held_out_pin():
+    """Every file the one held-out run used is still exactly as it was pinned.
+
+    The held-out numbers are published with the pin, so anyone can check that they came from this code. Any later change
+    to a pinned file (a fix, a reliability change, a comment) would make that check fail on the current code, so such
+    work goes into files outside the pin, and this test fails the moment a pinned file is edited. The pin record and
+    every pinned file are tracked, so this runs in a fresh clone too.
+    """
+    if not (ha.heldout.ROOT / ha.PIN_RECORD).exists():
+        pytest.skip("no pin record in this copy")
+    pin = ha.check_pin()  # raises, naming the changed files, if any pinned file differs
+    assert len(pin["files"]) == 46
+
+
 def opening_world(project, monkeypatch, heldout_key) -> str:
     """The project with a held-out key and a pin; returns a reason naming the pin."""
     (project / "results" / FILE_NAMES["heldout"]).write_text(

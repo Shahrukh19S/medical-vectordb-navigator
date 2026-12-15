@@ -204,9 +204,12 @@ def gpu_reranker(reranker: Any, gpu: Callable) -> Any:
     return reranker
 
 
-def load_engine(hosted: bool, gpu: Callable | None = None) -> logic.Engine:
+def load_engine(hosted: bool, gpu: Callable | None = None, client: Any = None) -> logic.Engine:
     """Load the models once and connect to the index. Slow (a few seconds) and needs the GPU and the search key.
 
+    The search client is made FIRST: making it reads the search key and stops with a plain message when the key is
+    missing, so that mistake shows at once instead of after the models load. Making the client contacts nothing.
+    `client` is given when the caller already made it (the hosted start-up does, before its downloads).
     `gpu` is given only on the host: the host's GPU decorator, applied to the encode and rerank calls before the
     reranker's warm-up would run (see `gpu_reranker`).
     """
@@ -219,6 +222,7 @@ def load_engine(hosted: bool, gpu: Callable | None = None) -> logic.Engine:
     from navigator.retrieval.__main__ import chosen_setup, connect, load_number
     from navigator.retrieval.rerankers import Reranker
 
+    client = client or connect()  # before any model work: a missing search key stops here, in seconds
     key = CONTESTANTS[ENCODER][1]
     verify(snapshot_folder(key), key)  # hash the 2.2 GB weight file once, at start (not on every question)
     encoder = Encoder(key)
@@ -235,7 +239,7 @@ def load_engine(hosted: bool, gpu: Callable | None = None) -> logic.Engine:
         return providers.ProviderChain()
 
     return logic.Engine(
-        ix=connect().index(name=cfg.INDEX_NAME),
+        ix=client.index(name=cfg.INDEX_NAME),
         encode=encode,
         number=load_number(),
         reranker=reranker,
@@ -265,8 +269,11 @@ def run_hosted(gpu: Callable, launch: bool = True) -> gr.Blocks:
     The Space's `app.py` calls this once at module level (the host runs that file as a script). `gpu` is the host's
     decorator, `spaces.GPU`. `launch=False` stops before the launch (a test builds the page without a server).
     """
+    from navigator.retrieval.__main__ import connect
+
+    client = connect()  # first: a missing search key stops the start-up before the downloads, not after
     download_models()
-    page = build_page(load_engine(hosted=True, gpu=gpu))
+    page = build_page(load_engine(hosted=True, gpu=gpu, client=client))
     if launch:
         page.launch(**launch_options(hosted=True))
     return page

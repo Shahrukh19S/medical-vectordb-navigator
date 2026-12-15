@@ -120,6 +120,13 @@ def test_the_text_above_the_question_box_no_longer_repeats_the_notices():
         page = app.build_page(engine(hosted=hosted))
         banner = [b for b in components(page, gr.Markdown) if (b.value or "") in (pl.HOSTED_NOTICE, pl.LOCAL_NOTICE)]
         assert len(banner) == 1 and ct.ATTRIBUTION_LINE not in banner[0].value
+        assert pl.ATTRIBUTION_FILE not in banner[0].value
+
+
+def test_both_pages_show_the_pointer_to_the_attribution_file_in_their_fixed_block():
+    for hosted in (False, True):
+        block = notices_component(app.build_page(engine(hosted=hosted)))
+        assert block.value == pl.notices_markdown() and pl.attribution_pointer() in block.value
 
 
 def test_the_results_areas_are_styled_by_class_and_hidden_until_used():
@@ -202,3 +209,52 @@ def test_the_launch_command_is_local_only_and_never_public(monkeypatch):
 def test_the_hosted_flag_asks_for_the_hosted_mode_and_the_default_does_not(monkeypatch):
     assert run_main(monkeypatch, ["--hosted"])["hosted"] is True
     assert run_main(monkeypatch, [])["hosted"] is False
+
+
+# --- a missing search key stops the start-up before any model work ---------------------------------------------------
+
+
+def test_a_missing_search_key_stops_the_engine_before_the_weight_check_and_the_models(monkeypatch):
+    from navigator.embeddings import weights
+
+    def model_work(*args):
+        raise AssertionError("model work began before the search key was checked")
+
+    monkeypatch.delenv("PINECONE_API_KEY", raising=False)  # the real connect() then refuses, with its own message
+    monkeypatch.setattr(weights, "verify", model_work)
+    monkeypatch.setattr(weights, "snapshot_folder", model_work)
+    with pytest.raises(SystemExit, match="PINECONE_API_KEY is not set"):
+        app.load_engine(hosted=False)
+
+
+def test_the_hosted_start_up_checks_the_search_key_before_downloading_the_models(monkeypatch):
+    downloads = []
+    monkeypatch.delenv("PINECONE_API_KEY", raising=False)
+    monkeypatch.setattr(app, "download_models", lambda: downloads.append("download"))
+    with pytest.raises(SystemExit, match="PINECONE_API_KEY is not set"):
+        app.run_hosted(gpu=lambda f: f, launch=False)
+    assert downloads == []
+
+
+def test_the_engine_uses_the_client_it_is_given_and_makes_no_second_one(monkeypatch):
+    # the hosted start-up makes the client before its downloads and hands it on; the engine must not connect again
+    from navigator.retrieval import __main__ as retrieval_cli
+
+    def no_second_client():
+        raise AssertionError("connected a second time")
+
+    monkeypatch.setattr(retrieval_cli, "connect", no_second_client)
+
+    class Stop(Exception):
+        pass
+
+    from navigator.embeddings import weights
+
+    def stop_at_models(*args):
+        raise Stop  # the client step passed; stop before loading real models
+
+    # both model steps stop the run: the folder lookup comes first, and in a fresh clone it finds no downloaded weights
+    monkeypatch.setattr(weights, "snapshot_folder", stop_at_models)
+    monkeypatch.setattr(weights, "verify", stop_at_models)
+    with pytest.raises(Stop):
+        app.load_engine(hosted=True, client=object())

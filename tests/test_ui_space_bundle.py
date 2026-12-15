@@ -32,6 +32,8 @@ needs_vocabulary = pytest.mark.skipif(
 )
 
 # Words and a path that the scans must catch, built from pieces so this file itself holds none of them.
+# A test address for the attribution file: the build refuses without one (the real one is set at publication)
+TEST_URL = "https://example.org/project/blob/main/manifest/ATTRIBUTION.md"
 PLANTED_FRAMING_WORD = "Crea" + "tor"
 PLANTED_DATA_WORDS = ["lear" + "ner", "mile" + "stone"]  # legitimate in public data, so the framing scan skips data
 PLANTED_USER_PATH = "C:" + chr(92) + "Users" + chr(92) + "someone" + chr(92) + "file"
@@ -207,7 +209,7 @@ def test_the_real_requirements_cover_every_third_party_import_and_nothing_extra(
 @needs_vocabulary
 def test_the_real_build_holds_exactly_the_allow_list_and_no_secrets_file(tmp_path):
     dest = tmp_path / "out"
-    files = sb.build(dest)
+    files = sb.build(dest, attribution_url=TEST_URL)
     assert files == sb.expected_files()
     assert files == sorted(p.relative_to(dest).as_posix() for p in dest.rglob("*") if p.is_file())
     assert not any(name.startswith(".") or "/." in name or name.endswith(".env") for name in files)
@@ -220,16 +222,16 @@ def test_the_bundle_refuses_a_destination_that_is_not_its_own_and_not_empty(tmp_
     other = tmp_path / "something"
     write(tmp_path, "something/precious.txt", "keep")
     with pytest.raises(sb.BundleError, match="not empty"):
-        sb.build(other, root)
+        sb.build(other, root, TEST_URL)
     assert (other / "precious.txt").read_text(encoding="utf-8") == "keep"
 
 
 def test_a_rebuild_replaces_the_bundle_folder_and_drops_stale_files(tmp_path):
     root = fake_project(tmp_path)
-    sb.build(root=root)
+    sb.build(root=root, attribution_url=TEST_URL)
     stale = root / "space" / "stale.txt"
     stale.write_text("old", encoding="utf-8")
-    files = sb.build(root=root)
+    files = sb.build(root=root, attribution_url=TEST_URL)
     assert not stale.exists()
     assert files == sb.expected_files(root)
 
@@ -238,7 +240,7 @@ def test_a_missing_data_file_stops_the_build_with_its_name(tmp_path):
     root = fake_project(tmp_path)
     (root / "data/retrieval/vocabulary.json").unlink()
     with pytest.raises(sb.BundleError, match="vocabulary.json is missing"):
-        sb.build(tmp_path / "out", root)
+        sb.build(tmp_path / "out", root, TEST_URL)
 
 
 def test_a_leak_in_a_data_file_stops_the_build_and_removes_the_folder(tmp_path):
@@ -246,22 +248,24 @@ def test_a_leak_in_a_data_file_stops_the_build_and_removes_the_folder(tmp_path):
     write(root, "manifest/manifest.json", json.dumps({"path": PLANTED_USER_PATH}))
     dest = tmp_path / "out"
     with pytest.raises(sb.BundleError, match="local path"):
-        sb.build(dest, root)
+        sb.build(dest, root, TEST_URL)
     assert not dest.exists()
 
 
 def test_a_framing_word_in_a_written_file_stops_the_build(tmp_path, monkeypatch):
     root = fake_project(tmp_path)
-    monkeypatch.setattr(sb, "readme_text", lambda modules, root: f"A demo for the {PLANTED_FRAMING_WORD}" + chr(10))
+    monkeypatch.setattr(
+        sb, "readme_text", lambda modules, root, url=None: f"A demo for the {PLANTED_FRAMING_WORD}" + chr(10)
+    )
     with pytest.raises(sb.BundleError, match=f"framing word '{PLANTED_FRAMING_WORD}'"):
-        sb.build(tmp_path / "out", root)
+        sb.build(tmp_path / "out", root, TEST_URL)
 
 
 def test_a_framing_word_in_a_data_file_is_not_a_hit(tmp_path):
     """Article titles and the keyword word list are public data, not our wording: only the leak scan covers them."""
     root = fake_project(tmp_path)
     write(root, "data/retrieval/vocabulary.json", json.dumps(PLANTED_DATA_WORDS))
-    assert sb.build(tmp_path / "out", root)
+    assert sb.build(tmp_path / "out", root, TEST_URL)
 
 
 # --- the app file and the README ------------------------------------------------------------------------------------
@@ -284,6 +288,73 @@ def test_the_readme_header_names_the_sdk_and_python_and_the_body_carries_the_sta
     assert fields["python_version"] == '"3.12"'
     assert fields["app_file"] == "app.py"
     assert citations.NON_DIAGNOSTIC_STATEMENT in text and citations.ATTRIBUTION_LINE in text
+
+
+# --- the hosted folder must carry the link to the attribution file -----------------------------------------------------
+
+
+def test_the_readme_points_to_the_attribution_file_with_the_same_line_as_the_page():
+    text = sb.readme_text(sb.closure(), attribution_url=TEST_URL)
+    assert sb.page_logic.attribution_pointer(TEST_URL) in text and f'href="{TEST_URL}" target="_blank"' in text
+
+
+@pytest.mark.parametrize("address", ["", "http://example.org/a", "not a link"])
+def test_the_build_refuses_without_a_plain_https_attribution_address_and_writes_nothing(tmp_path, address):
+    root = fake_project(tmp_path)
+    dest = tmp_path / "out"
+    with pytest.raises(sb.BundleError, match="attribution address is not set"):
+        sb.build(dest, root, address)
+    assert not dest.exists()
+
+
+def test_by_default_the_build_uses_the_address_the_copied_page_will_show(tmp_path, monkeypatch):
+    # The default is the page's own constant, read at build time; test both states by setting it, never by reading
+    # whatever the repository holds today (it is empty until publication, then filled).
+    root = fake_project(tmp_path)
+    monkeypatch.setattr(sb.page_logic, "ATTRIBUTION_URL", TEST_URL)
+    sb.build(tmp_path / "out", root)
+    assert f'href="{TEST_URL}"' in (tmp_path / "out" / "README.md").read_text(encoding="utf-8")
+    monkeypatch.setattr(sb.page_logic, "ATTRIBUTION_URL", "")
+    with pytest.raises(sb.BundleError, match="attribution address is not set"):
+        sb.build(tmp_path / "out2", root)
+
+
+# --- the build command reports a refusal as one plain line ------------------------------------------------------------
+
+
+def test_the_build_command_prints_a_refusal_as_one_plain_line_and_fails(monkeypatch, capsys):
+    # The real build with no address set: it refuses before writing anything, so the real output folder is never touched.
+    from navigator.ui import __main__ as launcher
+
+    monkeypatch.setattr(sb.page_logic, "ATTRIBUTION_URL", "")
+    assert launcher.main(["--build-space"]) == 1
+    out, err = capsys.readouterr()
+    assert err.startswith("The Space folder was not built: the attribution address is not set")
+    assert "ATTRIBUTION_URL" in err and "Traceback" not in err + out and len(err.strip().splitlines()) == 1
+    assert "Wrote" not in out  # the success line is not printed
+
+
+def test_the_build_command_reports_every_kind_of_refusal_the_same_way(monkeypatch, capsys):
+    from navigator.ui import __main__ as launcher
+
+    def refuse():
+        raise sb.BundleError("hygiene scan failed, folder removed")
+
+    monkeypatch.setattr(sb, "build", refuse)
+    assert launcher.main(["--build-space"]) == 1
+    assert capsys.readouterr().err == "The Space folder was not built: hygiene scan failed, folder removed\n"
+
+
+def test_the_build_command_does_not_hide_a_real_bug(monkeypatch):
+    # Only the build's own refusal is a message; any other error is a defect and must keep its traceback.
+    from navigator.ui import __main__ as launcher
+
+    def broken():
+        raise ValueError("a bug")
+
+    monkeypatch.setattr(sb, "build", broken)
+    with pytest.raises(ValueError, match="a bug"):
+        launcher.main(["--build-space"])
 
 
 def test_the_readme_lists_every_shipped_file_under_its_folder_with_counts_read_from_the_build():
@@ -319,7 +390,7 @@ def test_a_folder_the_readme_does_not_describe_stops_the_build(tmp_path):
         extra={"navigator/newgroup/__init__.py": "", "navigator/newgroup/thing.py": ""},
     )
     with pytest.raises(sb.BundleError, match="does not describe it"):
-        sb.build(tmp_path / "out", root)
+        sb.build(tmp_path / "out", root, TEST_URL)
 
 
 @pytest.mark.skipif(not (REAL_ROOT / ".git").exists(), reason="not a git checkout (for example a source archive)")
@@ -347,7 +418,7 @@ print(chosen_setup(), len(load_number()), len(vocab.topics), len(vocab.journals)
 def test_the_built_folder_alone_imports_the_page_and_reads_its_three_data_files(tmp_path):
     """Run from the built folder with nothing else on the path: what the page reads at start must be inside it."""
     dest = tmp_path / "bundle"
-    sb.build(dest)
+    sb.build(dest, attribution_url=TEST_URL)
     run = subprocess.run(
         [sys.executable, "-I", "-c", FROM_THE_BUNDLE, str(dest)],
         cwd=tmp_path,

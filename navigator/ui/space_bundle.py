@@ -44,6 +44,9 @@ from navigator.embeddings.build import framing_words
 from navigator.records import scan_for_leaks
 from navigator.retrieval import citations, rerankers
 
+# page_logic: the attribution file's address and the line that points to it (the page and this README share them)
+from navigator.ui import page_logic
+
 ROOT = navigator.PROJECT_ROOT
 SPACE_DIR = "space"  # the output folder, relative to the project root
 START_MODULE = "navigator.ui.app"
@@ -271,8 +274,11 @@ def organisation_text(modules: list[str], root: Path = ROOT) -> str:
     return "\n".join(lines) + "\n"
 
 
-def readme_text(modules: list[str], root: Path = ROOT) -> str:
-    """The Space's README: the settings header the host reads, a short description, then how the folder is organised."""
+def readme_text(modules: list[str], root: Path = ROOT, attribution_url: str | None = None) -> str:
+    """The Space's README: the settings header the host reads, a short description, then how the folder is organised.
+
+    `attribution_url` defaults to the page's own address constant, so the README and the page point to the same file.
+    """
     return (
         "---\n"
         "title: Medical VectorDB Navigator\n"
@@ -287,6 +293,7 @@ def readme_text(modules: list[str], root: Path = ROOT) -> str:
         "its source, licence and a link to the article. This demo shows search and citations only.\n\n"
         f"{citations.NON_DIAGNOSTIC_STATEMENT}\n\n"
         f"{citations.ATTRIBUTION_LINE}\n\n"
+        f"{page_logic.attribution_pointer(attribution_url)}\n\n"
         f"{organisation_text(modules, root)}"
     )
 
@@ -308,12 +315,22 @@ def scan(folder: Path) -> list[str]:
     return hits
 
 
-def build(dest: Path | None = None, root: Path = ROOT) -> list[str]:
+def build(dest: Path | None = None, root: Path = ROOT, attribution_url: str | None = None) -> list[str]:
     """Write the folder, scan it, and return its file paths. Refuses to touch anything but its own output.
 
     `dest` defaults to `space/` under the project root, which is replaced on every build (it is generated and
     git-ignored). Any other destination must not exist yet or must be empty.
+    Refuses, before writing anything, while the attribution file's address is not a plain https link: the hosted page
+    is public, so it must link to the authors and licences of the articles it quotes. `attribution_url` defaults to the
+    page's constant (the value the copied page will show); tests pass their own address.
     """
+    url = page_logic.ATTRIBUTION_URL if attribution_url is None else attribution_url
+    if not page_logic.safe_link(url):
+        raise BundleError(
+            "the attribution address is not set: put the https address of "
+            f"{page_logic.ATTRIBUTION_FILE} in the published repository into ATTRIBUTION_URL "
+            "(navigator/ui/page_logic.py), then build again"
+        )
     dest = dest or root / SPACE_DIR
     if dest.exists() and any(dest.iterdir()):
         if dest.resolve() != (root / SPACE_DIR).resolve():
@@ -328,7 +345,7 @@ def build(dest: Path | None = None, root: Path = ROOT) -> list[str]:
         elif relative == "requirements.txt":
             target.write_text(requirements_text(modules, root), encoding="utf-8")
         elif relative == "README.md":
-            target.write_text(readme_text(modules, root), encoding="utf-8")
+            target.write_text(readme_text(modules, root, url), encoding="utf-8")
         else:
             source = root / relative
             if not source.is_file():

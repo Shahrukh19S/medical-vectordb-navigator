@@ -17,6 +17,9 @@ from types import SimpleNamespace
 from typing import ClassVar
 
 import numpy as np
+
+# pinecone: the search library's real error classes, raised by the fake index in the failure-message tests
+import pinecone
 import pytest
 from test_retrieval_filter_checks import SMALL_VOCAB, FakeReranker, FilteringIndex
 
@@ -80,13 +83,57 @@ def every_view():
 def test_no_result_repeats_the_notices_because_the_page_shows_them_once_as_a_fixed_block():
     views = every_view()
     assert len(views) == 9
-    repeated = [n for n, v in views.items() if ct.NON_DIAGNOSTIC_STATEMENT in v or ct.ATTRIBUTION_LINE in v]
+    pointer = pl.attribution_pointer("").split(":")[0]  # "Authors and licence of every article"
+    repeated = [
+        n for n, v in views.items() if ct.NON_DIAGNOSTIC_STATEMENT in v or ct.ATTRIBUTION_LINE in v or pointer in v
+    ]
     assert repeated == []
 
 
-def test_the_fixed_notice_block_holds_both_notices_with_the_statement_first_and_bold():
+def test_the_fixed_notice_block_holds_the_statement_first_and_bold_then_the_attribution_then_its_pointer():
     block = pl.notices_markdown()
-    assert block.startswith(f"**{ct.NON_DIAGNOSTIC_STATEMENT}**") and block.endswith(ct.ATTRIBUTION_LINE)
+    assert block.startswith(f"**{ct.NON_DIAGNOSTIC_STATEMENT}**")
+    assert block.index(ct.ATTRIBUTION_LINE) < block.index("Authors and licence of every article")
+    assert block.endswith(pl.attribution_pointer())
+
+
+# --- the pointer to the attribution file -------------------------------------------------------------------------------
+
+URL = "https://example.org/project/blob/main/manifest/ATTRIBUTION.md"
+
+
+def test_with_no_address_the_pointer_names_the_file_without_a_link():
+    line = pl.attribution_pointer("")
+    assert line == "Authors and licence of every article: manifest/ATTRIBUTION.md in the project's repository."
+    assert "<a " not in line and "](" not in line
+
+
+def test_with_an_https_address_the_pointer_is_a_link_that_opens_in_a_new_tab():
+    assert pl.attribution_pointer(URL) == (
+        "Authors and licence of every article: "
+        f'<a href="{URL}" target="_blank" rel="noopener noreferrer">manifest/ATTRIBUTION.md (CLICK TO READ)</a>.'
+    )
+
+
+@pytest.mark.parametrize(
+    "bad", ["http://example.org/a", "javascript:alert(1)", "https://x.org/a b", "https://x.org/a)"]
+)
+def test_an_address_that_is_not_a_plain_https_link_is_never_made_a_link(bad):
+    line = pl.attribution_pointer(bad)
+    assert "<a " not in line and "](" not in line and bad not in line
+
+
+def test_a_quote_in_the_address_cannot_end_the_link_attribute_early():
+    # a plain https address with no space can still hold a quote; escaped, it stays inside href
+    line = pl.attribution_pointer('https://example.org/a"onmouseover="x')
+    assert 'href="https://example.org/a&quot;onmouseover=&quot;x"' in line and '"onmouseover="' not in line
+
+
+def test_the_block_reads_the_address_when_it_is_built_not_when_the_module_was_loaded(monkeypatch):
+    monkeypatch.setattr(pl, "ATTRIBUTION_URL", URL)
+    assert f'href="{URL}" target="_blank"' in pl.notices_markdown()
+    monkeypatch.setattr(pl, "ATTRIBUTION_URL", "")
+    assert "<a " not in pl.notices_markdown()
 
 
 def test_the_views_really_differ_so_the_check_above_is_not_vacuous():
@@ -102,6 +149,102 @@ def test_the_views_really_differ_so_the_check_above_is_not_vacuous():
 def test_a_failure_shows_a_plain_message_and_never_the_error_text():
     view = search(engine(ix=Boom()), "a question")
     assert "did not complete" in view and "secret-key-12345" not in view and "RuntimeError" not in view
+
+
+# --- the search failure message depends on the kind of failure ---------------------------------------------------------
+# The search library retries a busy or failing service on its own; when it gives up it raises one of its error classes.
+# These tests raise the REAL classes from the library (not look-alikes), so a renamed or moved class fails here.
+
+# A fake key value built from pieces, so this file never holds a literal that looks like a key.
+PLANTED_VALUE = "pc" + "-planted-" + "value-9876"
+
+
+def failing(error: BaseException) -> FilteringIndex:
+    """A fake index whose search raises `error`."""
+
+    class Failing(FilteringIndex):
+        def search(self, *args, **kwargs):
+            raise error
+
+    return Failing()
+
+
+@pytest.mark.parametrize(
+    ("error", "local", "hosted"),
+    [
+        (pinecone.RateLimitError(f"too many {PLANTED_VALUE}", 429), pl.SEARCH_REFUSING, pl.SEARCH_REFUSING),
+        (pinecone.UnauthorizedError(f"bad key {PLANTED_VALUE}", 401), pl.SEARCH_KEY_REFUSED, pl.SEARCH_UNAVAILABLE),
+        (pinecone.ForbiddenError(f"forbidden {PLANTED_VALUE}", 403), pl.SEARCH_KEY_REFUSED, pl.SEARCH_UNAVAILABLE),
+        (pinecone.ServiceError(f"unavailable {PLANTED_VALUE}", 503), pl.SEARCH_FAILED, pl.SEARCH_FAILED),
+        (pinecone.ApiError(f"bad request {PLANTED_VALUE}", 400), pl.SEARCH_FAILED, pl.SEARCH_FAILED),
+        (pinecone.PineconeTimeoutError(f"timed out {PLANTED_VALUE}"), pl.SEARCH_FAILED, pl.SEARCH_FAILED),
+        (pinecone.PineconeConnectionError(f"no route {PLANTED_VALUE}"), pl.SEARCH_FAILED, pl.SEARCH_FAILED),
+        (RuntimeError(f"anything else {PLANTED_VALUE}"), pl.SEARCH_FAILED, pl.SEARCH_FAILED),
+    ],
+    ids=["429", "401", "403", "503", "400", "timeout", "connection", "other"],
+)
+def test_each_kind_of_search_failure_gets_its_own_message_on_each_page(error, local, hosted):
+    for is_hosted, expected in ((False, local), (True, hosted)):
+        view = search(engine(ix=failing(error), hosted=is_hosted), "a question")
+        assert expected in view
+        # never the error's own text, its class name or a setting value
+        assert PLANTED_VALUE not in view and type(error).__name__ not in view
+        # exactly one failure message, so a wrong branch cannot pass by sharing words with the right one
+        assert (
+            sum(m in view for m in (pl.SEARCH_FAILED, pl.SEARCH_REFUSING, pl.SEARCH_KEY_REFUSED, pl.SEARCH_UNAVAILABLE))
+            == 1
+        )
+
+
+def test_the_hosted_page_never_names_the_key_and_the_local_page_does():
+    refused = pinecone.UnauthorizedError("bad key", 401)
+    assert "PINECONE_API_KEY" in search(engine(ix=failing(refused)), "a question")
+    assert "PINECONE_API_KEY" not in search(engine(ix=failing(refused), hosted=True), "a question")
+
+
+class StatusOnly(Exception):
+    """An error from another wrapper that carries only an HTTP status, not one of the library's classes."""
+
+    def __init__(self, status_code):
+        super().__init__("wrapped")
+        self.status_code = status_code
+
+
+@pytest.mark.parametrize(
+    ("status", "expected"),
+    [
+        (429, pl.SEARCH_REFUSING),
+        (401, pl.SEARCH_KEY_REFUSED),
+        (403, pl.SEARCH_KEY_REFUSED),
+        (500, pl.SEARCH_FAILED),
+        ("429", pl.SEARCH_FAILED),
+        (None, pl.SEARCH_FAILED),
+    ],
+)
+def test_the_http_status_decides_when_the_error_is_not_one_of_the_librarys_classes(status, expected):
+    # a status that is not a whole number (text, or missing) is not trusted: the plain message
+    assert pl.search_failure_message(StatusOnly(status), hosted=False) == expected
+
+
+@pytest.mark.parametrize(
+    ("error", "expected"),
+    [
+        (pinecone.RateLimitError("busy", 429), pl.SEARCH_REFUSING),
+        (pinecone.UnauthorizedError("bad key", 401), pl.SEARCH_KEY_REFUSED),
+        (pinecone.ForbiddenError("forbidden", 403), pl.SEARCH_KEY_REFUSED),
+    ],
+)
+def test_the_librarys_class_decides_even_when_the_error_carries_no_usable_status(error, expected):
+    # the class alone must be enough (a future version could carry the status elsewhere): blank the status and check
+    error.status_code = None
+    assert pl.search_failure_message(error, hosted=False) == expected
+
+
+def test_a_failed_search_still_counts_once_against_the_hosted_daily_limit():
+    # the limit is taken before the search, once per reader search; the library's own retries never reach it
+    hosted = engine(ix=failing(pinecone.RateLimitError("busy", 429)), hosted=True, limit=2)
+    results = [search(hosted, "a question") for _ in range(3)]
+    assert [pl.SEARCH_REFUSING in r for r in results] == [True, True, False] and "used up" in results[2]
 
 
 # --- hosted mode has no answer path ------------------------------------------------------------------------------------
@@ -144,6 +287,58 @@ def test_the_answer_function_labels_the_model_and_survives_no_reply():
             raise providers.ProvidersExhausted([])
 
     assert "No answer" in pl.build_answer_fn(Broken())("a question", passages)
+
+
+# --- when no answer is written, the card says why ----------------------------------------------------------------------
+
+
+def one_passage():
+    return [(ct.citation("c1a", FilteringIndex().fetch("n", ["c1a"], []).documents["c1a"]), "text")]
+
+
+def test_with_no_answer_model_available_the_card_names_each_setting_to_fix_and_no_value(monkeypatch):
+    # The real answer chain with nothing configured: no Google project, no OpenRouter key, and an Ollama address where
+    # nothing listens. A search key VALUE sits in the environment and must never reach the card.
+    from navigator.generation import providers
+
+    monkeypatch.delenv("GOOGLE_CLOUD_PROJECT", raising=False)
+    monkeypatch.delenv("OPENROUTER_API_KEY", raising=False)
+    monkeypatch.setenv("OLLAMA_API_BASE", "http://127.0.0.1:9")
+    monkeypatch.setenv("PINECONE_API_KEY", PLANTED_VALUE)
+    card = pl.build_answer_fn(providers.ProviderChain())("a question", one_passage())
+    assert card.startswith("### No answer") and pl.NO_ANSWER in card
+    assert "Google Cloud (Vertex): not configured: GOOGLE_CLOUD_PROJECT" in card
+    assert "OpenRouter: not configured: OPENROUTER_API_KEY" in card
+    assert "Ollama (on this computer): Ollama is not reachable at http://127.0.0.1:9" in card
+    assert PLANTED_VALUE not in card
+
+
+def test_a_model_tried_twice_with_the_same_outcome_is_listed_once_and_markup_is_escaped():
+    from navigator.generation import providers
+
+    attempts = [
+        providers.Attempt("vertex", "m", "failed", "ServerError HTTP 503"),
+        providers.Attempt("vertex", "m", "failed", "ServerError HTTP 503"),
+        providers.Attempt("custom", "m", "skipped", "<b>odd</b>"),
+    ]
+    card = pl.no_answer_markdown(attempts)
+    assert card.count("Google Cloud (Vertex): ServerError HTTP 503") == 1
+    assert "custom: &lt;b&gt;odd&lt;/b&gt;" in card and "<b>" not in card  # an unknown name is shown as it is
+
+
+def test_with_no_recorded_attempt_the_card_has_no_empty_reason_list():
+    card = pl.no_answer_markdown([])
+    assert card == f"### No answer\n\n{pl.NO_ANSWER}" and "Why" not in card
+
+
+def test_an_answer_step_that_fails_in_any_way_leaves_the_passages_and_shows_a_plain_card():
+    def broken(question, passages):
+        raise ValueError(f"unexpected {PLANTED_VALUE}")
+
+    views = pl.run_search(engine(answer_fn=broken), "a question", want_answer=True)
+    assert views.answer == pl.ANSWER_FAILED
+    assert "best passages" in views.passages  # the evidence found is still shown
+    assert PLANTED_VALUE not in shown(views) and "ValueError" not in shown(views)
 
 
 def test_the_mode_comes_from_the_hosts_variable_or_an_explicit_flag():
