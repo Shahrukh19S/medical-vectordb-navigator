@@ -23,12 +23,13 @@ unchanged chunk keeps its ID on every re-run. If one article repeats the same bo
 repeat adds its occurrence number (2, 3, ...) to the array, and the report counts it.
 """
 
-# collections.Counter: per-article tallies of every kind of cut, for the report
 # hashlib: the SHA-256 behind every chunk ID
 import hashlib
 
 # json: the ID's input is a JSON array, so its serialisation is exact and documented
 import json
+
+# collections.Counter: per-article tallies of every kind of cut, for the report
 from collections import Counter
 
 # collections.abc.Callable: the counting rule arrives as a function text -> tokens (real tokenizers or a test fake)

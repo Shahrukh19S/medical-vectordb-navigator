@@ -1,6 +1,6 @@
 """Clean text: turn each manifest article's JATS XML into clean, readable text blocks, then freeze them.
 
-Commands (`uv run python -m navigator.text <command>`), added step by step:
+Commands (`uv run python -m navigator.text <command>`):
 - inventory - count what the 500 articles' XML contains (element kinds, section titles, abstract types, boxes,
   cross-reference types), so the keep or drop rules are drawn from measured facts, not guesses;
 - build - extract every article under the approved rules (`rules.py`, `extract.py`): writes the clean text to

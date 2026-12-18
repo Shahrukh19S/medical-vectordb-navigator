@@ -20,7 +20,7 @@ import hashlib
 # json: the reviewer files and output files
 import json
 
-RUN_TOKEN_BUDGET = 60_000  # estimated tokens of item files per run (about 3 or 4 items)
+RUN_TOKEN_BUDGET = 60_000  # the first run plan's size (key_review_runs.json); the runs actually used ran at 90,000
 CHARS_PER_TOKEN = 4  # the size estimate used to pack runs (measured sizes: median about 16.6K tokens per item)
 MAX_QUOTE_WORDS = 40
 MAX_NOTE_WORDS = 25

@@ -336,3 +336,5 @@ def sections(root: Path = ROOT) -> list[str]:
     except (ValueError, KeyError, TypeError, ZeroDivisionError) as error:  # json errors are ValueErrors too
         # A tab must never take the page down: a record this page cannot read becomes a message in the tab.
         return [f"The measurement record could not be read: {error!r}."]
+    except Exception as error:  # noqa: BLE001 - any other failure (a record that is not a dict, a disk error) too
+        return [f"The measurement record could not be read: {error!r}."]

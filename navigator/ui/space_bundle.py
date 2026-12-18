@@ -55,7 +55,7 @@ START_MODULE = "navigator.ui.app"
 # which the hosted page does not have (its function-level imports are never reached there); the launch command
 # starts the local page; this module writes the bundle; the operations package (the local page's "Cost and speed" tab
 # and the measurement tools) is imported only when the page is not hosted; the evaluation package (the judge, the
-# key's references and, later, the held-out opening) is never part of the hosted page.
+# key's references and the held-out opening) is never part of the hosted page.
 EXCLUDED = (
     "navigator.generation",
     "navigator.ui.__main__",
@@ -98,7 +98,8 @@ app.run_hosted(spaces.GPU)
 
 
 class BundleError(Exception):
-    """The folder could not be built safely: an output folder in the way, a package missing, or a scan hit."""
+    """The folder could not be built safely or completely: the attribution address unset, an output folder in the
+    way, a package or data file missing, a relative import, or a scan hit."""
 
 
 def module_file(name: str, root: Path = ROOT) -> Path | None:
@@ -203,8 +204,10 @@ GROUP_ROLES = {  # in the order the README lists them
     "the reranker that orders the final five, and the citations attached to each passage.",
     "embeddings": "loads the model that turns a question into a vector (bge-m3) and checks its weights. Some files "
     "here are present only because other modules import them.",
-    "chunks": "pinned model versions and tokenizer helpers.",
-    "answer_key": "only the keyword-scoring maths the search uses (the evaluation answer key itself is not here).",
+    "chunks": "pinned model versions, tokenizer helpers and the passage-fit check, present because other modules "
+    "import them.",
+    "answer_key": "the keyword-scoring maths the search uses, plus one file-layout module another module imports "
+    "(the evaluation answer key itself is not here).",
     TOP_LEVEL: "the package marker and a shared file writer.",
 }
 
@@ -337,20 +340,24 @@ def build(dest: Path | None = None, root: Path = ROOT, attribution_url: str | No
             raise BundleError(f"{dest} exists and is not empty; the bundle only replaces its own space/ folder")
         shutil.rmtree(dest)
     modules = closure(root)
-    for relative in expected_files(root):
-        target = dest / relative
-        target.parent.mkdir(parents=True, exist_ok=True)
-        if relative == "app.py":
-            target.write_text(SHIM, encoding="utf-8")
-        elif relative == "requirements.txt":
-            target.write_text(requirements_text(modules, root), encoding="utf-8")
-        elif relative == "README.md":
-            target.write_text(readme_text(modules, root, url), encoding="utf-8")
-        else:
-            source = root / relative
-            if not source.is_file():
-                raise BundleError(f"{relative} is missing; build it first (it is read by the page at start)")
-            shutil.copyfile(source, target)
+    try:
+        for relative in expected_files(root):
+            target = dest / relative
+            target.parent.mkdir(parents=True, exist_ok=True)
+            if relative == "app.py":
+                target.write_text(SHIM, encoding="utf-8")
+            elif relative == "requirements.txt":
+                target.write_text(requirements_text(modules, root), encoding="utf-8")
+            elif relative == "README.md":
+                target.write_text(readme_text(modules, root, url), encoding="utf-8")
+            else:
+                source = root / relative
+                if not source.is_file():
+                    raise BundleError(f"{relative} is missing; build it first (it is read by the page at start)")
+                shutil.copyfile(source, target)
+    except BundleError:
+        shutil.rmtree(dest, ignore_errors=True)  # never leave a half-written folder where it could be uploaded
+        raise
     hits = scan(dest)
     if hits:
         shutil.rmtree(dest)  # never leave a folder that failed its scan where it could be uploaded

@@ -66,7 +66,7 @@ def _headings(categories: ET.Element | None, inherited: str | None = None) -> li
 
 
 def read_jats(xml_bytes: bytes) -> JatsFacts:
-    """Parse JATS XML and return the licence URL (with the form it came from) and the body word count."""
+    """Parse JATS XML: the licence URL and its form, the body word count, the article-type headings and the body text."""
     root = ET.fromstring(xml_bytes)  # PMC XML; ElementTree resolves no external entities
     url, form = None, "none"
     licences = root.findall(".//front//permissions/license") or root.findall(".//permissions/license")

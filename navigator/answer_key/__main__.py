@@ -1042,9 +1042,7 @@ def main() -> None:
     parser.add_argument("--overwrite", action="store_true", help="replace an existing record")
     parser.add_argument("--out", type=Path, help="write into this folder instead (the re-run comparison)")
     parser.add_argument("--plants", action="store_true", help="drafts: report the plant items")
-    parser.add_argument(
-        "--budget", type=int, help="runs2: tokens per run (step 5 default 60000; a round uses step 5's)"
-    )
+    parser.add_argument("--budget", type=int, help="runs2: tokens per run (step 5 ran at 90000; a round uses step 5's)")
     parser.add_argument("--round", type=int, default=0, help="drafts and the step 5 commands: one replacement round")
     parser.add_argument("--previous", type=Path, help="replace-seal, round 2 on: the record this seal follows")
     args = parser.parse_args()

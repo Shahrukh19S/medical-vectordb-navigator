@@ -26,7 +26,7 @@ How the draw works:
 Everything committed is ids and counts; no article text is written.
 """
 
-# collections.Counter: section-mix tallies
+# collections.defaultdict: articles grouped per stratum and per article
 import collections
 
 # hashlib: the chunk-file check and the salted hash of the plant pool

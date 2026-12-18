@@ -32,7 +32,8 @@ live-demo/
 # --- Downloaded data and model caches (large, licence-bearing; fetched by a documented step, never committed) ---
 data/raw/
 data/cache/
-# the frozen candidate pool (full search results, dated); only its SHA-256 and counts are committed
+# the candidate pool's working path: the gate reads it here. The frozen pool itself is committed as
+# manifest/pool.json (metadata only, its SHA-256 in manifest/manifest.json); a rebuild copies it here
 data/pool/
 data/runs/
 # clean article text and frozen chunks: full article text, so it stays out of git; only reports are committed

@@ -48,7 +48,8 @@ CORE_FIELDS = (
     "license",
     "language",
 )
-# The NCBI fields the gate reads.
+# The NCBI fields the probe records and the fixtures keep (the gate reads license_code, is_retracted,
+# is_historical_ocr and xml_url).
 NCBI_FIELDS = (
     "pmcid",
     "version",
@@ -83,7 +84,7 @@ def probe_article(fetcher: Fetcher, pmcid: str, core: dict | None) -> dict:
             "license": core.get("license"),
             "language": core.get("language"),
             "pubTypeList": core.get("pubTypeList"),
-            "journal": (core.get("journalInfo") or {}).get("journal", {}).get("title"),
+            "journal": ((core.get("journalInfo") or {}).get("journal") or {}).get("title"),  # a null journal too
             "licence_family": licences.family_from_code(core.get("license")),
         }
     try:

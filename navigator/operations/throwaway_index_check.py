@@ -13,9 +13,10 @@ polls, with a time limit, instead of reading once. The same is true of the spars
 the real index was built in two stages (upsert, then the keyword weights written by `documents.update`), so the copy is
 built in the same two stages.
 
-Three modes (`python -m navigator.operations throwaway-check`):
+Modes (`python -m navigator.operations throwaway-check`):
 - `--preview`: no Pinecone call at all. Prints the sample, the names, the steps and the write-unit estimate.
-- no flag: the live run (it writes to Pinecone, so it only runs when asked for with --go). Writes a replaceable result file.
+- no flag: the same plan, then a note that nothing was run.
+- `--go`: the live run (it writes to Pinecone, so it runs only when asked for). Writes a replaceable result file.
 - `--record`: promotes that result, unchanged, to the permanent write-once record (only if every step passed).
 """
 

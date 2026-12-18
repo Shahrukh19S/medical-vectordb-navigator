@@ -228,7 +228,7 @@ def categories(pub_types: str | list[str] | None) -> list[str]:
     """Every category the types fall into, in `CATEGORY_ORDER` (the first one is what `classify` returns).
 
     The "-publisher-only" categories mean the label came only from the publisher's spelling, never PubMed's,
-    so setting (a) can skip them.
+    so `publisher_types_count=False` can skip them.
     """
     types = split_types(pub_types)
     found = []

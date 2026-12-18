@@ -91,7 +91,7 @@ NON_RESEARCH_HEADINGS = {
     "consensus statement",
 }
 
-# The fixed list of exclusion reasons, in the order the checks run.
+# The fixed list of exclusion reasons, roughly in pipeline order (a reason can be raised at more than one stage).
 REASONS = (
     "manual_exclusion",
     "details_missing",

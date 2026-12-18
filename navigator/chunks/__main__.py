@@ -36,6 +36,7 @@ from navigator.chunks.audit import audit_set
 from navigator.chunks.build import CHUNKS_FILE, REPORT_FILE, build, write
 from navigator.chunks.fit import FitError
 from navigator.chunks.run import RunError, edge_check, edge_set, load_context, window
+from navigator.chunks.split import SplitError
 from navigator.records import write_record
 
 COMMANDS = ["edge-set", "edge-check", "window", "build", "report", "show", "audit-set"]
@@ -139,7 +140,7 @@ def main(argv: list[str] | None = None) -> int:
                 f"expected {record['expected_total']} for {record['corpus_kept_words']} words; "
                 f"window {record['window'][0]} to {record['window'][1]}"
             )
-    except (RunError, FitError) as error:
+    except (RunError, FitError, SplitError) as error:
         print(f"STOP: {error}")
         return 2
     return 0

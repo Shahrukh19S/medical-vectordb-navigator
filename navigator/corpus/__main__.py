@@ -1,6 +1,6 @@
 """Command line for the corpus pipeline: `uv run python -m navigator.corpus <command>`.
 
-Commands are added stage by stage; each one is described in `navigator/corpus/__init__.py`.
+Each command is described in `navigator/corpus/__init__.py`.
 """
 
 # argparse: the command-line interface

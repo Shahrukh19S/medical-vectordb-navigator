@@ -28,7 +28,7 @@ from navigator.chunks.split import line_spans, sentence_spans
 
 LINE_BREAK_SAMPLE = 5
 
-# criterion name -> (how it is measured, the unit shown in the listing)
+# criterion name -> the unit shown in the listing
 CRITERIA = {
     "longest block": "tokens",
     "longest title": "tokens",

@@ -109,7 +109,8 @@ def chunk_and_check(articles: list[dict], context: Context) -> Checked:
     """Chunk the articles, prove the guarantees on every chunk, and run every per-model check.
 
     Raises RunError on a broken guarantee (a body that is not an exact slice, a body or header over its
-    budget) and FitError (from `fit_all`) on a chunk that does not fit a model.
+    budget), SplitError (from the splitter) on text it cannot cut, and FitError (from `fit_all`) on a chunk that
+    does not fit a model.
     """
     chunks, tally, body_tokens, header_tokens = [], Counter(), [], []
     for article in articles:

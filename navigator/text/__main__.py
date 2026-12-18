@@ -1,6 +1,6 @@
 """Command line for clean text: `uv run python -m navigator.text <command>`.
 
-Commands are added step by step; each one is described in `navigator/text/__init__.py`.
+Each command is described in `navigator/text/__init__.py`.
 """
 
 # argparse: the command-line interface

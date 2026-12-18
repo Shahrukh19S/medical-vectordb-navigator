@@ -4,6 +4,7 @@
   two notices every view carries). No Gradio, no GPU: tests call it directly.
 - `app.py`: draws the page and connects its controls to those functions; loads the models once.
 - `__main__.py`: the command that launches it.
+- `space_bundle.py`: writes the folder uploaded to the hosting Space (`--build-space`).
 
 The same code serves the local page and the hosted page; the hosted one has no written-answer path.
 """

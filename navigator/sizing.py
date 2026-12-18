@@ -18,7 +18,8 @@ from dataclasses import asdict, dataclass
 STARTER_STORAGE_BYTES = 2_000_000_000  # 2 GB, decimal (Pinecone bills storage in decimal GB)
 STARTER_MONTHLY_WRITE_UNITS = 2_000_000
 
-# --- Corpus assumptions (estimates until the corpus is built; replace with measured values then) ---
+# --- Corpus assumptions (the pre-build estimates behind the smoke record's table; the measured sizes are passed in
+# by navigator/chunks/build.py, so these defaults are kept as they are) ---
 # About 12,500 chunks: 500 articles x about 25 chunks each (an estimate from the source dataset's size).
 DEFAULT_CHUNKS = 12_500
 # Text stored per chunk: about 448 tokens of header plus body, at roughly 4 to 5 characters per token.

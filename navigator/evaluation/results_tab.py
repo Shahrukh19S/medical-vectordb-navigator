@@ -341,6 +341,8 @@ def _safe(build: Callable[[], str], what: str) -> str:
     except (ValueError, KeyError, TypeError, IndexError, ZeroDivisionError) as error:  # json errors are ValueErrors
         # A tab must never take the page down: a record this page cannot read becomes a message in the tab.
         return f"The {what} section could not be read: {error!r}."
+    except Exception as error:  # noqa: BLE001 - any other failure too (e.g. the key loader refusing changed passages)
+        return f"The {what} section could not be read: {error!r}."
 
 
 def _required(relative: str, root: Path) -> dict:

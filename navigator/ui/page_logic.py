@@ -41,8 +41,9 @@ from typing import Any
 from navigator.retrieval import citations, filters
 
 # The hosted page answers at most this many searches a day, all readers together. Sized from the measured size of
-# what one search fetches (about 92 KB, at most 108 KB, over 5 questions): 100 searches a day is at most about
-# 11 MB a day, about a third of the free plan's 1 GB monthly return limit, which leaves room for testing.
+# what one search fetches (about 92 KB on average, at most about 124 KB, over the 85 searches recorded in
+# results/operations_cost_speed.json): 100 searches a day is at most about 12.7 MB a day, under 40 percent of the
+# free plan's 1 GB monthly return limit, which leaves room for testing.
 HOSTED_DAILY_CAP = 100
 MAX_QUESTION_CHARS = 500  # bounds the work one search can ask of the models
 PAGE_EXCERPT_CHARACTERS = 600  # how much of each passage the page shows
