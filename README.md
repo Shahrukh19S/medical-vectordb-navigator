@@ -6,9 +6,18 @@ Run locally with your own model keys, it can also write a short answer from thos
 
 > **Not medical advice:** passages from research articles, for reading the evidence, not for diagnosis.
 
-| The local search page | The Pinecone console |
-| --- | --- |
-| ![The local search page: a question about insulin resistance, the five best passages with their citations and sources, and the time each search stage took](assets/local-search.gif) | ![The Pinecone console: the index with its 12,364 records, a search using Pinecone's own built-in full-text search, the index schema, and the metrics graphs](assets/pinecone-console.gif) |
+<table>
+  <tr>
+    <td width="50%"><img src="assets/local-search.gif" alt="The local search page: a question about insulin resistance, the five best passages with their citations and sources, and the time each search stage took"></td>
+    <td width="50%"><img src="assets/pinecone-console.gif" alt="The Pinecone console: the index with its 12,364 records, a search using Pinecone's own built-in full-text search, the index schema, and the metrics graphs"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>The local search page.</b> The demo question on the local page: the five best passages,
+    each with its citation and a link to the article on PMC, and the time each search stage took.</td>
+    <td valign="top"><b>The Pinecone console.</b> The index with its 12,364 records, a search using Pinecone's own
+    built-in full-text search (not this project's hybrid search), the index schema and the metrics graphs.</td>
+  </tr>
+</table>
 
 ## What it does
 
