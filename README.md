@@ -6,6 +6,10 @@ Run locally with your own model keys, it can also write a short answer from thos
 
 > **Not medical advice:** passages from research articles, for reading the evidence, not for diagnosis.
 
+| The local search page | The Pinecone console |
+| --- | --- |
+| ![The local search page: a question about insulin resistance, the five best passages with their citations and sources, and the time each search stage took](assets/local-search.gif) | ![The Pinecone console: the index with its 12,364 records, a search using Pinecone's own built-in full-text search, the index schema, and the metrics graphs](assets/pinecone-console.gif) |
+
 ## What it does
 
 It was built in nine steps, in this order. Each step freezes its output before the next one starts, so every later result traces back to fixed inputs, and no choice could be tuned toward the scores it was judged by:
@@ -22,6 +26,10 @@ It was built in nine steps, in this order. Each step freezes its output before t
 
 Why this order: the key points at passage ids, so the passages are frozen before any question is written; and because they are frozen before any model is chosen, they must fit all five candidate models.
 
+Walkthrough video: three commands in the terminal (the search command's help, one search with its cited passages, starting the page), a question taken from a Google Search answer, the same question searched on the hosted search page, then on the local page with its three tabs and a written, cited answer.
+
+https://github.com/user-attachments/assets/0dae5c36-4114-475c-8d39-575b36618cd7
+
 ## Features
 
 **Search**
@@ -34,7 +42,7 @@ Why this order: the key points at passage ids, so the passages are frozen before
 - One model writes each answer, tried in this order: Gemini 3.8 Flash on Google Cloud Vertex AI, then a free model on OpenRouter (which may be withdrawn), then Qwen 2.5 7B running locally in Ollama.
 - If none can answer, the page lists each model and why it was not used.
 
-**The local page** has three tabs: **Search**; **Cost and speed** (what a search costs on the free tiers, how long it takes and where the time goes); and **What we measured** (the evaluation results). A failed search shows a plain message by kind (busy service, used-up allowance, wrong key).
+**The local page** has three tabs: **Search**; **Cost and speed** (what a search costs on the free tiers, how long it takes and where the time goes); and **What we measured** (the evaluation results); the walkthrough video above shows both, from 1:33 and 1:47. A failed search shows a plain message by kind (busy service, used-up allowance, wrong key).
 
 **Evaluation**: a frozen key of 105 checked questions (85 to choose, 20 held out), comparisons sealed before any score, a separate judge model with a person's review of its gradings, and one opening of the held-out questions. The 46 code files behind the held-out numbers are fingerprinted, and a test confirms they are unchanged in this repository.
 
@@ -106,13 +114,13 @@ The scores sit at the top of every scale, so a person's review of the judge is t
 
 **Cost.** $6.08 for every paid call in the project, computed from the token counts in the records at the list prices of the time: the judge $5.84, the answers $0.24. Pinecone and Hugging Face ran on free tiers.
 
-The local page's **Cost and speed** and **What we measured** tabs show these numbers and more, each built from the same records in [`results/`](results/).
+The local page's **Cost and speed** and **What we measured** tabs show these numbers and more, each built from the same records in [`results/`](results/) (see the walkthrough video at 1:33 and 1:47).
 
 ## Try it online (Hugging Face Space)
 
 [Medical VectorDB Navigator on Hugging Face Spaces](https://huggingface.co/spaces/Abd-Ansari456/medical-vectordb-navigator): no install and no key needed.
 
-- Search and citations only: the same search, filters and citations as the local page. Written answers need your own keys, so they run locally only.
+- Search and citations only: the same search code, index, filters and citations as the local page, though for some questions its five passages differ from the local page's (seen on two questions, one of them in the walkthrough video above: the hosted page at 0:30, the local page at 0:59; cause not measured). Written answers need your own keys, so they run locally only.
 - 100 searches a day in total, shared by all visitors, which keeps this Space inside Pinecone's free monthly allowance.
 - It runs on ZeroGPU, a shared GPU with a daily allowance per visitor's account tier: 2 minutes signed out, 5 with a free account. A search used about 0.9 s of GPU time in a five-search trial.
 - If nobody has used the Space for a while, Hugging Face pauses it; the next visitor then waits while it starts up again (that wait was not measured).

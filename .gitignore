@@ -25,8 +25,6 @@ _handoff/
 
 # --- Screenshots / demo media (decide per project whether to track a live-demo/ folder) ---
 *.png
-*.gif
-# (commit the hero demo GIF anyway: un-ignore it with a `!` line, e.g. `!docs/demo.gif`)
 live-demo/
 
 # --- Downloaded data and model caches (large, licence-bearing; fetched by a documented step, never committed) ---

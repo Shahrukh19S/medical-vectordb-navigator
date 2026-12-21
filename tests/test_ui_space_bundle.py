@@ -290,6 +290,16 @@ def test_the_readme_header_names_the_sdk_and_python_and_the_body_carries_the_sta
     assert citations.NON_DIAGNOSTIC_STATEMENT in text and citations.ATTRIBUTION_LINE in text
 
 
+def test_the_readme_header_carries_the_licence_and_a_short_description_that_fits_the_card():
+    # Uploading the README replaces the host's own header, so both settings must be written by the build.
+    header = re.match(r"---\n(.*?)\n---\n", sb.readme_text(sb.closure()), re.DOTALL).group(1)
+    fields = dict(line.split(": ", 1) for line in header.splitlines())
+    assert fields["license"] == "mit"
+    description = fields["short_description"]
+    assert description == sb.SHORT_DESCRIPTION and 0 < len(description) <= 60
+    assert ":" not in description and "#" not in description  # either would change how the header line is read
+
+
 # --- the hosted folder must carry the link to the attribution file -----------------------------------------------------
 
 

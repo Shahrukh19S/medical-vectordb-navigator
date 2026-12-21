@@ -286,7 +286,7 @@ def monitoring_section(record: dict) -> str:
             "Record count and storage size",
             "The console's Record count and Storage size graphs. The measurement run read the count "
             f"({_number(index['records_before'])}) before and after.",
-            "Record count flat near 12.4K; storage flat near 0.17 GB of the 1 GB allowance.",
+            "Record count flat near 12.4K; storage flat near 0.17 GB of the 2 GB allowance.",
         ),
         _row(
             "Failed scheduled backups",

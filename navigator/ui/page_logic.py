@@ -91,9 +91,9 @@ class Views:
 # Each article's authors, title, journal, year and licence are listed in one file of the project's repository; the page
 # points to it rather than repeating the authors on every citation.
 ATTRIBUTION_FILE = "manifest/ATTRIBUTION.md"
-# The address of that file in the published repository. Empty until the repository is published: while it is empty the
-# page names the file without a link, and the hosted page's folder refuses to build (the hosted page must carry the link).
-ATTRIBUTION_URL = ""
+# The address of that file in the published repository. If it is ever emptied, the page names the file without a link,
+# and the hosted page's folder refuses to build (the hosted page must carry the link).
+ATTRIBUTION_URL = "https://github.com/Shahrukh19S/medical-vectordb-navigator/blob/main/manifest/ATTRIBUTION.md"
 
 
 def attribution_pointer(url: str | None = None) -> str:

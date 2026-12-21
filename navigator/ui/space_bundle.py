@@ -51,6 +51,13 @@ ROOT = navigator.PROJECT_ROOT
 SPACE_DIR = "space"  # the output folder, relative to the project root
 START_MODULE = "navigator.ui.app"
 
+# Two settings in the Space README's header. Uploading a README replaces the whole header the host made when the Space
+# was created, so the licence and the short description must be written here or they drop off the Space page.
+# The short description is shown on the Space's thumbnail card and must be 60 characters at most (the host's
+# configuration page states no limit, but other Spaces' commits show the Hub refusing a longer one).
+SPACE_LICENSE = "mit"
+SHORT_DESCRIPTION = "Cited, filterable hybrid search over 500 PMC articles"
+
 # Modules the hosted page never calls, left out on purpose. The generation package is the written-answer path,
 # which the hosted page does not have (its function-level imports are never reached there); the launch command
 # starts the local page; this module writes the bundle; the operations package (the local page's "Cost and speed" tab
@@ -290,6 +297,8 @@ def readme_text(modules: list[str], root: Path = ROOT, attribution_url: str | No
         'python_version: "3.12"\n'
         "app_file: app.py\n"
         "pinned: false\n"
+        f"license: {SPACE_LICENSE}\n"
+        f"short_description: {SHORT_DESCRIPTION}\n"
         "---\n\n"
         "# Medical VectorDB Navigator\n\n"
         "Search 500 open-access articles on type 2 diabetes and fatty liver disease. Each result is a passage with\n"
